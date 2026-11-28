@@ -1,0 +1,9 @@
+node_modules/
+out/
+tmp/
+*.log
+*.tgz
+.DS_Store
+.agent/
+.env
+.env.local

@@ -1,0 +1,2192 @@
+[
+  {
+    "slug": "sku-hal-hlb4069fs1emwr",
+    "sku": "HAL-HLB4069FS1EMWR",
+    "manufacturer": "Halo",
+    "series": "HLB4 4\" Canless Ultra-Thin LED",
+    "name": "Halo 4\" HLB4 4\" Canless Ultra-Thin LED Recessed LED Downlight (5CCT)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "4\" IC-Rated LED (5CCT)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 21.97,
+    "dimensionsImperial": {
+      "widthIn": 4.7,
+      "heightIn": 2,
+      "depthIn": 4.7
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 119,
+      "can_h": 51
+    }
+  },
+  {
+    "slug": "sku-hal-hlb6099fs1emwr",
+    "sku": "HAL-HLB6099FS1EMWR",
+    "manufacturer": "Halo",
+    "series": "HLB6 6\" Canless Ultra-Thin LED",
+    "name": "Halo 6\" HLB6 6\" Canless Ultra-Thin LED Recessed LED Downlight (5CCT)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "6\" IC-Rated LED (5CCT)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 24.97,
+    "dimensionsImperial": {
+      "widthIn": 6.9,
+      "heightIn": 2,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 175,
+      "can_h": 51
+    }
+  },
+  {
+    "slug": "sku-hal-rl4069s1ewhr",
+    "sku": "HAL-RL4069S1EWHR",
+    "manufacturer": "Halo",
+    "series": "RL4 4\" Baffle Retrofit LED Trim",
+    "name": "Halo 4\" RL4 4\" Baffle Retrofit LED Trim Recessed LED Downlight (5CCT)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "4\" IC-Rated LED (5CCT)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 18.97,
+    "dimensionsImperial": {
+      "widthIn": 5.1,
+      "heightIn": 3.2,
+      "depthIn": 5.1
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 130,
+      "can_h": 81
+    }
+  },
+  {
+    "slug": "sku-hal-rl56069s1ewhr",
+    "sku": "HAL-RL56069S1EWHR",
+    "manufacturer": "Halo",
+    "series": "RL56 6\" Baffle Retrofit LED Trim",
+    "name": "Halo 6\" RL56 6\" Baffle Retrofit LED Trim Recessed LED Downlight (5CCT)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "6\" IC-Rated LED (5CCT)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 19.97,
+    "dimensionsImperial": {
+      "widthIn": 7.25,
+      "heightIn": 3.5,
+      "depthIn": 7.25
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 184,
+      "can_h": 89
+    }
+  },
+  {
+    "slug": "sku-hal-h7icat-6in",
+    "sku": "HAL-H7ICAT-6IN",
+    "manufacturer": "Halo",
+    "series": "H7ICAT 6\" IC Airtight New-Const Can",
+    "name": "Halo 6\" H7ICAT 6\" IC Airtight New-Const Can Recessed LED Downlight (E26/LED)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "6\" IC-Rated LED (E26/LED)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 14.97,
+    "dimensionsImperial": {
+      "widthIn": 7.25,
+      "heightIn": 5.5,
+      "depthIn": 7.25
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 184,
+      "can_h": 140
+    }
+  },
+  {
+    "slug": "sku-hal-h99icat-4in",
+    "sku": "HAL-H99ICAT-4IN",
+    "manufacturer": "Halo",
+    "series": "H99ICAT 4\" IC Airtight New-Const Can",
+    "name": "Halo 4\" H99ICAT 4\" IC Airtight New-Const Can Recessed LED Downlight (E26/LED)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "4\" IC-Rated LED (E26/LED)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 13.97,
+    "dimensionsImperial": {
+      "widthIn": 5,
+      "heightIn": 5,
+      "depthIn": 5
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 127,
+      "can_h": 127
+    }
+  },
+  {
+    "slug": "sku-ce-91461-4in",
+    "sku": "CE-91461-4IN",
+    "manufacturer": "Commercial Electric",
+    "series": "4\" Integrated LED Slim Canless",
+    "name": "Commercial Electric 4\" 4\" Integrated LED Slim Canless Recessed LED Downlight (5CCT)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "4\" IC-Rated LED (5CCT)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 13.97,
+    "dimensionsImperial": {
+      "widthIn": 4.8,
+      "heightIn": 2,
+      "depthIn": 4.8
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 122,
+      "can_h": 51
+    }
+  },
+  {
+    "slug": "sku-ce-91463-6in",
+    "sku": "CE-91463-6IN",
+    "manufacturer": "Commercial Electric",
+    "series": "6\" Integrated LED Slim Canless",
+    "name": "Commercial Electric 6\" 6\" Integrated LED Slim Canless Recessed LED Downlight (5CCT)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "6\" IC-Rated LED (5CCT)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 15.97,
+    "dimensionsImperial": {
+      "widthIn": 7,
+      "heightIn": 2,
+      "depthIn": 7
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 178,
+      "can_h": 51
+    }
+  },
+  {
+    "slug": "sku-ce-53804101-6in",
+    "sku": "CE-53804101-6IN",
+    "manufacturer": "Commercial Electric",
+    "series": "6\" Baffle Trim Recessed LED",
+    "name": "Commercial Electric 6\" 6\" Baffle Trim Recessed LED Recessed LED Downlight (5CCT)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "6\" IC-Rated LED (5CCT)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 11.97,
+    "dimensionsImperial": {
+      "widthIn": 7.3,
+      "heightIn": 3.4,
+      "depthIn": 7.3
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 185,
+      "can_h": 86
+    }
+  },
+  {
+    "slug": "sku-lth-wf4-led",
+    "sku": "LTH-WF4-LED",
+    "manufacturer": "Lithonia Lighting",
+    "series": "Wafer 4\" Switchable White LED",
+    "name": "Lithonia Lighting 4\" Wafer 4\" Switchable White LED Recessed LED Downlight (5CCT)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "4\" IC-Rated LED (5CCT)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 22.48,
+    "dimensionsImperial": {
+      "widthIn": 4.7,
+      "heightIn": 2,
+      "depthIn": 4.7
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 119,
+      "can_h": 51
+    }
+  },
+  {
+    "slug": "sku-lth-wf6-led",
+    "sku": "LTH-WF6-LED",
+    "manufacturer": "Lithonia Lighting",
+    "series": "Wafer 6\" Switchable White LED",
+    "name": "Lithonia Lighting 6\" Wafer 6\" Switchable White LED Recessed LED Downlight (5CCT)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "6\" IC-Rated LED (5CCT)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 26.48,
+    "dimensionsImperial": {
+      "widthIn": 6.7,
+      "heightIn": 2,
+      "depthIn": 6.7
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 170,
+      "can_h": 51
+    }
+  },
+  {
+    "slug": "sku-jun-wf8-comm",
+    "sku": "JUN-WF8-COMM",
+    "manufacturer": "Juno",
+    "series": "8\" Commercial Architectural Downlight",
+    "name": "Juno 8\" 8\" Commercial Architectural Downlight Recessed LED Downlight (3500K)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Recessed Lighting > Recessed Downlights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "8\" IC-Rated LED (3500K)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 58,
+    "dimensionsImperial": {
+      "widthIn": 9.2,
+      "heightIn": 4.5,
+      "depthIn": 9.2
+    },
+    "recipeId": "lighting-recessed-can",
+    "params": {
+      "trim_d": 234,
+      "can_h": 114
+    }
+  },
+  {
+    "slug": "sku-hb-pnd-10in-30h",
+    "sku": "HB-PND-10IN-30H",
+    "manufacturer": "Hampton Bay",
+    "series": "Rosedale Matte-Black & Brass Dome Pendant",
+    "name": "Hampton Bay 10\" Matte-Black & Brass Rosedale Matte-Black & Brass Dome Pendant (30\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "10\" Dia × 30\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 79,
+    "dimensionsImperial": {
+      "widthIn": 10,
+      "heightIn": 30,
+      "depthIn": 10
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 254,
+      "drop_h": 762
+    }
+  },
+  {
+    "slug": "sku-hb-pnd-12in-36h",
+    "sku": "HB-PND-12IN-36H",
+    "manufacturer": "Hampton Bay",
+    "series": "Rosedale Matte-Black & Brass Dome Pendant",
+    "name": "Hampton Bay 12\" Matte-Black & Brass Rosedale Matte-Black & Brass Dome Pendant (36\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "12\" Dia × 36\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 107,
+    "dimensionsImperial": {
+      "widthIn": 12,
+      "heightIn": 36,
+      "depthIn": 12
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 305,
+      "drop_h": 914
+    }
+  },
+  {
+    "slug": "sku-hb-pnd-14in-36h",
+    "sku": "HB-PND-14IN-36H",
+    "manufacturer": "Hampton Bay",
+    "series": "Rosedale Matte-Black & Brass Dome Pendant",
+    "name": "Hampton Bay 14\" Matte-Black & Brass Rosedale Matte-Black & Brass Dome Pendant (36\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "14\" Dia × 36\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 135,
+    "dimensionsImperial": {
+      "widthIn": 14,
+      "heightIn": 36,
+      "depthIn": 14
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 356,
+      "drop_h": 914
+    }
+  },
+  {
+    "slug": "sku-hb-pnd-16in-42h",
+    "sku": "HB-PND-16IN-42H",
+    "manufacturer": "Hampton Bay",
+    "series": "Rosedale Matte-Black & Brass Dome Pendant",
+    "name": "Hampton Bay 16\" Matte-Black & Brass Rosedale Matte-Black & Brass Dome Pendant (42\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "16\" Dia × 42\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 163,
+    "dimensionsImperial": {
+      "widthIn": 16,
+      "heightIn": 42,
+      "depthIn": 16
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 406,
+      "drop_h": 1067
+    }
+  },
+  {
+    "slug": "sku-hdc-pnd-10in-30h",
+    "sku": "HDC-PND-10IN-30H",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Kensgrove Architectural Dome Pendant",
+    "name": "Home Decorators Collection 10\" Matte-Black & Brass Kensgrove Architectural Dome Pendant (30\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "10\" Dia × 30\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 119,
+    "dimensionsImperial": {
+      "widthIn": 10,
+      "heightIn": 30,
+      "depthIn": 10
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 254,
+      "drop_h": 762
+    }
+  },
+  {
+    "slug": "sku-hdc-pnd-12in-36h",
+    "sku": "HDC-PND-12IN-36H",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Kensgrove Architectural Dome Pendant",
+    "name": "Home Decorators Collection 12\" Matte-Black & Brass Kensgrove Architectural Dome Pendant (36\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "12\" Dia × 36\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 147,
+    "dimensionsImperial": {
+      "widthIn": 12,
+      "heightIn": 36,
+      "depthIn": 12
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 305,
+      "drop_h": 914
+    }
+  },
+  {
+    "slug": "sku-hdc-pnd-14in-36h",
+    "sku": "HDC-PND-14IN-36H",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Kensgrove Architectural Dome Pendant",
+    "name": "Home Decorators Collection 14\" Matte-Black & Brass Kensgrove Architectural Dome Pendant (36\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "14\" Dia × 36\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 175,
+    "dimensionsImperial": {
+      "widthIn": 14,
+      "heightIn": 36,
+      "depthIn": 14
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 356,
+      "drop_h": 914
+    }
+  },
+  {
+    "slug": "sku-hdc-pnd-16in-42h",
+    "sku": "HDC-PND-16IN-42H",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Kensgrove Architectural Dome Pendant",
+    "name": "Home Decorators Collection 16\" Matte-Black & Brass Kensgrove Architectural Dome Pendant (42\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "16\" Dia × 42\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 203,
+    "dimensionsImperial": {
+      "widthIn": 16,
+      "heightIn": 42,
+      "depthIn": 16
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 406,
+      "drop_h": 1067
+    }
+  },
+  {
+    "slug": "sku-kch-pnd-10in-30h",
+    "sku": "KCH-PND-10IN-30H",
+    "manufacturer": "Kichler",
+    "series": "Everly / Brinley Studio Island Pendant",
+    "name": "Kichler 10\" Matte-Black & Brass Everly / Brinley Studio Island Pendant (30\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "10\" Dia × 30\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 168,
+    "dimensionsImperial": {
+      "widthIn": 10,
+      "heightIn": 30,
+      "depthIn": 10
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 254,
+      "drop_h": 762
+    }
+  },
+  {
+    "slug": "sku-kch-pnd-12in-36h",
+    "sku": "KCH-PND-12IN-36H",
+    "manufacturer": "Kichler",
+    "series": "Everly / Brinley Studio Island Pendant",
+    "name": "Kichler 12\" Matte-Black & Brass Everly / Brinley Studio Island Pendant (36\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "12\" Dia × 36\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 196,
+    "dimensionsImperial": {
+      "widthIn": 12,
+      "heightIn": 36,
+      "depthIn": 12
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 305,
+      "drop_h": 914
+    }
+  },
+  {
+    "slug": "sku-kch-pnd-14in-36h",
+    "sku": "KCH-PND-14IN-36H",
+    "manufacturer": "Kichler",
+    "series": "Everly / Brinley Studio Island Pendant",
+    "name": "Kichler 14\" Matte-Black & Brass Everly / Brinley Studio Island Pendant (36\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "14\" Dia × 36\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 224,
+    "dimensionsImperial": {
+      "widthIn": 14,
+      "heightIn": 36,
+      "depthIn": 14
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 356,
+      "drop_h": 914
+    }
+  },
+  {
+    "slug": "sku-kch-pnd-16in-42h",
+    "sku": "KCH-PND-16IN-42H",
+    "manufacturer": "Kichler",
+    "series": "Everly / Brinley Studio Island Pendant",
+    "name": "Kichler 16\" Matte-Black & Brass Everly / Brinley Studio Island Pendant (42\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "16\" Dia × 42\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 252,
+    "dimensionsImperial": {
+      "widthIn": 16,
+      "heightIn": 42,
+      "depthIn": 16
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 406,
+      "drop_h": 1067
+    }
+  },
+  {
+    "slug": "sku-prg-pnd-10in-30h",
+    "sku": "PRG-PND-10IN-30H",
+    "manufacturer": "Progress Lighting",
+    "series": "Gather Modern Kitchen Pendant",
+    "name": "Progress Lighting 10\" Matte-Black & Brass Gather Modern Kitchen Pendant (30\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "10\" Dia × 30\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 139,
+    "dimensionsImperial": {
+      "widthIn": 10,
+      "heightIn": 30,
+      "depthIn": 10
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 254,
+      "drop_h": 762
+    }
+  },
+  {
+    "slug": "sku-prg-pnd-12in-36h",
+    "sku": "PRG-PND-12IN-36H",
+    "manufacturer": "Progress Lighting",
+    "series": "Gather Modern Kitchen Pendant",
+    "name": "Progress Lighting 12\" Matte-Black & Brass Gather Modern Kitchen Pendant (36\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "12\" Dia × 36\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 167,
+    "dimensionsImperial": {
+      "widthIn": 12,
+      "heightIn": 36,
+      "depthIn": 12
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 305,
+      "drop_h": 914
+    }
+  },
+  {
+    "slug": "sku-prg-pnd-14in-36h",
+    "sku": "PRG-PND-14IN-36H",
+    "manufacturer": "Progress Lighting",
+    "series": "Gather Modern Kitchen Pendant",
+    "name": "Progress Lighting 14\" Matte-Black & Brass Gather Modern Kitchen Pendant (36\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "14\" Dia × 36\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 195,
+    "dimensionsImperial": {
+      "widthIn": 14,
+      "heightIn": 36,
+      "depthIn": 14
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 356,
+      "drop_h": 914
+    }
+  },
+  {
+    "slug": "sku-prg-pnd-16in-42h",
+    "sku": "PRG-PND-16IN-42H",
+    "manufacturer": "Progress Lighting",
+    "series": "Gather Modern Kitchen Pendant",
+    "name": "Progress Lighting 16\" Matte-Black & Brass Gather Modern Kitchen Pendant (42\" Drop)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Pendant Lights > Kitchen Island Pendants",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "16\" Dia × 42\" Drop",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 223,
+    "dimensionsImperial": {
+      "widthIn": 16,
+      "heightIn": 42,
+      "depthIn": 16
+    },
+    "recipeId": "lighting-island-pendant",
+    "params": {
+      "shade_d": 406,
+      "drop_h": 1067
+    }
+  },
+  {
+    "slug": "sku-hb-van-2lt-16in",
+    "sku": "HB-VAN-2LT-16IN",
+    "manufacturer": "Hampton Bay",
+    "series": "Linden Brushed-Nickel Bath Vanity Bar",
+    "name": "Hampton Bay 16\" 2-Light Linden Brushed-Nickel Bath Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "16\" W (2-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 54,
+    "dimensionsImperial": {
+      "widthIn": 16,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 406,
+      "lights": 2
+    }
+  },
+  {
+    "slug": "sku-hb-van-3lt-24in",
+    "sku": "HB-VAN-3LT-24IN",
+    "manufacturer": "Hampton Bay",
+    "series": "Linden Brushed-Nickel Bath Vanity Bar",
+    "name": "Hampton Bay 24\" 3-Light Linden Brushed-Nickel Bath Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "24\" W (3-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 80,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 610,
+      "lights": 3
+    }
+  },
+  {
+    "slug": "sku-hb-van-4lt-32in",
+    "sku": "HB-VAN-4LT-32IN",
+    "manufacturer": "Hampton Bay",
+    "series": "Linden Brushed-Nickel Bath Vanity Bar",
+    "name": "Hampton Bay 32\" 4-Light Linden Brushed-Nickel Bath Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "32\" W (4-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 107,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 813,
+      "lights": 4
+    }
+  },
+  {
+    "slug": "sku-hb-van-5lt-40in",
+    "sku": "HB-VAN-5LT-40IN",
+    "manufacturer": "Hampton Bay",
+    "series": "Linden Brushed-Nickel Bath Vanity Bar",
+    "name": "Hampton Bay 40\" 5-Light Linden Brushed-Nickel Bath Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "40\" W (5-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 134,
+    "dimensionsImperial": {
+      "widthIn": 40,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 1016,
+      "lights": 5
+    }
+  },
+  {
+    "slug": "sku-prg-van-2lt-16in",
+    "sku": "PRG-VAN-2LT-16IN",
+    "manufacturer": "Progress Lighting",
+    "series": "Archie / Gather Bath Vanity Sconce",
+    "name": "Progress Lighting 16\" 2-Light Archie / Gather Bath Vanity Sconce w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "16\" W (2-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 89,
+    "dimensionsImperial": {
+      "widthIn": 16,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 406,
+      "lights": 2
+    }
+  },
+  {
+    "slug": "sku-prg-van-3lt-24in",
+    "sku": "PRG-VAN-3LT-24IN",
+    "manufacturer": "Progress Lighting",
+    "series": "Archie / Gather Bath Vanity Sconce",
+    "name": "Progress Lighting 24\" 3-Light Archie / Gather Bath Vanity Sconce w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "24\" W (3-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 134,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 610,
+      "lights": 3
+    }
+  },
+  {
+    "slug": "sku-prg-van-4lt-32in",
+    "sku": "PRG-VAN-4LT-32IN",
+    "manufacturer": "Progress Lighting",
+    "series": "Archie / Gather Bath Vanity Sconce",
+    "name": "Progress Lighting 32\" 4-Light Archie / Gather Bath Vanity Sconce w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "32\" W (4-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 178,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 813,
+      "lights": 4
+    }
+  },
+  {
+    "slug": "sku-prg-van-5lt-40in",
+    "sku": "PRG-VAN-5LT-40IN",
+    "manufacturer": "Progress Lighting",
+    "series": "Archie / Gather Bath Vanity Sconce",
+    "name": "Progress Lighting 40\" 5-Light Archie / Gather Bath Vanity Sconce w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "40\" W (5-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 223,
+    "dimensionsImperial": {
+      "widthIn": 40,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 1016,
+      "lights": 5
+    }
+  },
+  {
+    "slug": "sku-hdc-van-2lt-16in",
+    "sku": "HDC-VAN-2LT-16IN",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Margo Contemporary Bath Vanity Bar",
+    "name": "Home Decorators Collection 16\" 2-Light Margo Contemporary Bath Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "16\" W (2-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 108,
+    "dimensionsImperial": {
+      "widthIn": 16,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 406,
+      "lights": 2
+    }
+  },
+  {
+    "slug": "sku-hdc-van-3lt-24in",
+    "sku": "HDC-VAN-3LT-24IN",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Margo Contemporary Bath Vanity Bar",
+    "name": "Home Decorators Collection 24\" 3-Light Margo Contemporary Bath Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "24\" W (3-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 162,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 610,
+      "lights": 3
+    }
+  },
+  {
+    "slug": "sku-hdc-van-4lt-32in",
+    "sku": "HDC-VAN-4LT-32IN",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Margo Contemporary Bath Vanity Bar",
+    "name": "Home Decorators Collection 32\" 4-Light Margo Contemporary Bath Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "32\" W (4-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 216,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 813,
+      "lights": 4
+    }
+  },
+  {
+    "slug": "sku-hdc-van-5lt-40in",
+    "sku": "HDC-VAN-5LT-40IN",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Margo Contemporary Bath Vanity Bar",
+    "name": "Home Decorators Collection 40\" 5-Light Margo Contemporary Bath Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "40\" W (5-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 270,
+    "dimensionsImperial": {
+      "widthIn": 40,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 1016,
+      "lights": 5
+    }
+  },
+  {
+    "slug": "sku-kch-van-2lt-16in",
+    "sku": "KCH-VAN-2LT-16IN",
+    "manufacturer": "Kichler",
+    "series": "Braelyn / Lacey Architectural Vanity Bar",
+    "name": "Kichler 16\" 2-Light Braelyn / Lacey Architectural Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "16\" W (2-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 144,
+    "dimensionsImperial": {
+      "widthIn": 16,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 406,
+      "lights": 2
+    }
+  },
+  {
+    "slug": "sku-kch-van-3lt-24in",
+    "sku": "KCH-VAN-3LT-24IN",
+    "manufacturer": "Kichler",
+    "series": "Braelyn / Lacey Architectural Vanity Bar",
+    "name": "Kichler 24\" 3-Light Braelyn / Lacey Architectural Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "24\" W (3-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 215,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 610,
+      "lights": 3
+    }
+  },
+  {
+    "slug": "sku-kch-van-4lt-32in",
+    "sku": "KCH-VAN-4LT-32IN",
+    "manufacturer": "Kichler",
+    "series": "Braelyn / Lacey Architectural Vanity Bar",
+    "name": "Kichler 32\" 4-Light Braelyn / Lacey Architectural Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "32\" W (4-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 287,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 813,
+      "lights": 4
+    }
+  },
+  {
+    "slug": "sku-kch-van-5lt-40in",
+    "sku": "KCH-VAN-5LT-40IN",
+    "manufacturer": "Kichler",
+    "series": "Braelyn / Lacey Architectural Vanity Bar",
+    "name": "Kichler 40\" 5-Light Braelyn / Lacey Architectural Vanity Bar w/ Frosted Glass Shades",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Bathroom Lighting > Vanity Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 51 13",
+    "nominalCallout": "40\" W (5-Light Damp-Rated)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 359,
+    "dimensionsImperial": {
+      "widthIn": 40,
+      "heightIn": 8.7,
+      "depthIn": 6.9
+    },
+    "recipeId": "lighting-vanity-sconce",
+    "params": {
+      "bar_w": 1016,
+      "lights": 5
+    }
+  },
+  {
+    "slug": "sku-hnt-fan-44in",
+    "sku": "HNT-FAN-44IN",
+    "manufacturer": "Hunter",
+    "series": "Dempsey / Swanson Architectural DC Ceiling Fan",
+    "name": "Hunter 44\" Dempsey / Swanson Architectural DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "44\" Blade Sweep (14\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 179,
+    "dimensionsImperial": {
+      "widthIn": 44,
+      "heightIn": 14,
+      "depthIn": 44
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1118,
+      "drop_h": 356
+    }
+  },
+  {
+    "slug": "sku-hnt-fan-52in",
+    "sku": "HNT-FAN-52IN",
+    "manufacturer": "Hunter",
+    "series": "Dempsey / Swanson Architectural DC Ceiling Fan",
+    "name": "Hunter 52\" Dempsey / Swanson Architectural DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "52\" Blade Sweep (15\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 223,
+    "dimensionsImperial": {
+      "widthIn": 52,
+      "heightIn": 15,
+      "depthIn": 52
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1321,
+      "drop_h": 381
+    }
+  },
+  {
+    "slug": "sku-hnt-fan-54in",
+    "sku": "HNT-FAN-54IN",
+    "manufacturer": "Hunter",
+    "series": "Dempsey / Swanson Architectural DC Ceiling Fan",
+    "name": "Hunter 54\" Dempsey / Swanson Architectural DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "54\" Blade Sweep (16\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 234,
+    "dimensionsImperial": {
+      "widthIn": 54,
+      "heightIn": 16,
+      "depthIn": 54
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1372,
+      "drop_h": 406
+    }
+  },
+  {
+    "slug": "sku-hnt-fan-60in",
+    "sku": "HNT-FAN-60IN",
+    "manufacturer": "Hunter",
+    "series": "Dempsey / Swanson Architectural DC Ceiling Fan",
+    "name": "Hunter 60\" Dempsey / Swanson Architectural DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "60\" Blade Sweep (18\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 267,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 18,
+      "depthIn": 60
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1524,
+      "drop_h": 457
+    }
+  },
+  {
+    "slug": "sku-hb-fan-44in",
+    "sku": "HB-FAN-44IN",
+    "manufacturer": "Hampton Bay",
+    "series": "Carrollton / Hugger LED Ceiling Fan",
+    "name": "Hampton Bay 44\" Carrollton / Hugger LED Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "44\" Blade Sweep (14\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 129,
+    "dimensionsImperial": {
+      "widthIn": 44,
+      "heightIn": 14,
+      "depthIn": 44
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1118,
+      "drop_h": 356
+    }
+  },
+  {
+    "slug": "sku-hb-fan-52in",
+    "sku": "HB-FAN-52IN",
+    "manufacturer": "Hampton Bay",
+    "series": "Carrollton / Hugger LED Ceiling Fan",
+    "name": "Hampton Bay 52\" Carrollton / Hugger LED Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "52\" Blade Sweep (15\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 173,
+    "dimensionsImperial": {
+      "widthIn": 52,
+      "heightIn": 15,
+      "depthIn": 52
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1321,
+      "drop_h": 381
+    }
+  },
+  {
+    "slug": "sku-hb-fan-54in",
+    "sku": "HB-FAN-54IN",
+    "manufacturer": "Hampton Bay",
+    "series": "Carrollton / Hugger LED Ceiling Fan",
+    "name": "Hampton Bay 54\" Carrollton / Hugger LED Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "54\" Blade Sweep (16\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 184,
+    "dimensionsImperial": {
+      "widthIn": 54,
+      "heightIn": 16,
+      "depthIn": 54
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1372,
+      "drop_h": 406
+    }
+  },
+  {
+    "slug": "sku-hb-fan-60in",
+    "sku": "HB-FAN-60IN",
+    "manufacturer": "Hampton Bay",
+    "series": "Carrollton / Hugger LED Ceiling Fan",
+    "name": "Hampton Bay 60\" Carrollton / Hugger LED Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "60\" Blade Sweep (18\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 217,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 18,
+      "depthIn": 60
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1524,
+      "drop_h": 457
+    }
+  },
+  {
+    "slug": "sku-hdc-fan-44in",
+    "sku": "HDC-FAN-44IN",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Kensgrove Smart DC Ceiling Fan",
+    "name": "Home Decorators Collection 44\" Kensgrove Smart DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "44\" Blade Sweep (14\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 229,
+    "dimensionsImperial": {
+      "widthIn": 44,
+      "heightIn": 14,
+      "depthIn": 44
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1118,
+      "drop_h": 356
+    }
+  },
+  {
+    "slug": "sku-hdc-fan-52in",
+    "sku": "HDC-FAN-52IN",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Kensgrove Smart DC Ceiling Fan",
+    "name": "Home Decorators Collection 52\" Kensgrove Smart DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "52\" Blade Sweep (15\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 273,
+    "dimensionsImperial": {
+      "widthIn": 52,
+      "heightIn": 15,
+      "depthIn": 52
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1321,
+      "drop_h": 381
+    }
+  },
+  {
+    "slug": "sku-hdc-fan-54in",
+    "sku": "HDC-FAN-54IN",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Kensgrove Smart DC Ceiling Fan",
+    "name": "Home Decorators Collection 54\" Kensgrove Smart DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "54\" Blade Sweep (16\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 284,
+    "dimensionsImperial": {
+      "widthIn": 54,
+      "heightIn": 16,
+      "depthIn": 54
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1372,
+      "drop_h": 406
+    }
+  },
+  {
+    "slug": "sku-hdc-fan-60in",
+    "sku": "HDC-FAN-60IN",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Kensgrove Smart DC Ceiling Fan",
+    "name": "Home Decorators Collection 60\" Kensgrove Smart DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "60\" Blade Sweep (18\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 317,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 18,
+      "depthIn": 60
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1524,
+      "drop_h": 457
+    }
+  },
+  {
+    "slug": "sku-mnk-fan-44in",
+    "sku": "MNK-FAN-44IN",
+    "manufacturer": "Minka-Aire",
+    "series": "Simple / Concept Modern DC Ceiling Fan",
+    "name": "Minka-Aire 44\" Simple / Concept Modern DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "44\" Blade Sweep (14\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 329,
+    "dimensionsImperial": {
+      "widthIn": 44,
+      "heightIn": 14,
+      "depthIn": 44
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1118,
+      "drop_h": 356
+    }
+  },
+  {
+    "slug": "sku-mnk-fan-52in",
+    "sku": "MNK-FAN-52IN",
+    "manufacturer": "Minka-Aire",
+    "series": "Simple / Concept Modern DC Ceiling Fan",
+    "name": "Minka-Aire 52\" Simple / Concept Modern DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "52\" Blade Sweep (15\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 373,
+    "dimensionsImperial": {
+      "widthIn": 52,
+      "heightIn": 15,
+      "depthIn": 52
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1321,
+      "drop_h": 381
+    }
+  },
+  {
+    "slug": "sku-mnk-fan-54in",
+    "sku": "MNK-FAN-54IN",
+    "manufacturer": "Minka-Aire",
+    "series": "Simple / Concept Modern DC Ceiling Fan",
+    "name": "Minka-Aire 54\" Simple / Concept Modern DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "54\" Blade Sweep (16\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 384,
+    "dimensionsImperial": {
+      "widthIn": 54,
+      "heightIn": 16,
+      "depthIn": 54
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1372,
+      "drop_h": 406
+    }
+  },
+  {
+    "slug": "sku-mnk-fan-60in",
+    "sku": "MNK-FAN-60IN",
+    "manufacturer": "Minka-Aire",
+    "series": "Simple / Concept Modern DC Ceiling Fan",
+    "name": "Minka-Aire 60\" Simple / Concept Modern DC Ceiling Fan w/ Integrated LED Light Kit",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Ceiling Fans > Ceiling Fans with Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "23 34 39",
+    "nominalCallout": "60\" Blade Sweep (18\" Drop)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 417,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 18,
+      "depthIn": 60
+    },
+    "recipeId": "lighting-ceiling-fan",
+    "params": {
+      "sweep_d": 1524,
+      "drop_h": 457
+    }
+  },
+  {
+    "slug": "sku-hb-ext-sm-13h",
+    "sku": "HB-EXT-SM-13H",
+    "manufacturer": "Hampton Bay",
+    "series": "Bayside Matte-Black Craftsman Coach Lantern",
+    "name": "Hampton Bay 12.5\" Bayside Matte-Black Craftsman Coach Lantern (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "12.5\" H × 6.5\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 54,
+    "dimensionsImperial": {
+      "widthIn": 7.7,
+      "heightIn": 12.5,
+      "depthIn": 8
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 165,
+      "total_h": 318,
+      "proj_d": 203
+    }
+  },
+  {
+    "slug": "sku-hb-ext-md-15h",
+    "sku": "HB-EXT-MD-15H",
+    "manufacturer": "Hampton Bay",
+    "series": "Bayside Matte-Black Craftsman Coach Lantern",
+    "name": "Hampton Bay 15\" Bayside Matte-Black Craftsman Coach Lantern (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "15\" H × 7.5\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 62,
+    "dimensionsImperial": {
+      "widthIn": 8.7,
+      "heightIn": 15,
+      "depthIn": 9.5
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 191,
+      "total_h": 381,
+      "proj_d": 241
+    }
+  },
+  {
+    "slug": "sku-hb-ext-lg-19h",
+    "sku": "HB-EXT-LG-19H",
+    "manufacturer": "Hampton Bay",
+    "series": "Bayside Matte-Black Craftsman Coach Lantern",
+    "name": "Hampton Bay 18.5\" Bayside Matte-Black Craftsman Coach Lantern (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "18.5\" H × 9\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 78,
+    "dimensionsImperial": {
+      "widthIn": 10.2,
+      "heightIn": 18.5,
+      "depthIn": 11.2
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 229,
+      "total_h": 470,
+      "proj_d": 284
+    }
+  },
+  {
+    "slug": "sku-hdc-ext-sm-13h",
+    "sku": "HDC-EXT-SM-13H",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Brampton Exterior Seeded-Glass Lantern",
+    "name": "Home Decorators Collection 12.5\" Brampton Exterior Seeded-Glass Lantern (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "12.5\" H × 6.5\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 89,
+    "dimensionsImperial": {
+      "widthIn": 7.7,
+      "heightIn": 12.5,
+      "depthIn": 8
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 165,
+      "total_h": 318,
+      "proj_d": 203
+    }
+  },
+  {
+    "slug": "sku-hdc-ext-md-15h",
+    "sku": "HDC-EXT-MD-15H",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Brampton Exterior Seeded-Glass Lantern",
+    "name": "Home Decorators Collection 15\" Brampton Exterior Seeded-Glass Lantern (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "15\" H × 7.5\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 102,
+    "dimensionsImperial": {
+      "widthIn": 8.7,
+      "heightIn": 15,
+      "depthIn": 9.5
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 191,
+      "total_h": 381,
+      "proj_d": 241
+    }
+  },
+  {
+    "slug": "sku-hdc-ext-lg-19h",
+    "sku": "HDC-EXT-LG-19H",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Brampton Exterior Seeded-Glass Lantern",
+    "name": "Home Decorators Collection 18.5\" Brampton Exterior Seeded-Glass Lantern (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "18.5\" H × 9\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 129,
+    "dimensionsImperial": {
+      "widthIn": 10.2,
+      "heightIn": 18.5,
+      "depthIn": 11.2
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 229,
+      "total_h": 470,
+      "proj_d": 284
+    }
+  },
+  {
+    "slug": "sku-prg-ext-sm-13h",
+    "sku": "PRG-EXT-SM-13H",
+    "manufacturer": "Progress Lighting",
+    "series": "Z-1030 / Ashmore Exterior Wall Sconce",
+    "name": "Progress Lighting 12.5\" Z-1030 / Ashmore Exterior Wall Sconce (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "12.5\" H × 6.5\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 118,
+    "dimensionsImperial": {
+      "widthIn": 7.7,
+      "heightIn": 12.5,
+      "depthIn": 8
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 165,
+      "total_h": 318,
+      "proj_d": 203
+    }
+  },
+  {
+    "slug": "sku-prg-ext-md-15h",
+    "sku": "PRG-EXT-MD-15H",
+    "manufacturer": "Progress Lighting",
+    "series": "Z-1030 / Ashmore Exterior Wall Sconce",
+    "name": "Progress Lighting 15\" Z-1030 / Ashmore Exterior Wall Sconce (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "15\" H × 7.5\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 136,
+    "dimensionsImperial": {
+      "widthIn": 8.7,
+      "heightIn": 15,
+      "depthIn": 9.5
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 191,
+      "total_h": 381,
+      "proj_d": 241
+    }
+  },
+  {
+    "slug": "sku-prg-ext-lg-19h",
+    "sku": "PRG-EXT-LG-19H",
+    "manufacturer": "Progress Lighting",
+    "series": "Z-1030 / Ashmore Exterior Wall Sconce",
+    "name": "Progress Lighting 18.5\" Z-1030 / Ashmore Exterior Wall Sconce (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "18.5\" H × 9\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 171,
+    "dimensionsImperial": {
+      "widthIn": 10.2,
+      "heightIn": 18.5,
+      "depthIn": 11.2
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 229,
+      "total_h": 470,
+      "proj_d": 284
+    }
+  },
+  {
+    "slug": "sku-hnk-ext-sm-13h",
+    "sku": "HNK-EXT-SM-13H",
+    "manufacturer": "Hinkley",
+    "series": "Hollis / Republic Architectural Wall Lantern",
+    "name": "Hinkley 12.5\" Hollis / Republic Architectural Wall Lantern (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "12.5\" H × 6.5\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 219,
+    "dimensionsImperial": {
+      "widthIn": 7.7,
+      "heightIn": 12.5,
+      "depthIn": 8
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 165,
+      "total_h": 318,
+      "proj_d": 203
+    }
+  },
+  {
+    "slug": "sku-hnk-ext-md-15h",
+    "sku": "HNK-EXT-MD-15H",
+    "manufacturer": "Hinkley",
+    "series": "Hollis / Republic Architectural Wall Lantern",
+    "name": "Hinkley 15\" Hollis / Republic Architectural Wall Lantern (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "15\" H × 7.5\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 252,
+    "dimensionsImperial": {
+      "widthIn": 8.7,
+      "heightIn": 15,
+      "depthIn": 9.5
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 191,
+      "total_h": 381,
+      "proj_d": 241
+    }
+  },
+  {
+    "slug": "sku-hnk-ext-lg-19h",
+    "sku": "HNK-EXT-LG-19H",
+    "manufacturer": "Hinkley",
+    "series": "Hollis / Republic Architectural Wall Lantern",
+    "name": "Hinkley 18.5\" Hollis / Republic Architectural Wall Lantern (Wet-Rated)",
+    "trade": "lighting",
+    "retailCategory": "Lighting > Outdoor Lighting > Outdoor Wall Lights",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 56 19",
+    "nominalCallout": "18.5\" H × 9\" W Exterior Lantern",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 318,
+    "dimensionsImperial": {
+      "widthIn": 10.2,
+      "heightIn": 18.5,
+      "depthIn": 11.2
+    },
+    "recipeId": "lighting-exterior-lantern",
+    "params": {
+      "cage_w": 229,
+      "total_h": 470,
+      "proj_d": 284
+    }
+  },
+  {
+    "slug": "sku-tsl-wc-gen3-48a",
+    "sku": "TSL-WC-GEN3-48A",
+    "manufacturer": "Tesla",
+    "series": "Wall Connector Gen 3 (NACS, Wi-Fi)",
+    "name": "Tesla Wall Connector Gen 3 (NACS, Wi-Fi) (48A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "48A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 450,
+    "dimensionsImperial": {
+      "widthIn": 8.2,
+      "heightIn": 13.6,
+      "depthIn": 4.3
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 155,
+      "box_h": 345,
+      "box_d": 109
+    }
+  },
+  {
+    "slug": "sku-tsl-uwc-48a",
+    "sku": "TSL-UWC-48A",
+    "manufacturer": "Tesla",
+    "series": "Universal Wall Connector (J1772 + NACS)",
+    "name": "Tesla Universal Wall Connector (J1772 + NACS) (48A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "48A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 580,
+    "dimensionsImperial": {
+      "widthIn": 8.2,
+      "heightIn": 13.6,
+      "depthIn": 4.3
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 155,
+      "box_h": 345,
+      "box_d": 109
+    }
+  },
+  {
+    "slug": "sku-cph-flex-50a-j",
+    "sku": "CPH-FLEX-50A-J",
+    "manufacturer": "ChargePoint",
+    "series": "Home Flex Level 2 (J1772, Hardwired 50A)",
+    "name": "ChargePoint Home Flex Level 2 (J1772, Hardwired 50A) (50A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "50A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 599,
+    "dimensionsImperial": {
+      "widthIn": 9.1,
+      "heightIn": 13,
+      "depthIn": 4.5
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 178,
+      "box_h": 330,
+      "box_d": 114
+    }
+  },
+  {
+    "slug": "sku-cph-flex-50a-n",
+    "sku": "CPH-FLEX-50A-N",
+    "manufacturer": "ChargePoint",
+    "series": "Home Flex Level 2 (NACS, Hardwired 50A)",
+    "name": "ChargePoint Home Flex Level 2 (NACS, Hardwired 50A) (50A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "50A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 599,
+    "dimensionsImperial": {
+      "widthIn": 9.1,
+      "heightIn": 13,
+      "depthIn": 4.5
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 178,
+      "box_h": 330,
+      "box_d": 114
+    }
+  },
+  {
+    "slug": "sku-wbx-pulsar-40a",
+    "sku": "WBX-PULSAR-40A",
+    "manufacturer": "Wallbox",
+    "series": "Pulsar Plus 40A NEMA 14-50 Smart EVSE",
+    "name": "Wallbox Pulsar Plus 40A NEMA 14-50 Smart EVSE (40A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "40A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 549,
+    "dimensionsImperial": {
+      "widthIn": 8.6,
+      "heightIn": 13,
+      "depthIn": 4.2
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 165,
+      "box_h": 330,
+      "box_d": 107
+    }
+  },
+  {
+    "slug": "sku-wbx-pulsar-48a",
+    "sku": "WBX-PULSAR-48A",
+    "manufacturer": "Wallbox",
+    "series": "Pulsar Plus 48A Hardwired Smart EVSE",
+    "name": "Wallbox Pulsar Plus 48A Hardwired Smart EVSE (48A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "48A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 649,
+    "dimensionsImperial": {
+      "widthIn": 8.6,
+      "heightIn": 13,
+      "depthIn": 4.2
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 165,
+      "box_h": 330,
+      "box_d": 107
+    }
+  },
+  {
+    "slug": "sku-emp-evse-48a-w",
+    "sku": "EMP-EVSE-48A-W",
+    "manufacturer": "Emporia",
+    "series": "Classic 48A UL-Listed Level 2 EV Charger",
+    "name": "Emporia Classic 48A UL-Listed Level 2 EV Charger (48A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "48A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 399,
+    "dimensionsImperial": {
+      "widthIn": 9.6,
+      "heightIn": 13.5,
+      "depthIn": 4.6
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 191,
+      "box_h": 343,
+      "box_d": 117
+    }
+  },
+  {
+    "slug": "sku-emp-pro-48a",
+    "sku": "EMP-PRO-48A",
+    "manufacturer": "Emporia",
+    "series": "Pro 48A Load-Managed EV Charger",
+    "name": "Emporia Pro 48A Load-Managed EV Charger (48A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "48A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 599,
+    "dimensionsImperial": {
+      "widthIn": 9.6,
+      "heightIn": 13.5,
+      "depthIn": 4.6
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 191,
+      "box_h": 343,
+      "box_d": 117
+    }
+  },
+  {
+    "slug": "sku-grz-classic-40a",
+    "sku": "GRZ-CLASSIC-40A",
+    "manufacturer": "Grizzl-E",
+    "series": "Classic 40A NEMA-4X Heavy-Duty EVSE",
+    "name": "Grizzl-E Classic 40A NEMA-4X Heavy-Duty EVSE (40A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "40A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 349,
+    "dimensionsImperial": {
+      "widthIn": 10.3,
+      "heightIn": 14.2,
+      "depthIn": 4.8
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 208,
+      "box_h": 361,
+      "box_d": 122
+    }
+  },
+  {
+    "slug": "sku-grz-ult-48a",
+    "sku": "GRZ-ULT-48A",
+    "manufacturer": "Grizzl-E",
+    "series": "Ultimate 48A Smart Aluminum EVSE",
+    "name": "Grizzl-E Ultimate 48A Smart Aluminum EVSE (48A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "48A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 499,
+    "dimensionsImperial": {
+      "widthIn": 10.3,
+      "heightIn": 14.2,
+      "depthIn": 4.8
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 208,
+      "box_h": 361,
+      "box_d": 122
+    }
+  },
+  {
+    "slug": "sku-lev-ev480-48a",
+    "sku": "LEV-EV480-48A",
+    "manufacturer": "Leviton",
+    "series": "EV480 48A Hardwired Residential EV Station",
+    "name": "Leviton EV480 48A Hardwired Residential EV Station (48A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "48A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 649,
+    "dimensionsImperial": {
+      "widthIn": 10.6,
+      "heightIn": 15,
+      "depthIn": 5.2
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 216,
+      "box_h": 381,
+      "box_d": 132
+    }
+  },
+  {
+    "slug": "sku-lev-ev800-80a",
+    "sku": "LEV-EV800-80A",
+    "manufacturer": "Leviton",
+    "series": "EV800 80A Heavy-Duty Commercial EV Station",
+    "name": "Leviton EV800 80A Heavy-Duty Commercial EV Station (80A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "80A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1299,
+    "dimensionsImperial": {
+      "widthIn": 11.1,
+      "heightIn": 16.5,
+      "depthIn": 5.8
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 229,
+      "box_h": 419,
+      "box_d": 147
+    }
+  },
+  {
+    "slug": "sku-aut-maxi-40a",
+    "sku": "AUT-MAXI-40A",
+    "manufacturer": "Autel",
+    "series": "MaxiCharger Home 40A NEMA 14-50 EVSE",
+    "name": "Autel MaxiCharger Home 40A NEMA 14-50 EVSE (40A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "40A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 469,
+    "dimensionsImperial": {
+      "widthIn": 9.4,
+      "heightIn": 13.2,
+      "depthIn": 4.4
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 185,
+      "box_h": 335,
+      "box_d": 112
+    }
+  },
+  {
+    "slug": "sku-aut-maxi-50a",
+    "sku": "AUT-MAXI-50A",
+    "manufacturer": "Autel",
+    "series": "MaxiCharger Home 50A Hardwired Wi-Fi EVSE",
+    "name": "Autel MaxiCharger Home 50A Hardwired Wi-Fi EVSE (50A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "50A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 549,
+    "dimensionsImperial": {
+      "widthIn": 9.4,
+      "heightIn": 13.2,
+      "depthIn": 4.4
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 185,
+      "box_h": 335,
+      "box_d": 112
+    }
+  },
+  {
+    "slug": "sku-flb-home-48a",
+    "sku": "FLB-HOME-48A",
+    "manufacturer": "Flo",
+    "series": "Home X5 48A Cast-Aluminum Smart EVSE",
+    "name": "Flo Home X5 48A Cast-Aluminum Smart EVSE (48A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "48A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 895,
+    "dimensionsImperial": {
+      "widthIn": 10.1,
+      "heightIn": 14.5,
+      "depthIn": 4.9
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 203,
+      "box_h": 368,
+      "box_d": 124
+    }
+  },
+  {
+    "slug": "sku-sqd-evh-48a",
+    "sku": "SQD-EVH-48A",
+    "manufacturer": "Square D",
+    "series": "Energy Center 48A Smart EV Wall Charger",
+    "name": "Square D Energy Center 48A Smart EV Wall Charger (48A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "48A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 679,
+    "dimensionsImperial": {
+      "widthIn": 9.7,
+      "heightIn": 14,
+      "depthIn": 4.7
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 193,
+      "box_h": 356,
+      "box_d": 119
+    }
+  },
+  {
+    "slug": "sku-sie-versi-48a",
+    "sku": "SIE-VERSI-48A",
+    "manufacturer": "Siemens",
+    "series": "VersiCharge Ultra 48A Level-2 Smart EVSE",
+    "name": "Siemens VersiCharge Ultra 48A Level-2 Smart EVSE (48A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "48A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 699,
+    "dimensionsImperial": {
+      "widthIn": 10.5,
+      "heightIn": 15.2,
+      "depthIn": 5
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 213,
+      "box_h": 386,
+      "box_d": 127
+    }
+  },
+  {
+    "slug": "sku-blk-hq200-50a",
+    "sku": "BLK-HQ200-50A",
+    "manufacturer": "Blink",
+    "series": "HQ 200 50A Smart Residential EV Charger",
+    "name": "Blink HQ 200 50A Smart Residential EV Charger (50A Level-2 EV Wallbox Charger)",
+    "trade": "lighting",
+    "retailCategory": "Electrical > Electric Vehicle Chargers > Level 2 EV Chargers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "26 27 19",
+    "nominalCallout": "50A 240V Level-2 EVSE (NEC 625)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 529,
+    "dimensionsImperial": {
+      "widthIn": 9.5,
+      "heightIn": 13.8,
+      "depthIn": 4.6
+    },
+    "recipeId": "electrical-ev-charger",
+    "params": {
+      "box_w": 188,
+      "box_h": 351,
+      "box_d": 117
+    }
+  }
+]

@@ -1,0 +1,2808 @@
+[
+  {
+    "slug": "sku-hd-spf-2x4-8x8",
+    "sku": "HD-SPF-2X4-8X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x4 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x4 × 8' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x4 8'×8' (3.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 48,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 96,
+      "depthIn": 3.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2438,
+      "stud_d": 89,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x4-8x9",
+    "sku": "HD-SPF-2X4-8X9",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x4 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x4 × 8' W × 9' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x4 8'×9' (3.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 54,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 108,
+      "depthIn": 3.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2743,
+      "stud_d": 89,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x4-8x10",
+    "sku": "HD-SPF-2X4-8X10",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x4 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x4 × 8' W × 10' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x4 8'×10' (3.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 60,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 120,
+      "depthIn": 3.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 3048,
+      "stud_d": 89,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x4-10x8",
+    "sku": "HD-SPF-2X4-10X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x4 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x4 × 10' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x4 10'×8' (3.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 60,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 96,
+      "depthIn": 3.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3048,
+      "wall_h": 2438,
+      "stud_d": 89,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x4-12x8",
+    "sku": "HD-SPF-2X4-12X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x4 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x4 × 12' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x4 12'×8' (3.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 72,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 96,
+      "depthIn": 3.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3658,
+      "wall_h": 2438,
+      "stud_d": 89,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x6-8x8",
+    "sku": "HD-SPF-2X6-8X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x6 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x6 × 8' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x6 8'×8' (5.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 78,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 96,
+      "depthIn": 5.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2438,
+      "stud_d": 140,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x6-8x9",
+    "sku": "HD-SPF-2X6-8X9",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x6 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x6 × 8' W × 9' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x6 8'×9' (5.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 88,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 108,
+      "depthIn": 5.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2743,
+      "stud_d": 140,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x6-8x10",
+    "sku": "HD-SPF-2X6-8X10",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x6 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x6 × 8' W × 10' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x6 8'×10' (5.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 98,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 120,
+      "depthIn": 5.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 3048,
+      "stud_d": 140,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x6-10x8",
+    "sku": "HD-SPF-2X6-10X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x6 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x6 × 10' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x6 10'×8' (5.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 98,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 96,
+      "depthIn": 5.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3048,
+      "wall_h": 2438,
+      "stud_d": 140,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x6-12x8",
+    "sku": "HD-SPF-2X6-12X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x6 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x6 × 12' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x6 12'×8' (5.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 117,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 96,
+      "depthIn": 5.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3658,
+      "wall_h": 2438,
+      "stud_d": 140,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x8-8x8",
+    "sku": "HD-SPF-2X8-8X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x8 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x8 × 8' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x8 8'×8' (7.25\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 112,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 96,
+      "depthIn": 7.25
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2438,
+      "stud_d": 184,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x8-8x9",
+    "sku": "HD-SPF-2X8-8X9",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x8 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x8 × 8' W × 9' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x8 8'×9' (7.25\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 126,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 108,
+      "depthIn": 7.25
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2743,
+      "stud_d": 184,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x8-8x10",
+    "sku": "HD-SPF-2X8-8X10",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x8 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x8 × 8' W × 10' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x8 8'×10' (7.25\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 140,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 120,
+      "depthIn": 7.25
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 3048,
+      "stud_d": 184,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x8-10x8",
+    "sku": "HD-SPF-2X8-10X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x8 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x8 × 10' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x8 10'×8' (7.25\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 140,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 96,
+      "depthIn": 7.25
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3048,
+      "wall_h": 2438,
+      "stud_d": 184,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-spf-2x8-12x8",
+    "sku": "HD-SPF-2X8-12X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Kiln-Dried SPF Prime 2x8 Framing Package",
+    "name": "Kiln-Dried SPF Prime 2x8 × 12' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x8 12'×8' (7.25\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 168,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 96,
+      "depthIn": 7.25
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3658,
+      "wall_h": 2438,
+      "stud_d": 184,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x4-8x8",
+    "sku": "HD-DF-2X4-8X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x4 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x4 × 8' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x4 8'×8' (3.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 61,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 96,
+      "depthIn": 3.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2438,
+      "stud_d": 89,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x4-8x9",
+    "sku": "HD-DF-2X4-8X9",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x4 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x4 × 8' W × 9' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x4 8'×9' (3.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 69,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 108,
+      "depthIn": 3.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2743,
+      "stud_d": 89,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x4-8x10",
+    "sku": "HD-DF-2X4-8X10",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x4 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x4 × 8' W × 10' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x4 8'×10' (3.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 77,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 120,
+      "depthIn": 3.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 3048,
+      "stud_d": 89,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x4-10x8",
+    "sku": "HD-DF-2X4-10X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x4 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x4 × 10' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x4 10'×8' (3.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 77,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 96,
+      "depthIn": 3.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3048,
+      "wall_h": 2438,
+      "stud_d": 89,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x4-12x8",
+    "sku": "HD-DF-2X4-12X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x4 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x4 × 12' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x4 12'×8' (3.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 92,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 96,
+      "depthIn": 3.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3658,
+      "wall_h": 2438,
+      "stud_d": 89,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x6-8x8",
+    "sku": "HD-DF-2X6-8X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x6 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x6 × 8' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x6 8'×8' (5.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 100,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 96,
+      "depthIn": 5.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2438,
+      "stud_d": 140,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x6-8x9",
+    "sku": "HD-DF-2X6-8X9",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x6 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x6 × 8' W × 9' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x6 8'×9' (5.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 112,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 108,
+      "depthIn": 5.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2743,
+      "stud_d": 140,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x6-8x10",
+    "sku": "HD-DF-2X6-8X10",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x6 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x6 × 8' W × 10' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x6 8'×10' (5.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 125,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 120,
+      "depthIn": 5.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 3048,
+      "stud_d": 140,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x6-10x8",
+    "sku": "HD-DF-2X6-10X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x6 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x6 × 10' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x6 10'×8' (5.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 125,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 96,
+      "depthIn": 5.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3048,
+      "wall_h": 2438,
+      "stud_d": 140,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x6-12x8",
+    "sku": "HD-DF-2X6-12X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x6 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x6 × 12' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x6 12'×8' (5.5\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 150,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 96,
+      "depthIn": 5.5
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3658,
+      "wall_h": 2438,
+      "stud_d": 140,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x8-8x8",
+    "sku": "HD-DF-2X8-8X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x8 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x8 × 8' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x8 8'×8' (7.25\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 143,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 96,
+      "depthIn": 7.25
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2438,
+      "stud_d": 184,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x8-8x9",
+    "sku": "HD-DF-2X8-8X9",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x8 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x8 × 8' W × 9' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x8 8'×9' (7.25\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 161,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 108,
+      "depthIn": 7.25
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 2743,
+      "stud_d": 184,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x8-8x10",
+    "sku": "HD-DF-2X8-8X10",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x8 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x8 × 8' W × 10' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x8 8'×10' (7.25\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 179,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 120,
+      "depthIn": 7.25
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 2438,
+      "wall_h": 3048,
+      "stud_d": 184,
+      "studs": 7
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x8-10x8",
+    "sku": "HD-DF-2X8-10X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x8 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x8 × 10' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x8 10'×8' (7.25\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 179,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 96,
+      "depthIn": 7.25
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3048,
+      "wall_h": 2438,
+      "stud_d": 184,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-hd-df-2x8-12x8",
+    "sku": "HD-DF-2X8-12X8",
+    "manufacturer": "Home Depot Lumber / Weyerhaeuser",
+    "series": "Douglas Fir #2 & Better 2x8 Framing Package",
+    "name": "Douglas Fir #2 & Better 2x8 × 12' W × 8' H 16\" OC Framed Wall Bay",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Dimensional Lumber > Framing Lumber",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 11 00",
+    "nominalCallout": "2x8 12'×8' (7.25\" Deep, 16\" OC)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 215,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 96,
+      "depthIn": 7.25
+    },
+    "recipeId": "lumber-stud-wall-bay",
+    "params": {
+      "wall_w": 3658,
+      "wall_h": 2438,
+      "stud_d": 184,
+      "studs": 9
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-1p-925-10ft",
+    "sku": "WEY-LVL-1P-925-10FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 1-Ply 9.25\" × 10' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "1-Ply (1-3/4\"×9.25\") × 10'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 118,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 9.25,
+      "depthIn": 2.25
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3048,
+      "beam_h": 235,
+      "plies": 1
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-2p-925-12ft",
+    "sku": "WEY-LVL-2P-925-12FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 2-Ply 9.25\" × 12' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "2-Ply (1-3/4\"×9.25\") × 12'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 283,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 9.25,
+      "depthIn": 4
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3658,
+      "beam_h": 235,
+      "plies": 2
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-3p-925-16ft",
+    "sku": "WEY-LVL-3P-925-16FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 3-Ply 9.25\" × 16' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "3-Ply (1-3/4\"×9.25\") × 16'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 566,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 9.25,
+      "depthIn": 5.75
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 4877,
+      "beam_h": 235,
+      "plies": 3
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-1p-1187-10ft",
+    "sku": "WEY-LVL-1P-1187-10FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 1-Ply 11.875\" × 10' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "1-Ply (1-3/4\"×11.875\") × 10'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 148,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 11.875,
+      "depthIn": 2.25
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3048,
+      "beam_h": 302,
+      "plies": 1
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-2p-1187-12ft",
+    "sku": "WEY-LVL-2P-1187-12FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 2-Ply 11.875\" × 12' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "2-Ply (1-3/4\"×11.875\") × 12'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 355,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 11.875,
+      "depthIn": 4
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3658,
+      "beam_h": 302,
+      "plies": 2
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-3p-1187-16ft",
+    "sku": "WEY-LVL-3P-1187-16FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 3-Ply 11.875\" × 16' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "3-Ply (1-3/4\"×11.875\") × 16'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 710,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 11.875,
+      "depthIn": 5.75
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 4877,
+      "beam_h": 302,
+      "plies": 3
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-1p-1400-10ft",
+    "sku": "WEY-LVL-1P-1400-10FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 1-Ply 14\" × 10' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "1-Ply (1-3/4\"×14\") × 10'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 178,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 14,
+      "depthIn": 2.25
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3048,
+      "beam_h": 356,
+      "plies": 1
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-2p-1400-12ft",
+    "sku": "WEY-LVL-2P-1400-12FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 2-Ply 14\" × 12' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "2-Ply (1-3/4\"×14\") × 12'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 427,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 14,
+      "depthIn": 4
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3658,
+      "beam_h": 356,
+      "plies": 2
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-3p-1400-16ft",
+    "sku": "WEY-LVL-3P-1400-16FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 3-Ply 14\" × 16' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "3-Ply (1-3/4\"×14\") × 16'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 854,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 14,
+      "depthIn": 5.75
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 4877,
+      "beam_h": 356,
+      "plies": 3
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-1p-1600-10ft",
+    "sku": "WEY-LVL-1P-1600-10FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 1-Ply 16\" × 10' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "1-Ply (1-3/4\"×16\") × 10'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 208,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 16,
+      "depthIn": 2.25
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3048,
+      "beam_h": 406,
+      "plies": 1
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-2p-1600-12ft",
+    "sku": "WEY-LVL-2P-1600-12FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 2-Ply 16\" × 12' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "2-Ply (1-3/4\"×16\") × 12'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 499,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 16,
+      "depthIn": 4
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3658,
+      "beam_h": 406,
+      "plies": 2
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-3p-1600-16ft",
+    "sku": "WEY-LVL-3P-1600-16FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 3-Ply 16\" × 16' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "3-Ply (1-3/4\"×16\") × 16'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 998,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 16,
+      "depthIn": 5.75
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 4877,
+      "beam_h": 406,
+      "plies": 3
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-1p-1800-10ft",
+    "sku": "WEY-LVL-1P-1800-10FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 1-Ply 18\" × 10' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "1-Ply (1-3/4\"×18\") × 10'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 238,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 18,
+      "depthIn": 2.25
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3048,
+      "beam_h": 457,
+      "plies": 1
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-2p-1800-12ft",
+    "sku": "WEY-LVL-2P-1800-12FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 2-Ply 18\" × 12' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "2-Ply (1-3/4\"×18\") × 12'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 571,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 18,
+      "depthIn": 4
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3658,
+      "beam_h": 457,
+      "plies": 2
+    }
+  },
+  {
+    "slug": "sku-wey-lvl-3p-1800-16ft",
+    "sku": "WEY-LVL-3P-1800-16FT",
+    "manufacturer": "Weyerhaeuser",
+    "series": "Microllam 2.0E LVL Header",
+    "name": "Weyerhaeuser 3-Ply 18\" × 16' Microllam 2.0E LVL Header Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "3-Ply (1-3/4\"×18\") × 16'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1142,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 18,
+      "depthIn": 5.75
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 4877,
+      "beam_h": 457,
+      "plies": 3
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-1p-925-10ft",
+    "sku": "BC-VLAM-1P-925-10FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 1-Ply 9.25\" × 10' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "1-Ply (1-3/4\"×9.25\") × 10'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 124,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 9.25,
+      "depthIn": 2.25
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3048,
+      "beam_h": 235,
+      "plies": 1
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-2p-925-12ft",
+    "sku": "BC-VLAM-2P-925-12FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 2-Ply 9.25\" × 12' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "2-Ply (1-3/4\"×9.25\") × 12'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 297,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 9.25,
+      "depthIn": 4
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3658,
+      "beam_h": 235,
+      "plies": 2
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-3p-925-16ft",
+    "sku": "BC-VLAM-3P-925-16FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 3-Ply 9.25\" × 16' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "3-Ply (1-3/4\"×9.25\") × 16'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 595,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 9.25,
+      "depthIn": 5.75
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 4877,
+      "beam_h": 235,
+      "plies": 3
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-1p-1187-10ft",
+    "sku": "BC-VLAM-1P-1187-10FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 1-Ply 11.875\" × 10' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "1-Ply (1-3/4\"×11.875\") × 10'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 155,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 11.875,
+      "depthIn": 2.25
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3048,
+      "beam_h": 302,
+      "plies": 1
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-2p-1187-12ft",
+    "sku": "BC-VLAM-2P-1187-12FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 2-Ply 11.875\" × 12' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "2-Ply (1-3/4\"×11.875\") × 12'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 373,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 11.875,
+      "depthIn": 4
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3658,
+      "beam_h": 302,
+      "plies": 2
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-3p-1187-16ft",
+    "sku": "BC-VLAM-3P-1187-16FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 3-Ply 11.875\" × 16' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "3-Ply (1-3/4\"×11.875\") × 16'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 746,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 11.875,
+      "depthIn": 5.75
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 4877,
+      "beam_h": 302,
+      "plies": 3
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-1p-1400-10ft",
+    "sku": "BC-VLAM-1P-1400-10FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 1-Ply 14\" × 10' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "1-Ply (1-3/4\"×14\") × 10'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 187,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 14,
+      "depthIn": 2.25
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3048,
+      "beam_h": 356,
+      "plies": 1
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-2p-1400-12ft",
+    "sku": "BC-VLAM-2P-1400-12FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 2-Ply 14\" × 12' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "2-Ply (1-3/4\"×14\") × 12'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 449,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 14,
+      "depthIn": 4
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3658,
+      "beam_h": 356,
+      "plies": 2
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-3p-1400-16ft",
+    "sku": "BC-VLAM-3P-1400-16FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 3-Ply 14\" × 16' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "3-Ply (1-3/4\"×14\") × 16'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 897,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 14,
+      "depthIn": 5.75
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 4877,
+      "beam_h": 356,
+      "plies": 3
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-1p-1600-10ft",
+    "sku": "BC-VLAM-1P-1600-10FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 1-Ply 16\" × 10' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "1-Ply (1-3/4\"×16\") × 10'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 218,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 16,
+      "depthIn": 2.25
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3048,
+      "beam_h": 406,
+      "plies": 1
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-2p-1600-12ft",
+    "sku": "BC-VLAM-2P-1600-12FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 2-Ply 16\" × 12' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "2-Ply (1-3/4\"×16\") × 12'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 524,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 16,
+      "depthIn": 4
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3658,
+      "beam_h": 406,
+      "plies": 2
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-3p-1600-16ft",
+    "sku": "BC-VLAM-3P-1600-16FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 3-Ply 16\" × 16' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "3-Ply (1-3/4\"×16\") × 16'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1048,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 16,
+      "depthIn": 5.75
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 4877,
+      "beam_h": 406,
+      "plies": 3
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-1p-1800-10ft",
+    "sku": "BC-VLAM-1P-1800-10FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 1-Ply 18\" × 10' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "1-Ply (1-3/4\"×18\") × 10'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 250,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 18,
+      "depthIn": 2.25
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3048,
+      "beam_h": 457,
+      "plies": 1
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-2p-1800-12ft",
+    "sku": "BC-VLAM-2P-1800-12FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 2-Ply 18\" × 12' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "2-Ply (1-3/4\"×18\") × 12'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 600,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 18,
+      "depthIn": 4
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 3658,
+      "beam_h": 457,
+      "plies": 2
+    }
+  },
+  {
+    "slug": "sku-bc-vlam-3p-1800-16ft",
+    "sku": "BC-VLAM-3P-1800-16FT",
+    "manufacturer": "Boise Cascade",
+    "series": "Versa-Lam 2.0 3100 LVL",
+    "name": "Boise Cascade 3-Ply 18\" × 16' Versa-Lam 2.0 3100 LVL Beam",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Engineered Wood > LVL Beams",
+    "retailChannel": "Home Depot Pro / Special Order",
+    "csiDivision": "06 17 13",
+    "nominalCallout": "3-Ply (1-3/4\"×18\") × 16'",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1200,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 18,
+      "depthIn": 5.75
+    },
+    "recipeId": "lumber-lvl-beam-truss",
+    "params": {
+      "beam_len": 4877,
+      "beam_h": 457,
+      "plies": 3
+    }
+  },
+  {
+    "slug": "sku-trx-trn-island-4x3",
+    "sku": "TRX-TRN-ISLAND-4X3",
+    "manufacturer": "Trex",
+    "series": "Transcend Island Mist 1×6",
+    "name": "Trex Transcend Island Mist 1×6 4' × 3' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "4' × 3' (6 Boards over 2×8 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 189,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 8.25,
+      "depthIn": 36
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 1219,
+      "bay_d": 914,
+      "joist_h": 184,
+      "boards": 6
+    }
+  },
+  {
+    "slug": "sku-trx-trn-havana-4x4",
+    "sku": "TRX-TRN-HAVANA-4X4",
+    "manufacturer": "Trex",
+    "series": "Transcend Havana Gold 1×6",
+    "name": "Trex Transcend Havana Gold 1×6 4' × 4' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "4' × 4' (8 Boards over 2×8 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 249,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 8.25,
+      "depthIn": 48
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 1219,
+      "bay_d": 1219,
+      "joist_h": 184,
+      "boards": 8
+    }
+  },
+  {
+    "slug": "sku-trx-trn-spiced-6x4",
+    "sku": "TRX-TRN-SPICED-6X4",
+    "manufacturer": "Trex",
+    "series": "Transcend Spiced Rum 1×6",
+    "name": "Trex Transcend Spiced Rum 1×6 6' × 4' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "6' × 4' (8 Boards over 2×10 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 369,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 10.25,
+      "depthIn": 48
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 1829,
+      "bay_d": 1219,
+      "joist_h": 235,
+      "boards": 8
+    }
+  },
+  {
+    "slug": "sku-trx-trn-rope-8x4",
+    "sku": "TRX-TRN-ROPE-8X4",
+    "manufacturer": "Trex",
+    "series": "Transcend Rope Swing 1×6",
+    "name": "Trex Transcend Rope Swing 1×6 8' × 4' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "8' × 4' (8 Boards over 2×10 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 489,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 10.25,
+      "depthIn": 48
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 2438,
+      "bay_d": 1219,
+      "joist_h": 235,
+      "boards": 8
+    }
+  },
+  {
+    "slug": "sku-trx-enh-clam-4x3",
+    "sku": "TRX-ENH-CLAM-4X3",
+    "manufacturer": "Trex",
+    "series": "Enhance Basics Clam Shell",
+    "name": "Trex Enhance Basics Clam Shell 4' × 3' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "4' × 3' (6 Boards over 2×8 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 129,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 8.25,
+      "depthIn": 36
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 1219,
+      "bay_d": 914,
+      "joist_h": 184,
+      "boards": 6
+    }
+  },
+  {
+    "slug": "sku-trx-enh-coast-6x4",
+    "sku": "TRX-ENH-COAST-6X4",
+    "manufacturer": "Trex",
+    "series": "Enhance Naturals Coastal Bluff",
+    "name": "Trex Enhance Naturals Coastal Bluff 6' × 4' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "6' × 4' (8 Boards over 2×8 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 259,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 8.25,
+      "depthIn": 48
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 1829,
+      "bay_d": 1219,
+      "joist_h": 184,
+      "boards": 8
+    }
+  },
+  {
+    "slug": "sku-tt-pro-pecan-4x4",
+    "sku": "TT-PRO-PECAN-4X4",
+    "manufacturer": "TimberTech",
+    "series": "PRO Reserve Driftwood 1×6",
+    "name": "TimberTech PRO Reserve Driftwood 1×6 4' × 4' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "4' × 4' (8 Boards over 2×8 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 269,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 8.25,
+      "depthIn": 48
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 1219,
+      "bay_d": 1219,
+      "joist_h": 184,
+      "boards": 8
+    }
+  },
+  {
+    "slug": "sku-tt-pro-slate-6x4",
+    "sku": "TT-PRO-SLATE-6X4",
+    "manufacturer": "TimberTech",
+    "series": "PRO Legacy Tigerwood 1×6",
+    "name": "TimberTech PRO Legacy Tigerwood 1×6 6' × 4' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "6' × 4' (8 Boards over 2×10 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 398,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 10.25,
+      "depthIn": 48
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 1829,
+      "bay_d": 1219,
+      "joist_h": 235,
+      "boards": 8
+    }
+  },
+  {
+    "slug": "sku-tt-azek-maho-8x4",
+    "sku": "TT-AZEK-MAHO-8X4",
+    "manufacturer": "TimberTech",
+    "series": "AZEK Vintage Mahogany PVC",
+    "name": "TimberTech AZEK Vintage Mahogany PVC 8' × 4' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "8' × 4' (8 Boards over 2×10 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 549,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 10.25,
+      "depthIn": 48
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 2438,
+      "bay_d": 1219,
+      "joist_h": 235,
+      "boards": 8
+    }
+  },
+  {
+    "slug": "sku-vrd-arm-grey-4x3",
+    "sku": "VRD-ARM-GREY-4X3",
+    "manufacturer": "Veranda",
+    "series": "ArmorGuard Harbor Gray",
+    "name": "Veranda ArmorGuard Harbor Gray 4' × 3' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "4' × 3' (6 Boards over 2×8 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 118,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 8.25,
+      "depthIn": 36
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 1219,
+      "bay_d": 914,
+      "joist_h": 184,
+      "boards": 6
+    }
+  },
+  {
+    "slug": "sku-vrd-arm-brz-6x4",
+    "sku": "VRD-ARM-BRZ-6X4",
+    "manufacturer": "Veranda",
+    "series": "ArmorGuard Brazilian Walnut",
+    "name": "Veranda ArmorGuard Brazilian Walnut 6' × 4' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "6' × 4' (8 Boards over 2×8 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 239,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 8.25,
+      "depthIn": 48
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 1829,
+      "bay_d": 1219,
+      "joist_h": 184,
+      "boards": 8
+    }
+  },
+  {
+    "slug": "sku-hd-pt-deck-8x5",
+    "sku": "HD-PT-DECK-8X5",
+    "manufacturer": "WeatherShield",
+    "series": "Pressure-Treated 5/4×6 Cedar-Tone",
+    "name": "WeatherShield Pressure-Treated 5/4×6 Cedar-Tone 8' × 5' Composite Decking Bay w/ PT Joists",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Composite Decking",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "8' × 5' (10 Boards over 2×10 Joists)",
+    "unitOfMeasure": "bay",
+    "estUnitPriceUsd": 219,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 10.25,
+      "depthIn": 60
+    },
+    "recipeId": "outdoor-composite-deck",
+    "params": {
+      "bay_w": 2438,
+      "bay_d": 1524,
+      "joist_h": 235,
+      "boards": 10
+    }
+  },
+  {
+    "slug": "sku-trx-rail-6ft-36h",
+    "sku": "TRX-RAIL-6FT-36H",
+    "manufacturer": "Trex",
+    "series": "Transcend Composite + Black Aluminum Rail",
+    "name": "Trex 6' × 36\" Transcend Composite + Black Aluminum Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "6'-0\" × 36\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 249,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 38.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 1829,
+      "rail_h": 914,
+      "balusters": 14
+    }
+  },
+  {
+    "slug": "sku-trx-rail-8ft-36h",
+    "sku": "TRX-RAIL-8FT-36H",
+    "manufacturer": "Trex",
+    "series": "Transcend Composite + Black Aluminum Rail",
+    "name": "Trex 8' × 36\" Transcend Composite + Black Aluminum Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "8'-0\" × 36\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 332,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 38.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 2438,
+      "rail_h": 914,
+      "balusters": 18
+    }
+  },
+  {
+    "slug": "sku-trx-rail-6ft-42h",
+    "sku": "TRX-RAIL-6FT-42H",
+    "manufacturer": "Trex",
+    "series": "Transcend Composite + Black Aluminum Rail",
+    "name": "Trex 6' × 42\" Transcend Composite + Black Aluminum Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "6'-0\" × 42\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 294,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 44.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 1829,
+      "rail_h": 1067,
+      "balusters": 14
+    }
+  },
+  {
+    "slug": "sku-trx-rail-8ft-42h",
+    "sku": "TRX-RAIL-8FT-42H",
+    "manufacturer": "Trex",
+    "series": "Transcend Composite + Black Aluminum Rail",
+    "name": "Trex 8' × 42\" Transcend Composite + Black Aluminum Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "8'-0\" × 42\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 392,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 44.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 2438,
+      "rail_h": 1067,
+      "balusters": 18
+    }
+  },
+  {
+    "slug": "sku-vrd-rail-6ft-36h",
+    "sku": "VRD-RAIL-6FT-36H",
+    "manufacturer": "Veranda",
+    "series": "Traditional White Vinyl + Black Baluster Rail",
+    "name": "Veranda 6' × 36\" Traditional White Vinyl + Black Baluster Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "6'-0\" × 36\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 148,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 38.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 1829,
+      "rail_h": 914,
+      "balusters": 14
+    }
+  },
+  {
+    "slug": "sku-vrd-rail-8ft-36h",
+    "sku": "VRD-RAIL-8FT-36H",
+    "manufacturer": "Veranda",
+    "series": "Traditional White Vinyl + Black Baluster Rail",
+    "name": "Veranda 8' × 36\" Traditional White Vinyl + Black Baluster Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "8'-0\" × 36\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 197,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 38.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 2438,
+      "rail_h": 914,
+      "balusters": 18
+    }
+  },
+  {
+    "slug": "sku-vrd-rail-6ft-42h",
+    "sku": "VRD-RAIL-6FT-42H",
+    "manufacturer": "Veranda",
+    "series": "Traditional White Vinyl + Black Baluster Rail",
+    "name": "Veranda 6' × 42\" Traditional White Vinyl + Black Baluster Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "6'-0\" × 42\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 175,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 44.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 1829,
+      "rail_h": 1067,
+      "balusters": 14
+    }
+  },
+  {
+    "slug": "sku-vrd-rail-8ft-42h",
+    "sku": "VRD-RAIL-8FT-42H",
+    "manufacturer": "Veranda",
+    "series": "Traditional White Vinyl + Black Baluster Rail",
+    "name": "Veranda 8' × 42\" Traditional White Vinyl + Black Baluster Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "8'-0\" × 42\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 233,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 44.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 2438,
+      "rail_h": 1067,
+      "balusters": 18
+    }
+  },
+  {
+    "slug": "sku-bar-rail-6ft-36h",
+    "sku": "BAR-RAIL-6FT-36H",
+    "manufacturer": "Barrette Outdoor Living",
+    "series": "Bella Premier Aluminum Deck Rail",
+    "name": "Barrette Outdoor Living 6' × 36\" Bella Premier Aluminum Deck Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "6'-0\" × 36\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 198,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 38.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 1829,
+      "rail_h": 914,
+      "balusters": 14
+    }
+  },
+  {
+    "slug": "sku-bar-rail-8ft-36h",
+    "sku": "BAR-RAIL-8FT-36H",
+    "manufacturer": "Barrette Outdoor Living",
+    "series": "Bella Premier Aluminum Deck Rail",
+    "name": "Barrette Outdoor Living 8' × 36\" Bella Premier Aluminum Deck Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "8'-0\" × 36\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 264,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 38.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 2438,
+      "rail_h": 914,
+      "balusters": 18
+    }
+  },
+  {
+    "slug": "sku-bar-rail-6ft-42h",
+    "sku": "BAR-RAIL-6FT-42H",
+    "manufacturer": "Barrette Outdoor Living",
+    "series": "Bella Premier Aluminum Deck Rail",
+    "name": "Barrette Outdoor Living 6' × 42\" Bella Premier Aluminum Deck Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "6'-0\" × 42\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 234,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 44.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 1829,
+      "rail_h": 1067,
+      "balusters": 14
+    }
+  },
+  {
+    "slug": "sku-bar-rail-8ft-42h",
+    "sku": "BAR-RAIL-8FT-42H",
+    "manufacturer": "Barrette Outdoor Living",
+    "series": "Bella Premier Aluminum Deck Rail",
+    "name": "Barrette Outdoor Living 8' × 42\" Bella Premier Aluminum Deck Rail Guardrail Kit",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Decking > Deck Railings",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 53 00",
+    "nominalCallout": "8'-0\" × 42\" IRC Guardrail",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 312,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 44.75,
+      "depthIn": 5
+    },
+    "recipeId": "outdoor-deck-railing",
+    "params": {
+      "rail_w": 2438,
+      "rail_h": 1067,
+      "balusters": 18
+    }
+  },
+  {
+    "slug": "sku-oe-ced-fnc-6x6",
+    "sku": "OE-CED-FNC-6X6",
+    "manufacturer": "Outdoor Essentials",
+    "series": "Western Red Cedar Dog-Ear Privacy Panel",
+    "name": "Outdoor Essentials 6' W × 6' H Western Red Cedar Dog-Ear Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "6' × 6' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 98,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 74.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 1829,
+      "panel_h": 1829,
+      "pickets": 12
+    }
+  },
+  {
+    "slug": "sku-oe-ced-fnc-8x6",
+    "sku": "OE-CED-FNC-8X6",
+    "manufacturer": "Outdoor Essentials",
+    "series": "Western Red Cedar Dog-Ear Privacy Panel",
+    "name": "Outdoor Essentials 8' W × 6' H Western Red Cedar Dog-Ear Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "8' × 6' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 131,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 74.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 2438,
+      "panel_h": 1829,
+      "pickets": 16
+    }
+  },
+  {
+    "slug": "sku-oe-ced-fnc-8x8",
+    "sku": "OE-CED-FNC-8X8",
+    "manufacturer": "Outdoor Essentials",
+    "series": "Western Red Cedar Dog-Ear Privacy Panel",
+    "name": "Outdoor Essentials 8' W × 8' H Western Red Cedar Dog-Ear Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "8' × 8' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 174,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 98.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 2438,
+      "panel_h": 2438,
+      "pickets": 16
+    }
+  },
+  {
+    "slug": "sku-oe-ced-fnc-6x5",
+    "sku": "OE-CED-FNC-6X5",
+    "manufacturer": "Outdoor Essentials",
+    "series": "Western Red Cedar Dog-Ear Privacy Panel",
+    "name": "Outdoor Essentials 6' W × 5' H Western Red Cedar Dog-Ear Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "6' × 5' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 82,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 62.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 1829,
+      "panel_h": 1524,
+      "pickets": 12
+    }
+  },
+  {
+    "slug": "sku-vrd-vin-fnc-6x6",
+    "sku": "VRD-VIN-FNC-6X6",
+    "manufacturer": "Veranda",
+    "series": "Bakersfield / Lyndon Vinyl Privacy Panel",
+    "name": "Veranda 6' W × 6' H Bakersfield / Lyndon Vinyl Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "6' × 6' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 129,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 74.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 1829,
+      "panel_h": 1829,
+      "pickets": 12
+    }
+  },
+  {
+    "slug": "sku-vrd-vin-fnc-8x6",
+    "sku": "VRD-VIN-FNC-8X6",
+    "manufacturer": "Veranda",
+    "series": "Bakersfield / Lyndon Vinyl Privacy Panel",
+    "name": "Veranda 8' W × 6' H Bakersfield / Lyndon Vinyl Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "8' × 6' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 172,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 74.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 2438,
+      "panel_h": 1829,
+      "pickets": 16
+    }
+  },
+  {
+    "slug": "sku-vrd-vin-fnc-8x8",
+    "sku": "VRD-VIN-FNC-8X8",
+    "manufacturer": "Veranda",
+    "series": "Bakersfield / Lyndon Vinyl Privacy Panel",
+    "name": "Veranda 8' W × 8' H Bakersfield / Lyndon Vinyl Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "8' × 8' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 229,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 98.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 2438,
+      "panel_h": 2438,
+      "pickets": 16
+    }
+  },
+  {
+    "slug": "sku-vrd-vin-fnc-6x5",
+    "sku": "VRD-VIN-FNC-6X5",
+    "manufacturer": "Veranda",
+    "series": "Bakersfield / Lyndon Vinyl Privacy Panel",
+    "name": "Veranda 6' W × 5' H Bakersfield / Lyndon Vinyl Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "6' × 5' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 108,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 62.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 1829,
+      "panel_h": 1524,
+      "pickets": 12
+    }
+  },
+  {
+    "slug": "sku-bar-ced-fnc-6x6",
+    "sku": "BAR-CED-FNC-6X6",
+    "manufacturer": "Barrette Outdoor Living",
+    "series": "Natural Cedar Shadowbox Privacy Panel",
+    "name": "Barrette Outdoor Living 6' W × 6' H Natural Cedar Shadowbox Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "6' × 6' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 114,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 74.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 1829,
+      "panel_h": 1829,
+      "pickets": 12
+    }
+  },
+  {
+    "slug": "sku-bar-ced-fnc-8x6",
+    "sku": "BAR-CED-FNC-8X6",
+    "manufacturer": "Barrette Outdoor Living",
+    "series": "Natural Cedar Shadowbox Privacy Panel",
+    "name": "Barrette Outdoor Living 8' W × 6' H Natural Cedar Shadowbox Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "8' × 6' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 152,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 74.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 2438,
+      "panel_h": 1829,
+      "pickets": 16
+    }
+  },
+  {
+    "slug": "sku-bar-ced-fnc-8x8",
+    "sku": "BAR-CED-FNC-8X8",
+    "manufacturer": "Barrette Outdoor Living",
+    "series": "Natural Cedar Shadowbox Privacy Panel",
+    "name": "Barrette Outdoor Living 8' W × 8' H Natural Cedar Shadowbox Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "8' × 8' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 203,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 98.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 2438,
+      "panel_h": 2438,
+      "pickets": 16
+    }
+  },
+  {
+    "slug": "sku-bar-ced-fnc-6x5",
+    "sku": "BAR-CED-FNC-6X5",
+    "manufacturer": "Barrette Outdoor Living",
+    "series": "Natural Cedar Shadowbox Privacy Panel",
+    "name": "Barrette Outdoor Living 6' W × 5' H Natural Cedar Shadowbox Privacy Panel w/ 4×4 Posts",
+    "trade": "outdoor",
+    "retailCategory": "Lumber & Composites > Fencing > Wood & Vinyl Fence Panels",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "32 31 29",
+    "nominalCallout": "6' × 5' Privacy Fence Panel",
+    "unitOfMeasure": "panel",
+    "estUnitPriceUsd": 95,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 62.4,
+      "depthIn": 4.25
+    },
+    "recipeId": "outdoor-privacy-fence",
+    "params": {
+      "panel_w": 1829,
+      "panel_h": 1524,
+      "pickets": 12
+    }
+  },
+  {
+    "slug": "sku-yrd-prg-10x10",
+    "sku": "YRD-PRG-10X10",
+    "manufacturer": "Yardistry",
+    "series": "Meridian 6×6 Cedar Pergola",
+    "name": "Yardistry 10' × 10' Meridian 6×6 Cedar Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "10' × 10' × 8.5' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 1599,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 102,
+      "depthIn": 120
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 3048,
+      "perg_d": 3048,
+      "perg_h": 2591,
+      "rafters": 6
+    }
+  },
+  {
+    "slug": "sku-yrd-prg-12x10",
+    "sku": "YRD-PRG-12X10",
+    "manufacturer": "Yardistry",
+    "series": "Meridian 6×6 Cedar Pergola",
+    "name": "Yardistry 12' × 10' Meridian 6×6 Cedar Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "12' × 10' × 8.5' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 1899,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 102,
+      "depthIn": 120
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 3658,
+      "perg_d": 3048,
+      "perg_h": 2591,
+      "rafters": 8
+    }
+  },
+  {
+    "slug": "sku-yrd-prg-12x12",
+    "sku": "YRD-PRG-12X12",
+    "manufacturer": "Yardistry",
+    "series": "Meridian 6×6 Grand Cedar Pergola",
+    "name": "Yardistry 12' × 12' Meridian 6×6 Grand Cedar Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "12' × 12' × 8.5' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 2199,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 102,
+      "depthIn": 144
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 3658,
+      "perg_d": 3658,
+      "perg_h": 2591,
+      "rafters": 8
+    }
+  },
+  {
+    "slug": "sku-yrd-prg-14x12",
+    "sku": "YRD-PRG-14X12",
+    "manufacturer": "Yardistry",
+    "series": "Meridian 6×6 Estate Cedar Pergola",
+    "name": "Yardistry 14' × 12' Meridian 6×6 Estate Cedar Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "14' × 12' × 9' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 2599,
+    "dimensionsImperial": {
+      "widthIn": 168,
+      "heightIn": 108,
+      "depthIn": 144
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 4267,
+      "perg_d": 3658,
+      "perg_h": 2743,
+      "rafters": 10
+    }
+  },
+  {
+    "slug": "sku-yrd-prg-14x10",
+    "sku": "YRD-PRG-14X10",
+    "manufacturer": "Yardistry",
+    "series": "Meridian 6×6 Patio Cedar Pergola",
+    "name": "Yardistry 14' × 10' Meridian 6×6 Patio Cedar Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "14' × 10' × 8.5' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 2199,
+    "dimensionsImperial": {
+      "widthIn": 168,
+      "heightIn": 102,
+      "depthIn": 120
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 4267,
+      "perg_d": 3048,
+      "perg_h": 2591,
+      "rafters": 9
+    }
+  },
+  {
+    "slug": "sku-byd-prg-10x10",
+    "sku": "BYD-PRG-10X10",
+    "manufacturer": "Backyard Discovery",
+    "series": "Beaumont All-Cedar Pergola",
+    "name": "Backyard Discovery 10' × 10' Beaumont All-Cedar Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "10' × 10' × 8' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 1399,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 96,
+      "depthIn": 120
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 3048,
+      "perg_d": 3048,
+      "perg_h": 2438,
+      "rafters": 6
+    }
+  },
+  {
+    "slug": "sku-byd-prg-12x10",
+    "sku": "BYD-PRG-12X10",
+    "manufacturer": "Backyard Discovery",
+    "series": "Beaumont All-Cedar Pergola",
+    "name": "Backyard Discovery 12' × 10' Beaumont All-Cedar Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "12' × 10' × 8' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 1699,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 96,
+      "depthIn": 120
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 3658,
+      "perg_d": 3048,
+      "perg_h": 2438,
+      "rafters": 8
+    }
+  },
+  {
+    "slug": "sku-byd-prg-12x12",
+    "sku": "BYD-PRG-12X12",
+    "manufacturer": "Backyard Discovery",
+    "series": "Beaumont Square All-Cedar Pergola",
+    "name": "Backyard Discovery 12' × 12' Beaumont Square All-Cedar Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "12' × 12' × 8.5' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 1899,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 102,
+      "depthIn": 144
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 3658,
+      "perg_d": 3658,
+      "perg_h": 2591,
+      "rafters": 8
+    }
+  },
+  {
+    "slug": "sku-byd-prg-14x10",
+    "sku": "BYD-PRG-14X10",
+    "manufacturer": "Backyard Discovery",
+    "series": "Ashford Heavy-Timber Cedar Pergola",
+    "name": "Backyard Discovery 14' × 10' Ashford Heavy-Timber Cedar Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "14' × 10' × 8.5' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 2099,
+    "dimensionsImperial": {
+      "widthIn": 168,
+      "heightIn": 102,
+      "depthIn": 120
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 4267,
+      "perg_d": 3048,
+      "perg_h": 2591,
+      "rafters": 9
+    }
+  },
+  {
+    "slug": "sku-byd-prg-14x12",
+    "sku": "BYD-PRG-14X12",
+    "manufacturer": "Backyard Discovery",
+    "series": "Ashford Grand Cedar Pergola",
+    "name": "Backyard Discovery 14' × 12' Ashford Grand Cedar Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "14' × 12' × 9' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 2499,
+    "dimensionsImperial": {
+      "widthIn": 168,
+      "heightIn": 108,
+      "depthIn": 144
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 4267,
+      "perg_d": 3658,
+      "perg_h": 2743,
+      "rafters": 10
+    }
+  },
+  {
+    "slug": "sku-hd-prg-10x10-v",
+    "sku": "HD-PRG-10X10-V",
+    "manufacturer": "Veranda",
+    "series": "10' × 10' White Vinyl Maintenance-Free Pergola",
+    "name": "Veranda 10' × 10' 10' × 10' White Vinyl Maintenance-Free Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "10' × 10' × 8.5' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 1799,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 102,
+      "depthIn": 120
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 3048,
+      "perg_d": 3048,
+      "perg_h": 2591,
+      "rafters": 6
+    }
+  },
+  {
+    "slug": "sku-hd-prg-12x12-v",
+    "sku": "HD-PRG-12X12-V",
+    "manufacturer": "Veranda",
+    "series": "12' × 12' White Vinyl Maintenance-Free Pergola",
+    "name": "Veranda 12' × 12' 12' × 12' White Vinyl Maintenance-Free Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "12' × 12' × 8.5' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 2299,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 102,
+      "depthIn": 144
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 3658,
+      "perg_d": 3658,
+      "perg_h": 2591,
+      "rafters": 8
+    }
+  },
+  {
+    "slug": "sku-hd-prg-14x12-v",
+    "sku": "HD-PRG-14X12-V",
+    "manufacturer": "Veranda",
+    "series": "14' × 12' Grand Vinyl Maintenance-Free Pergola",
+    "name": "Veranda 14' × 12' 14' × 12' Grand Vinyl Maintenance-Free Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "14' × 12' × 9' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 2699,
+    "dimensionsImperial": {
+      "widthIn": 168,
+      "heightIn": 108,
+      "depthIn": 144
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 4267,
+      "perg_d": 3658,
+      "perg_h": 2743,
+      "rafters": 10
+    }
+  },
+  {
+    "slug": "sku-sun-prg-12x10",
+    "sku": "SUN-PRG-12X10",
+    "manufacturer": "Sunjoy",
+    "series": "SummerCove 12' × 10' Cedar-Frame Shade Pergola",
+    "name": "Sunjoy 12' × 10' SummerCove 12' × 10' Cedar-Frame Shade Pergola Shade Structure",
+    "trade": "outdoor",
+    "retailCategory": "Outdoors > Gazebos, Pergolas & Canopies > Pergolas",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "06 13 00",
+    "nominalCallout": "12' × 10' × 8.5' Cedar Pergola",
+    "unitOfMeasure": "kit",
+    "estUnitPriceUsd": 1549,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 102,
+      "depthIn": 120
+    },
+    "recipeId": "outdoor-cedar-pergola",
+    "params": {
+      "perg_w": 3658,
+      "perg_d": 3048,
+      "perg_h": 2591,
+      "rafters": 8
+    }
+  }
+]

@@ -1,0 +1,1888 @@
+[
+  {
+    "slug": "sku-hb-b18-shk",
+    "sku": "HB-B18-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale / Shaker White Base",
+    "name": "Hampton Bay 18\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B18)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B18 (18\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 229,
+    "dimensionsImperial": {
+      "widthIn": 18,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 457,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-hb-b24-shk",
+    "sku": "HB-B24-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale / Shaker White Base",
+    "name": "Hampton Bay 24\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B24)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B24 (24\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 268,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 610,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-hb-b30-shk",
+    "sku": "HB-B30-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale / Shaker White Base",
+    "name": "Hampton Bay 30\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B30)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B30 (30\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 307,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 762,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-hb-b36-shk",
+    "sku": "HB-B36-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale / Shaker White Base",
+    "name": "Hampton Bay 36\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B36)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B36 (36\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 346,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 914,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-hb-b42-shk",
+    "sku": "HB-B42-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale / Shaker White Base",
+    "name": "Hampton Bay 42\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B42)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B42 (42\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 385,
+    "dimensionsImperial": {
+      "widthIn": 42,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 1067,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-hb-b48-shk",
+    "sku": "HB-B48-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale / Shaker White Base",
+    "name": "Hampton Bay 48\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B48)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B48 (48\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 424,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 1219,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-km-b18-shk",
+    "sku": "KM-B18-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Shaker Base",
+    "name": "KraftMaid 18\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B18)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B18 (18\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 419,
+    "dimensionsImperial": {
+      "widthIn": 18,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 457,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-km-b24-shk",
+    "sku": "KM-B24-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Shaker Base",
+    "name": "KraftMaid 24\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B24)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B24 (24\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 491,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 610,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-km-b30-shk",
+    "sku": "KM-B30-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Shaker Base",
+    "name": "KraftMaid 30\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B30)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B30 (30\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 563,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 762,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-km-b36-shk",
+    "sku": "KM-B36-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Shaker Base",
+    "name": "KraftMaid 36\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B36)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B36 (36\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 635,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 914,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-km-b42-shk",
+    "sku": "KM-B42-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Shaker Base",
+    "name": "KraftMaid 42\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B42)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B42 (42\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 707,
+    "dimensionsImperial": {
+      "widthIn": 42,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 1067,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-km-b48-shk",
+    "sku": "KM-B48-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Shaker Base",
+    "name": "KraftMaid 48\" × 36\" Shaker Base Kitchen Cabinet w/ Quartz Top (B48)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Base Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "B48 (48\" W × 34.5\" H + 1.5\" Top × 25\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 779,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 36,
+      "depthIn": 25
+    },
+    "recipeId": "cabinet-base-shaker",
+    "params": {
+      "cab_w": 1219,
+      "cab_h": 914,
+      "cab_d": 635
+    }
+  },
+  {
+    "slug": "sku-hb-w1830-shk",
+    "sku": "HB-W1830-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale Shaker Upper Wall",
+    "name": "Hampton Bay 18\" × 30\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W1830)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W1830 (18\" W × 30\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 189,
+    "dimensionsImperial": {
+      "widthIn": 18,
+      "heightIn": 30,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 457,
+      "cab_h": 762,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-hb-w2430-shk",
+    "sku": "HB-W2430-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale Shaker Upper Wall",
+    "name": "Hampton Bay 24\" × 30\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W2430)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W2430 (24\" W × 30\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 206,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 30,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 610,
+      "cab_h": 762,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-hb-w3030-shk",
+    "sku": "HB-W3030-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale Shaker Upper Wall",
+    "name": "Hampton Bay 30\" × 30\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3030)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3030 (30\" W × 30\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 223,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 30,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 762,
+      "cab_h": 762,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-hb-w3630-shk",
+    "sku": "HB-W3630-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale Shaker Upper Wall",
+    "name": "Hampton Bay 36\" × 30\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3630)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3630 (36\" W × 30\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 240,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 30,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 914,
+      "cab_h": 762,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-hb-w3036-shk",
+    "sku": "HB-W3036-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale Shaker Upper Wall",
+    "name": "Hampton Bay 30\" × 36\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3036)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3036 (30\" W × 36\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 250,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 36,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 762,
+      "cab_h": 914,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-hb-w3636-shk",
+    "sku": "HB-W3636-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale Shaker Upper Wall",
+    "name": "Hampton Bay 36\" × 36\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3636)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3636 (36\" W × 36\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 267,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 36,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 914,
+      "cab_h": 914,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-hb-w3042-shk",
+    "sku": "HB-W3042-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale Shaker Upper Wall",
+    "name": "Hampton Bay 30\" × 42\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3042)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3042 (30\" W × 42\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 277,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 42,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 762,
+      "cab_h": 1067,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-hb-w3642-shk",
+    "sku": "HB-W3642-SHK",
+    "manufacturer": "Hampton Bay",
+    "series": "Avondale Shaker Upper Wall",
+    "name": "Hampton Bay 36\" × 42\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3642)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3642 (36\" W × 42\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 294,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 42,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 914,
+      "cab_h": 1067,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-km-w1830-shk",
+    "sku": "KM-W1830-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Upper Wall",
+    "name": "KraftMaid 18\" × 30\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W1830)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W1830 (18\" W × 30\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 322,
+    "dimensionsImperial": {
+      "widthIn": 18,
+      "heightIn": 30,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 457,
+      "cab_h": 762,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-km-w2430-shk",
+    "sku": "KM-W2430-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Upper Wall",
+    "name": "KraftMaid 24\" × 30\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W2430)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W2430 (24\" W × 30\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 351,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 30,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 610,
+      "cab_h": 762,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-km-w3030-shk",
+    "sku": "KM-W3030-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Upper Wall",
+    "name": "KraftMaid 30\" × 30\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3030)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3030 (30\" W × 30\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 379,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 30,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 762,
+      "cab_h": 762,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-km-w3630-shk",
+    "sku": "KM-W3630-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Upper Wall",
+    "name": "KraftMaid 36\" × 30\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3630)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3630 (36\" W × 30\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 408,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 30,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 914,
+      "cab_h": 762,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-km-w3036-shk",
+    "sku": "KM-W3036-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Upper Wall",
+    "name": "KraftMaid 30\" × 36\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3036)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3036 (30\" W × 36\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 425,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 36,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 762,
+      "cab_h": 914,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-km-w3636-shk",
+    "sku": "KM-W3636-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Upper Wall",
+    "name": "KraftMaid 36\" × 36\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3636)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3636 (36\" W × 36\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 454,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 36,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 914,
+      "cab_h": 914,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-km-w3042-shk",
+    "sku": "KM-W3042-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Upper Wall",
+    "name": "KraftMaid 30\" × 42\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3042)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3042 (30\" W × 42\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 471,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 42,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 762,
+      "cab_h": 1067,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-km-w3642-shk",
+    "sku": "KM-W3642-SHK",
+    "manufacturer": "KraftMaid",
+    "series": "Deveron Maple Upper Wall",
+    "name": "KraftMaid 36\" × 42\" Upper Wall Shaker Kitchen Cabinet w/ Crown (W3642)",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Cabinets > Wall Cabinets",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "W3642 (36\" W × 42\" H × 13\" D)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 499,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 42,
+      "depthIn": 13
+    },
+    "recipeId": "cabinet-wall-shaker",
+    "params": {
+      "cab_w": 914,
+      "cab_h": 1067,
+      "cab_d": 330
+    }
+  },
+  {
+    "slug": "sku-gb-van-24s",
+    "sku": "GB-VAN-24S",
+    "manufacturer": "Glacier Bay",
+    "series": "Everdean Bath Vanity",
+    "name": "Glacier Bay 24\" Single-Basin Bath Vanity w/ Quartz Top & Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathroom Vanities > Vanities with Tops",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "24\" × 19\" Single-Sink Vanity",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 349,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 34,
+      "depthIn": 19
+    },
+    "recipeId": "cabinet-vanity-sink",
+    "params": {
+      "vanity_w": 610,
+      "vanity_h": 864,
+      "vanity_d": 483,
+      "sinks": 1
+    }
+  },
+  {
+    "slug": "sku-gb-van-30s",
+    "sku": "GB-VAN-30S",
+    "manufacturer": "Glacier Bay",
+    "series": "Everdean Bath Vanity",
+    "name": "Glacier Bay 30\" Single-Basin Bath Vanity w/ Quartz Top & Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathroom Vanities > Vanities with Tops",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "30\" × 22\" Single-Sink Vanity",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 429,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 34,
+      "depthIn": 22
+    },
+    "recipeId": "cabinet-vanity-sink",
+    "params": {
+      "vanity_w": 762,
+      "vanity_h": 864,
+      "vanity_d": 559,
+      "sinks": 1
+    }
+  },
+  {
+    "slug": "sku-gb-van-36s",
+    "sku": "GB-VAN-36S",
+    "manufacturer": "Glacier Bay",
+    "series": "Everdean Bath Vanity",
+    "name": "Glacier Bay 36\" Single-Basin Bath Vanity w/ Quartz Top & Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathroom Vanities > Vanities with Tops",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "36\" × 22\" Single-Sink Vanity",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 529,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 34,
+      "depthIn": 22
+    },
+    "recipeId": "cabinet-vanity-sink",
+    "params": {
+      "vanity_w": 914,
+      "vanity_h": 864,
+      "vanity_d": 559,
+      "sinks": 1
+    }
+  },
+  {
+    "slug": "sku-hdc-van-36s",
+    "sku": "HDC-VAN-36S",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Ashburn Navy Vanity",
+    "name": "Home Decorators Collection 36\" Single-Basin Bath Vanity w/ Quartz Top & Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathroom Vanities > Vanities with Tops",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "36\" × 22\" Single-Sink Vanity",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 799,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 34,
+      "depthIn": 22
+    },
+    "recipeId": "cabinet-vanity-sink",
+    "params": {
+      "vanity_w": 914,
+      "vanity_h": 864,
+      "vanity_d": 559,
+      "sinks": 1
+    }
+  },
+  {
+    "slug": "sku-hdc-van-48s",
+    "sku": "HDC-VAN-48S",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Ashburn Navy Vanity",
+    "name": "Home Decorators Collection 48\" Single-Basin Bath Vanity w/ Quartz Top & Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathroom Vanities > Vanities with Tops",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "48\" × 22\" Single-Sink Vanity",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 999,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 34,
+      "depthIn": 22
+    },
+    "recipeId": "cabinet-vanity-sink",
+    "params": {
+      "vanity_w": 1219,
+      "vanity_h": 864,
+      "vanity_d": 559,
+      "sinks": 1
+    }
+  },
+  {
+    "slug": "sku-hdc-van-48d",
+    "sku": "HDC-VAN-48D",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Ashburn Double Vanity",
+    "name": "Home Decorators Collection 48\" Double-Basin Bath Vanity w/ Quartz Top & Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathroom Vanities > Vanities with Tops",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "48\" × 22\" Double-Sink Vanity",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1199,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 34,
+      "depthIn": 22
+    },
+    "recipeId": "cabinet-vanity-sink",
+    "params": {
+      "vanity_w": 1219,
+      "vanity_h": 864,
+      "vanity_d": 559,
+      "sinks": 2
+    }
+  },
+  {
+    "slug": "sku-hdc-van-60d",
+    "sku": "HDC-VAN-60D",
+    "manufacturer": "Home Decorators Collection",
+    "series": "Ashburn 60\" Double Vanity",
+    "name": "Home Decorators Collection 60\" Double-Basin Bath Vanity w/ Quartz Top & Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathroom Vanities > Vanities with Tops",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "12 35 30",
+    "nominalCallout": "60\" × 22\" Double-Sink Vanity",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1499,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 34,
+      "depthIn": 22
+    },
+    "recipeId": "cabinet-vanity-sink",
+    "params": {
+      "vanity_w": 1524,
+      "vanity_h": 864,
+      "vanity_d": 559,
+      "sinks": 2
+    }
+  },
+  {
+    "slug": "sku-kra-khf200-30",
+    "sku": "KRA-KHF200-30",
+    "manufacturer": "Kraus",
+    "series": "Standart PRO 16-Ga Farmhouse",
+    "name": "Kraus 30\" × 21\" Stainless Apron Kitchen Sink + High-Arc Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Sinks > Farmhouse Kitchen Sinks",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 13",
+    "nominalCallout": "30\" × 21\" × 10\" Deep Sink",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 449,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 25,
+      "depthIn": 21
+    },
+    "recipeId": "fixture-kitchen-sink",
+    "params": {
+      "sink_w": 762,
+      "sink_d": 533,
+      "basin_h": 254
+    }
+  },
+  {
+    "slug": "sku-kra-khf200-33",
+    "sku": "KRA-KHF200-33",
+    "manufacturer": "Kraus",
+    "series": "Standart PRO 16-Ga Farmhouse",
+    "name": "Kraus 33\" × 21\" Stainless Apron Kitchen Sink + High-Arc Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Sinks > Farmhouse Kitchen Sinks",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 13",
+    "nominalCallout": "33\" × 21\" × 10\" Deep Sink",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 479,
+    "dimensionsImperial": {
+      "widthIn": 33,
+      "heightIn": 25,
+      "depthIn": 21
+    },
+    "recipeId": "fixture-kitchen-sink",
+    "params": {
+      "sink_w": 838,
+      "sink_d": 533,
+      "basin_h": 254
+    }
+  },
+  {
+    "slug": "sku-kra-khf200-36",
+    "sku": "KRA-KHF200-36",
+    "manufacturer": "Kraus",
+    "series": "Standart PRO 16-Ga Farmhouse",
+    "name": "Kraus 36\" × 21\" Stainless Apron Kitchen Sink + High-Arc Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Sinks > Farmhouse Kitchen Sinks",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 13",
+    "nominalCallout": "36\" × 21\" × 10\" Deep Sink",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 529,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 25,
+      "depthIn": 21
+    },
+    "recipeId": "fixture-kitchen-sink",
+    "params": {
+      "sink_w": 914,
+      "sink_d": 533,
+      "basin_h": 254
+    }
+  },
+  {
+    "slug": "sku-koh-vault-33",
+    "sku": "KOH-VAULT-33",
+    "manufacturer": "Kohler",
+    "series": "Vault Apron-Front Stainless",
+    "name": "Kohler 33\" × 22\" Stainless Apron Kitchen Sink + High-Arc Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Sinks > Farmhouse Kitchen Sinks",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 13",
+    "nominalCallout": "33\" × 22\" × 9.5\" Deep Sink",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 699,
+    "dimensionsImperial": {
+      "widthIn": 33,
+      "heightIn": 24.5,
+      "depthIn": 22
+    },
+    "recipeId": "fixture-kitchen-sink",
+    "params": {
+      "sink_w": 838,
+      "sink_d": 559,
+      "basin_h": 241
+    }
+  },
+  {
+    "slug": "sku-gb-sink-33ss",
+    "sku": "GB-SINK-33SS",
+    "manufacturer": "Glacier Bay",
+    "series": "All-in-One 18-Ga Stainless + Faucet",
+    "name": "Glacier Bay 33\" × 22\" Stainless Apron Kitchen Sink + High-Arc Faucet",
+    "trade": "fixtures",
+    "retailCategory": "Kitchen > Kitchen Sinks > Farmhouse Kitchen Sinks",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 13",
+    "nominalCallout": "33\" × 22\" × 9\" Deep Sink",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 269,
+    "dimensionsImperial": {
+      "widthIn": 33,
+      "heightIn": 24,
+      "depthIn": 22
+    },
+    "recipeId": "fixture-kitchen-sink",
+    "params": {
+      "sink_w": 838,
+      "sink_d": 559,
+      "basin_h": 229
+    }
+  },
+  {
+    "slug": "sku-koh-k3999-el",
+    "sku": "KOH-K3999-EL",
+    "manufacturer": "Kohler",
+    "series": "Highline Classic 1.28 GPF",
+    "name": "Kohler Highline Classic 1.28 GPF Elongated Two-Piece Toilet (1.28 GPF)",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Toilets > Two-Piece Toilets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 13",
+    "nominalCallout": "16.5\" Chair-Height Elongated (12\" Rough-In)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 299,
+    "dimensionsImperial": {
+      "widthIn": 18,
+      "heightIn": 31.25,
+      "depthIn": 29.5
+    },
+    "recipeId": "fixture-toilet-two-piece",
+    "params": {
+      "total_d": 749,
+      "tank_w": 457,
+      "total_h": 794,
+      "seat_h": 419
+    }
+  },
+  {
+    "slug": "sku-as-cadet3-el",
+    "sku": "AS-CADET3-EL",
+    "manufacturer": "American Standard",
+    "series": "Cadet 3 Right-Height Elongated",
+    "name": "American Standard Cadet 3 Right-Height Elongated Elongated Two-Piece Toilet (1.28 GPF)",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Toilets > Two-Piece Toilets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 13",
+    "nominalCallout": "16.5\" Chair-Height Elongated (12\" Rough-In)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 249,
+    "dimensionsImperial": {
+      "widthIn": 17.25,
+      "heightIn": 30.25,
+      "depthIn": 28.25
+    },
+    "recipeId": "fixture-toilet-two-piece",
+    "params": {
+      "total_d": 718,
+      "tank_w": 438,
+      "total_h": 768,
+      "seat_h": 419
+    }
+  },
+  {
+    "slug": "sku-gb-n2428e-el",
+    "sku": "GB-N2428E-EL",
+    "manufacturer": "Glacier Bay",
+    "series": "2-Piece 1.28 GPF Chair-Height",
+    "name": "Glacier Bay 2-Piece 1.28 GPF Chair-Height Elongated Two-Piece Toilet (1.28 GPF)",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Toilets > Two-Piece Toilets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 13",
+    "nominalCallout": "16.5\" Chair-Height Elongated (12\" Rough-In)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 129,
+    "dimensionsImperial": {
+      "widthIn": 17.5,
+      "heightIn": 30.5,
+      "depthIn": 28
+    },
+    "recipeId": "fixture-toilet-two-piece",
+    "params": {
+      "total_d": 711,
+      "tank_w": 445,
+      "total_h": 775,
+      "seat_h": 419
+    }
+  },
+  {
+    "slug": "sku-toto-drake-el",
+    "sku": "TOTO-DRAKE-EL",
+    "manufacturer": "TOTO",
+    "series": "Drake Tornado Flush Elongated",
+    "name": "TOTO Drake Tornado Flush Elongated Elongated Two-Piece Toilet (1.28 GPF)",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Toilets > Two-Piece Toilets",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 13",
+    "nominalCallout": "16.1\" Chair-Height Elongated (12\" Rough-In)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 389,
+    "dimensionsImperial": {
+      "widthIn": 17.2,
+      "heightIn": 30.1,
+      "depthIn": 28.4
+    },
+    "recipeId": "fixture-toilet-two-piece",
+    "params": {
+      "total_d": 721,
+      "tank_w": 437,
+      "total_h": 765,
+      "seat_h": 409
+    }
+  },
+  {
+    "slug": "sku-koh-k715-6030",
+    "sku": "KOH-K715-6030",
+    "manufacturer": "Kohler",
+    "series": "Villager Cast-Iron Alcove",
+    "name": "Kohler 60\" × 30.25\" Villager Cast-Iron Alcove Bathtub",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathtubs > Alcove Bathtubs",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 19",
+    "nominalCallout": "60\" × 30.25\" × 14\" Alcove Tub",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 798,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 15,
+      "depthIn": 30.25
+    },
+    "recipeId": "fixture-alcove-bathtub",
+    "params": {
+      "tub_w": 1524,
+      "tub_d": 768,
+      "tub_h": 356
+    }
+  },
+  {
+    "slug": "sku-koh-und-6032",
+    "sku": "KOH-UND-6032",
+    "manufacturer": "Kohler",
+    "series": "Underscore Deep Soaking Alcove",
+    "name": "Kohler 60\" × 32\" Underscore Deep Soaking Alcove Bathtub",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathtubs > Alcove Bathtubs",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 19",
+    "nominalCallout": "60\" × 32\" × 19\" Alcove Tub",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 989,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 20,
+      "depthIn": 32
+    },
+    "recipeId": "fixture-alcove-bathtub",
+    "params": {
+      "tub_w": 1524,
+      "tub_d": 813,
+      "tub_h": 483
+    }
+  },
+  {
+    "slug": "sku-str-ens-6032",
+    "sku": "STR-ENS-6032",
+    "manufacturer": "Sterling",
+    "series": "Ensemble Vikrell Alcove Tub",
+    "name": "Sterling 60\" × 32\" Ensemble Vikrell Alcove Tub Bathtub",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathtubs > Alcove Bathtubs",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 19",
+    "nominalCallout": "60\" × 32\" × 18\" Alcove Tub",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 498,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 19,
+      "depthIn": 32
+    },
+    "recipeId": "fixture-alcove-bathtub",
+    "params": {
+      "tub_w": 1524,
+      "tub_d": 813,
+      "tub_h": 457
+    }
+  },
+  {
+    "slug": "sku-dlt-400-6032",
+    "sku": "DLT-400-6032",
+    "manufacturer": "Delta",
+    "series": "Classic 400 Acrylic Alcove Tub",
+    "name": "Delta 60\" × 32\" Classic 400 Acrylic Alcove Tub Bathtub",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathtubs > Alcove Bathtubs",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 19",
+    "nominalCallout": "60\" × 32\" × 16\" Alcove Tub",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 449,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 17,
+      "depthIn": 32
+    },
+    "recipeId": "fixture-alcove-bathtub",
+    "params": {
+      "tub_w": 1524,
+      "tub_d": 813,
+      "tub_h": 406
+    }
+  },
+  {
+    "slug": "sku-koh-und-6636",
+    "sku": "KOH-UND-6636",
+    "manufacturer": "Kohler",
+    "series": "Underscore 66\" × 36\" Extra-Deep Tub",
+    "name": "Kohler 66\" × 36\" Underscore 66\" × 36\" Extra-Deep Tub Bathtub",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Bathtubs > Alcove Bathtubs",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 19",
+    "nominalCallout": "66\" × 36\" × 20\" Alcove Tub",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1298,
+    "dimensionsImperial": {
+      "widthIn": 66,
+      "heightIn": 21,
+      "depthIn": 36
+    },
+    "recipeId": "fixture-alcove-bathtub",
+    "params": {
+      "tub_w": 1676,
+      "tub_d": 914,
+      "tub_h": 508
+    }
+  },
+  {
+    "slug": "sku-drl-unid-3636",
+    "sku": "DRL-UNID-3636",
+    "manufacturer": "DreamLine",
+    "series": "Unidoor Frameless Corner Shower",
+    "name": "DreamLine 36\" × 36\" Frameless Glass Walk-In Shower Enclosure",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Showers > Shower Enclosures & Kits",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 23",
+    "nominalCallout": "36\" × 36\" × 79\" Walk-In Shower",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1099,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 79,
+      "depthIn": 36
+    },
+    "recipeId": "fixture-walkin-shower",
+    "params": {
+      "shower_w": 914,
+      "shower_d": 914,
+      "shower_h": 2007
+    }
+  },
+  {
+    "slug": "sku-drl-unid-4836",
+    "sku": "DRL-UNID-4836",
+    "manufacturer": "DreamLine",
+    "series": "Unidoor-X 48\" × 36\" Frameless Shower",
+    "name": "DreamLine 48\" × 36\" Frameless Glass Walk-In Shower Enclosure",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Showers > Shower Enclosures & Kits",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 23",
+    "nominalCallout": "48\" × 36\" × 80\" Walk-In Shower",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1299,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 80,
+      "depthIn": 36
+    },
+    "recipeId": "fixture-walkin-shower",
+    "params": {
+      "shower_w": 1219,
+      "shower_d": 914,
+      "shower_h": 2032
+    }
+  },
+  {
+    "slug": "sku-drl-unid-6032",
+    "sku": "DRL-UNID-6032",
+    "manufacturer": "DreamLine",
+    "series": "Enigma / Unidoor 60\" × 32\" Tub-Replace Shower",
+    "name": "DreamLine 60\" × 32\" Frameless Glass Walk-In Shower Enclosure",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Showers > Shower Enclosures & Kits",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 23",
+    "nominalCallout": "60\" × 32\" × 80\" Walk-In Shower",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1449,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 80,
+      "depthIn": 32
+    },
+    "recipeId": "fixture-walkin-shower",
+    "params": {
+      "shower_w": 1524,
+      "shower_d": 813,
+      "shower_h": 2032
+    }
+  },
+  {
+    "slug": "sku-dlt-simp-6036",
+    "sku": "DLT-SIMP-6036",
+    "manufacturer": "Delta",
+    "series": "SimplyQ 60\" × 36\" Walk-In Glass Shower Kit",
+    "name": "Delta 60\" × 36\" Frameless Glass Walk-In Shower Enclosure",
+    "trade": "fixtures",
+    "retailCategory": "Bath > Showers > Shower Enclosures & Kits",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 41 23",
+    "nominalCallout": "60\" × 36\" × 80\" Walk-In Shower",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1349,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 80,
+      "depthIn": 36
+    },
+    "recipeId": "fixture-walkin-shower",
+    "params": {
+      "shower_w": 1524,
+      "shower_d": 914,
+      "shower_h": 2032
+    }
+  },
+  {
+    "slug": "sku-rhm-xg40t06",
+    "sku": "RHM-XG40T06",
+    "manufacturer": "Rheem",
+    "series": "Performance 40-Gal Tall Gas",
+    "name": "Rheem Performance 40-Gal Tall Gas 40-Gallon Residential Storage Water Heater",
+    "trade": "fixtures",
+    "retailCategory": "Plumbing > Water Heaters > Tank Water Heaters",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 34 00",
+    "nominalCallout": "40-Gal (19.75\" Dia × 58.25\" H)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 679,
+    "dimensionsImperial": {
+      "widthIn": 19.75,
+      "heightIn": 62.55,
+      "depthIn": 19.75
+    },
+    "recipeId": "fixture-water-heater",
+    "params": {
+      "tank_d": 502,
+      "tank_h": 1480
+    }
+  },
+  {
+    "slug": "sku-rhm-xg50t06",
+    "sku": "RHM-XG50T06",
+    "manufacturer": "Rheem",
+    "series": "Performance 50-Gal Tall Gas",
+    "name": "Rheem Performance 50-Gal Tall Gas 50-Gallon Residential Storage Water Heater",
+    "trade": "fixtures",
+    "retailCategory": "Plumbing > Water Heaters > Tank Water Heaters",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 34 00",
+    "nominalCallout": "50-Gal (21.75\" Dia × 58.25\" H)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 779,
+    "dimensionsImperial": {
+      "widthIn": 21.75,
+      "heightIn": 62.55,
+      "depthIn": 21.75
+    },
+    "recipeId": "fixture-water-heater",
+    "params": {
+      "tank_d": 552,
+      "tank_h": 1480
+    }
+  },
+  {
+    "slug": "sku-rhm-xe50t06",
+    "sku": "RHM-XE50T06",
+    "manufacturer": "Rheem",
+    "series": "Performance 50-Gal Tall Electric",
+    "name": "Rheem Performance 50-Gal Tall Electric 50-Gallon Residential Storage Water Heater",
+    "trade": "fixtures",
+    "retailCategory": "Plumbing > Water Heaters > Tank Water Heaters",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 34 00",
+    "nominalCallout": "50-Gal (20.5\" Dia × 59\" H)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 649,
+    "dimensionsImperial": {
+      "widthIn": 20.5,
+      "heightIn": 63.3,
+      "depthIn": 20.5
+    },
+    "recipeId": "fixture-water-heater",
+    "params": {
+      "tank_d": 521,
+      "tank_h": 1499
+    }
+  },
+  {
+    "slug": "sku-rhm-proph80",
+    "sku": "RHM-PROPH80",
+    "manufacturer": "Rheem",
+    "series": "ProTerra 80-Gal Hybrid Heat Pump",
+    "name": "Rheem ProTerra 80-Gal Hybrid Heat Pump 80-Gallon Residential Storage Water Heater",
+    "trade": "fixtures",
+    "retailCategory": "Plumbing > Water Heaters > Tank Water Heaters",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 34 00",
+    "nominalCallout": "80-Gal (24.25\" Dia × 67\" H)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 2399,
+    "dimensionsImperial": {
+      "widthIn": 24.25,
+      "heightIn": 71.3,
+      "depthIn": 24.25
+    },
+    "recipeId": "fixture-water-heater",
+    "params": {
+      "tank_d": 616,
+      "tank_h": 1702
+    }
+  },
+  {
+    "slug": "sku-aos-gcr50",
+    "sku": "AOS-GCR50",
+    "manufacturer": "A.O. Smith",
+    "series": "Signature 50-Gal Tall Gas",
+    "name": "A.O. Smith Signature 50-Gal Tall Gas 50-Gallon Residential Storage Water Heater",
+    "trade": "fixtures",
+    "retailCategory": "Plumbing > Water Heaters > Tank Water Heaters",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "22 34 00",
+    "nominalCallout": "50-Gal (21\" Dia × 58\" H)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 799,
+    "dimensionsImperial": {
+      "widthIn": 21,
+      "heightIn": 62.3,
+      "depthIn": 21
+    },
+    "recipeId": "fixture-water-heater",
+    "params": {
+      "tank_d": 533,
+      "tank_h": 1473
+    }
+  },
+  {
+    "slug": "sku-ge-pgs930ypfs",
+    "sku": "GE-PGS930YPFS",
+    "manufacturer": "GE Profile",
+    "series": "30\" Slide-In Smart Gas Range",
+    "name": "GE Profile 30\" Stainless Steel Slide-In Gas Range & Convection Oven",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Ranges > Gas Ranges",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "30\" Slide-In Stainless Range",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1998,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 37.75,
+      "depthIn": 29.5
+    },
+    "recipeId": "appliance-range-30in",
+    "params": {
+      "range_w": 762,
+      "range_h": 921,
+      "range_d": 749
+    }
+  },
+  {
+    "slug": "sku-lg-lsgl6335f",
+    "sku": "LG-LSGL6335F",
+    "manufacturer": "LG",
+    "series": "30\" ProBake Convection Slide-In Gas Range",
+    "name": "LG 30\" Stainless Steel Slide-In Gas Range & Convection Oven",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Ranges > Gas Ranges",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "30\" Slide-In Stainless Range",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1798,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 37.5,
+      "depthIn": 28.9
+    },
+    "recipeId": "appliance-range-30in",
+    "params": {
+      "range_w": 762,
+      "range_h": 914,
+      "range_d": 734
+    }
+  },
+  {
+    "slug": "sku-sam-nx60t8511",
+    "sku": "SAM-NX60T8511",
+    "manufacturer": "Samsung",
+    "series": "30\" Front-Control Slide-In Gas Range",
+    "name": "Samsung 30\" Stainless Steel Slide-In Gas Range & Convection Oven",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Ranges > Gas Ranges",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "30\" Slide-In Stainless Range",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1598,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 37.5,
+      "depthIn": 28.7
+    },
+    "recipeId": "appliance-range-30in",
+    "params": {
+      "range_w": 762,
+      "range_h": 914,
+      "range_d": 729
+    }
+  },
+  {
+    "slug": "sku-ge-cgy366p2ts1",
+    "sku": "GE-CGY366P2TS1",
+    "manufacturer": "GE Cafe",
+    "series": "36\" Commercial-Style 6-Burner Gas Range",
+    "name": "GE Cafe 36\" Stainless Steel Slide-In Gas Range & Convection Oven",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Ranges > Gas Ranges",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "36\" Slide-In Stainless Range",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 5998,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 37.5,
+      "depthIn": 29.5
+    },
+    "recipeId": "appliance-range-30in",
+    "params": {
+      "range_w": 914,
+      "range_h": 914,
+      "range_d": 749
+    }
+  },
+  {
+    "slug": "sku-lg-lrfxc2416s",
+    "sku": "LG-LRFXC2416S",
+    "manufacturer": "LG",
+    "series": "Counter-Depth MAX 24 cu.ft. French Door",
+    "name": "LG 36\" Stainless Steel French-Door Refrigerator (Counter-Depth MAX 24 cu.ft. French Door)",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Refrigerators > French Door Refrigerators",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "36\" × 70\" × 32\" French-Door",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 2398,
+    "dimensionsImperial": {
+      "widthIn": 35.75,
+      "heightIn": 70.25,
+      "depthIn": 31.6
+    },
+    "recipeId": "appliance-french-fridge",
+    "params": {
+      "fridge_w": 908,
+      "fridge_h": 1784,
+      "fridge_d": 803
+    }
+  },
+  {
+    "slug": "sku-ge-gwe23gynfs",
+    "sku": "GE-GWE23GYNFS",
+    "manufacturer": "GE",
+    "series": "23.1 cu.ft. Counter-Depth French Door",
+    "name": "GE 36\" Stainless Steel French-Door Refrigerator (23.1 cu.ft. Counter-Depth French Door)",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Refrigerators > French Door Refrigerators",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "36\" × 70\" × 31\" French-Door",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 2198,
+    "dimensionsImperial": {
+      "widthIn": 35.75,
+      "heightIn": 69.8,
+      "depthIn": 31.25
+    },
+    "recipeId": "appliance-french-fridge",
+    "params": {
+      "fridge_w": 908,
+      "fridge_h": 1773,
+      "fridge_d": 794
+    }
+  },
+  {
+    "slug": "sku-whp-wrf535swhz",
+    "sku": "WHP-WRF535SWHZ",
+    "manufacturer": "Whirlpool",
+    "series": "36\" 25 cu.ft. Standard-Depth French Door",
+    "name": "Whirlpool 36\" Stainless Steel French-Door Refrigerator (36\" 25 cu.ft. Standard-Depth French Door)",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Refrigerators > French Door Refrigerators",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "36\" × 70\" × 35\" French-Door",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1898,
+    "dimensionsImperial": {
+      "widthIn": 35.6,
+      "heightIn": 70.1,
+      "depthIn": 35.2
+    },
+    "recipeId": "appliance-french-fridge",
+    "params": {
+      "fridge_w": 904,
+      "fridge_h": 1781,
+      "fridge_d": 894
+    }
+  },
+  {
+    "slug": "sku-lg-lrfws2906s",
+    "sku": "LG-LRFWS2906S",
+    "manufacturer": "LG",
+    "series": "33\" 26 cu.ft. Slim French-Door Refrigerator",
+    "name": "LG 33\" Stainless Steel French-Door Refrigerator (33\" 26 cu.ft. Slim French-Door Refrigerator)",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Refrigerators > French Door Refrigerators",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "33\" × 70\" × 35\" French-Door",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1998,
+    "dimensionsImperial": {
+      "widthIn": 32.75,
+      "heightIn": 69.9,
+      "depthIn": 34.5
+    },
+    "recipeId": "appliance-french-fridge",
+    "params": {
+      "fridge_w": 832,
+      "fridge_h": 1775,
+      "fridge_d": 876
+    }
+  },
+  {
+    "slug": "sku-lg-wm4000hba",
+    "sku": "LG-WM4000HBA",
+    "manufacturer": "LG",
+    "series": "4.5 cu.ft. Ultra-Large Front-Load Washer",
+    "name": "LG 27\" 4.5 cu.ft. Ultra-Large Front-Load Washer",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Washers & Dryers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "27\" × 39\" Front-Load Laundry",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 898,
+    "dimensionsImperial": {
+      "widthIn": 27,
+      "heightIn": 39,
+      "depthIn": 30.25
+    },
+    "recipeId": "appliance-washer-dryer",
+    "params": {
+      "unit_w": 686,
+      "unit_h": 991,
+      "unit_d": 768
+    }
+  },
+  {
+    "slug": "sku-lg-dlex4000b",
+    "sku": "LG-DLEX4000B",
+    "manufacturer": "LG",
+    "series": "7.4 cu.ft. Front-Load Electric Dryer",
+    "name": "LG 27\" 7.4 cu.ft. Front-Load Electric Dryer",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Washers & Dryers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "27\" × 39\" Front-Load Laundry",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 898,
+    "dimensionsImperial": {
+      "widthIn": 27,
+      "heightIn": 39,
+      "depthIn": 30.1
+    },
+    "recipeId": "appliance-washer-dryer",
+    "params": {
+      "unit_w": 686,
+      "unit_h": 991,
+      "unit_d": 765
+    }
+  },
+  {
+    "slug": "sku-sam-wf45t6000",
+    "sku": "SAM-WF45T6000",
+    "manufacturer": "Samsung",
+    "series": "4.5 cu.ft. Vibration-Reduction Washer",
+    "name": "Samsung 27\" 4.5 cu.ft. Vibration-Reduction Washer",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Washers & Dryers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "27\" × 38.75\" Front-Load Laundry",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 748,
+    "dimensionsImperial": {
+      "widthIn": 27,
+      "heightIn": 38.75,
+      "depthIn": 31.4
+    },
+    "recipeId": "appliance-washer-dryer",
+    "params": {
+      "unit_w": 686,
+      "unit_h": 984,
+      "unit_d": 798
+    }
+  },
+  {
+    "slug": "sku-whp-wfw5605mc",
+    "sku": "WHP-WFW5605MC",
+    "manufacturer": "Whirlpool",
+    "series": "4.5 cu.ft. Load & Go Front-Load Washer",
+    "name": "Whirlpool 27\" 4.5 cu.ft. Load & Go Front-Load Washer",
+    "trade": "fixtures",
+    "retailCategory": "Appliances > Washers & Dryers",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "11 30 13",
+    "nominalCallout": "27\" × 38.6\" Front-Load Laundry",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 848,
+    "dimensionsImperial": {
+      "widthIn": 27,
+      "heightIn": 38.6,
+      "depthIn": 33.25
+    },
+    "recipeId": "appliance-washer-dryer",
+    "params": {
+      "unit_w": 686,
+      "unit_h": 980,
+      "unit_d": 845
+    }
+  },
+  {
+    "slug": "sku-ljs-stair-36-8r",
+    "sku": "LJS-STAIR-36-8R",
+    "manufacturer": "L.J. Smith Stair Systems",
+    "series": "Red/White Oak Pre-Assembled Box Stair",
+    "name": "L.J. Smith 36\" Wide 8-Riser White-Oak Straight Stair Flight + Iron Rail",
+    "trade": "fixtures",
+    "retailCategory": "Building Materials > Stairs & Railings > Stair Flights",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "06 43 13",
+    "nominalCallout": "36\" W × 8R (7.25\" Rise / 10.5\" Run)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1890,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 94,
+      "depthIn": 84
+    },
+    "recipeId": "millwork-stair-flight",
+    "params": {
+      "stair_w": 914,
+      "risers": 8,
+      "rise_mm": 184,
+      "run_mm": 267
+    }
+  },
+  {
+    "slug": "sku-ljs-stair-36-12r",
+    "sku": "LJS-STAIR-36-12R",
+    "manufacturer": "L.J. Smith Stair Systems",
+    "series": "Red/White Oak Pre-Assembled Box Stair",
+    "name": "L.J. Smith 36\" Wide 12-Riser White-Oak Straight Stair Flight + Iron Rail",
+    "trade": "fixtures",
+    "retailCategory": "Building Materials > Stairs & Railings > Stair Flights",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "06 43 13",
+    "nominalCallout": "36\" W × 12R (7.5\" Rise / 10.5\" Run)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 2590,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 126,
+      "depthIn": 126
+    },
+    "recipeId": "millwork-stair-flight",
+    "params": {
+      "stair_w": 914,
+      "risers": 12,
+      "rise_mm": 191,
+      "run_mm": 267
+    }
+  },
+  {
+    "slug": "sku-ljs-stair-42-10r",
+    "sku": "LJS-STAIR-42-10R",
+    "manufacturer": "L.J. Smith Stair Systems",
+    "series": "Red/White Oak Pre-Assembled Box Stair",
+    "name": "L.J. Smith 42\" Wide 10-Riser White-Oak Straight Stair Flight + Iron Rail",
+    "trade": "fixtures",
+    "retailCategory": "Building Materials > Stairs & Railings > Stair Flights",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "06 43 13",
+    "nominalCallout": "42\" W × 10R (7.25\" Rise / 10.5\" Run)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 2490,
+    "dimensionsImperial": {
+      "widthIn": 42,
+      "heightIn": 108.5,
+      "depthIn": 105
+    },
+    "recipeId": "millwork-stair-flight",
+    "params": {
+      "stair_w": 1067,
+      "risers": 10,
+      "rise_mm": 184,
+      "run_mm": 267
+    }
+  },
+  {
+    "slug": "sku-ljs-stair-42-13r",
+    "sku": "LJS-STAIR-42-13R",
+    "manufacturer": "L.J. Smith Stair Systems",
+    "series": "Red/White Oak Pre-Assembled Box Stair",
+    "name": "L.J. Smith 42\" Wide 13-Riser White-Oak Straight Stair Flight + Iron Rail",
+    "trade": "fixtures",
+    "retailCategory": "Building Materials > Stairs & Railings > Stair Flights",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "06 43 13",
+    "nominalCallout": "42\" W × 13R (7.38\" Rise / 10.5\" Run)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 3190,
+    "dimensionsImperial": {
+      "widthIn": 42,
+      "heightIn": 131.9,
+      "depthIn": 136.5
+    },
+    "recipeId": "millwork-stair-flight",
+    "params": {
+      "stair_w": 1067,
+      "risers": 13,
+      "rise_mm": 187,
+      "run_mm": 267
+    }
+  },
+  {
+    "slug": "sku-ljs-stair-48-12r",
+    "sku": "LJS-STAIR-48-12R",
+    "manufacturer": "L.J. Smith Stair Systems",
+    "series": "Red/White Oak Pre-Assembled Box Stair",
+    "name": "L.J. Smith 48\" Wide 12-Riser White-Oak Straight Stair Flight + Iron Rail",
+    "trade": "fixtures",
+    "retailCategory": "Building Materials > Stairs & Railings > Stair Flights",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "06 43 13",
+    "nominalCallout": "48\" W × 12R (7.25\" Rise / 11\" Run)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 3490,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 123,
+      "depthIn": 132
+    },
+    "recipeId": "millwork-stair-flight",
+    "params": {
+      "stair_w": 1219,
+      "risers": 12,
+      "rise_mm": 184,
+      "run_mm": 279
+    }
+  }
+]

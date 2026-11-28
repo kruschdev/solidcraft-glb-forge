@@ -1,0 +1,2857 @@
+[
+  {
+    "slug": "sku-pel-250-dh-2436",
+    "sku": "PEL-250-DH-2436",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 24\" × 36\" Double-Hung Window (2436)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "2436 (24\" × 36\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 289,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 36,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 610,
+      "win_h": 914,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-2448",
+    "sku": "PEL-250-DH-2448",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 24\" × 48\" Double-Hung Window (2448)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "2448 (24\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 329,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 610,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-2836",
+    "sku": "PEL-250-DH-2836",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 28\" × 36\" Double-Hung Window (2836)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "2836 (28\" × 36\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 309,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 36,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 711,
+      "win_h": 914,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-2848",
+    "sku": "PEL-250-DH-2848",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 28\" × 48\" Double-Hung Window (2848)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "2848 (28\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 356,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 711,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-2854",
+    "sku": "PEL-250-DH-2854",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 28\" × 54\" Double-Hung Window (2854)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "2854 (28\" × 54\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 380,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 54,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 711,
+      "win_h": 1372,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-3048",
+    "sku": "PEL-250-DH-3048",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 30\" × 48\" Double-Hung Window (3048)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3048 (30\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 370,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 762,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-3248",
+    "sku": "PEL-250-DH-3248",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 32\" × 48\" Double-Hung Window (3248)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3248 (32\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 383,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 813,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-3254",
+    "sku": "PEL-250-DH-3254",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 32\" × 54\" Double-Hung Window (3254)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3254 (32\" × 54\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 410,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 54,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 813,
+      "win_h": 1372,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-3260",
+    "sku": "PEL-250-DH-3260",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 32\" × 60\" Double-Hung Window (3260)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3260 (32\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 437,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 60,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 813,
+      "win_h": 1524,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-3648",
+    "sku": "PEL-250-DH-3648",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 36\" × 48\" Double-Hung Window (3648)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3648 (36\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 410,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 914,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-3660",
+    "sku": "PEL-250-DH-3660",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 36\" × 60\" Double-Hung Window (3660)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3660 (36\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 470,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 60,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 914,
+      "win_h": 1524,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-dh-3666",
+    "sku": "PEL-250-DH-3666",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Double-Hung",
+    "name": "Pella 250 Series Vinyl Double-Hung 36\" × 66\" Double-Hung Window (3666)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3666 (36\" × 66\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 501,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 66,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 914,
+      "win_h": 1676,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-2436",
+    "sku": "MRV-ELV-DH-2436",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 24\" × 36\" Double-Hung Window (2436)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "2436 (24\" × 36\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 649,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 36,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 610,
+      "win_h": 914,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-2448",
+    "sku": "MRV-ELV-DH-2448",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 24\" × 48\" Double-Hung Window (2448)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "2448 (24\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 721,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 610,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-2836",
+    "sku": "MRV-ELV-DH-2836",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 28\" × 36\" Double-Hung Window (2836)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "2836 (28\" × 36\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 685,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 36,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 711,
+      "win_h": 914,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-2848",
+    "sku": "MRV-ELV-DH-2848",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 28\" × 48\" Double-Hung Window (2848)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "2848 (28\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 769,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 711,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-2854",
+    "sku": "MRV-ELV-DH-2854",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 28\" × 54\" Double-Hung Window (2854)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "2854 (28\" × 54\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 811,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 54,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 711,
+      "win_h": 1372,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-3048",
+    "sku": "MRV-ELV-DH-3048",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 30\" × 48\" Double-Hung Window (3048)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "3048 (30\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 793,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 762,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-3248",
+    "sku": "MRV-ELV-DH-3248",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 32\" × 48\" Double-Hung Window (3248)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "3248 (32\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 817,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 813,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-3254",
+    "sku": "MRV-ELV-DH-3254",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 32\" × 54\" Double-Hung Window (3254)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "3254 (32\" × 54\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 865,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 54,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 813,
+      "win_h": 1372,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-3260",
+    "sku": "MRV-ELV-DH-3260",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 32\" × 60\" Double-Hung Window (3260)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "3260 (32\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 913,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 60,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 813,
+      "win_h": 1524,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-3648",
+    "sku": "MRV-ELV-DH-3648",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 36\" × 48\" Double-Hung Window (3648)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "3648 (36\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 865,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 914,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-3660",
+    "sku": "MRV-ELV-DH-3660",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 36\" × 60\" Double-Hung Window (3660)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "3660 (36\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 973,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 60,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 914,
+      "win_h": 1524,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-dh-3666",
+    "sku": "MRV-ELV-DH-3666",
+    "manufacturer": "Marvin",
+    "series": "Elevate Fiberglass-Clad Double-Hung",
+    "name": "Marvin Elevate Fiberglass-Clad Double-Hung 36\" × 66\" Double-Hung Window (3666)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 54 13",
+    "nominalCallout": "3666 (36\" × 66\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1027,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 66,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 914,
+      "win_h": 1676,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-2436",
+    "sku": "PG-1500-DH-2436",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 24\" × 36\" Double-Hung Window (2436)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "2436 (24\" × 36\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 219,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 36,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 610,
+      "win_h": 914,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-2448",
+    "sku": "PG-1500-DH-2448",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 24\" × 48\" Double-Hung Window (2448)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "2448 (24\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 259,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 610,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-2836",
+    "sku": "PG-1500-DH-2836",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 28\" × 36\" Double-Hung Window (2836)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "2836 (28\" × 36\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 239,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 36,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 711,
+      "win_h": 914,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-2848",
+    "sku": "PG-1500-DH-2848",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 28\" × 48\" Double-Hung Window (2848)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "2848 (28\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 286,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 711,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-2854",
+    "sku": "PG-1500-DH-2854",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 28\" × 54\" Double-Hung Window (2854)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "2854 (28\" × 54\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 310,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 54,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 711,
+      "win_h": 1372,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-3048",
+    "sku": "PG-1500-DH-3048",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 30\" × 48\" Double-Hung Window (3048)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3048 (30\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 300,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 762,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-3248",
+    "sku": "PG-1500-DH-3248",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 32\" × 48\" Double-Hung Window (3248)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3248 (32\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 313,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 813,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-3254",
+    "sku": "PG-1500-DH-3254",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 32\" × 54\" Double-Hung Window (3254)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3254 (32\" × 54\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 340,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 54,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 813,
+      "win_h": 1372,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-3260",
+    "sku": "PG-1500-DH-3260",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 32\" × 60\" Double-Hung Window (3260)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3260 (32\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 367,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 60,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 813,
+      "win_h": 1524,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-3648",
+    "sku": "PG-1500-DH-3648",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 36\" × 48\" Double-Hung Window (3648)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3648 (36\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 340,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 914,
+      "win_h": 1219,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-3660",
+    "sku": "PG-1500-DH-3660",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 36\" × 60\" Double-Hung Window (3660)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3660 (36\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 400,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 60,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 914,
+      "win_h": 1524,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-dh-3666",
+    "sku": "PG-1500-DH-3666",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Double-Hung",
+    "name": "Ply Gem 1500 Series Vinyl Double-Hung 36\" × 66\" Double-Hung Window (3666)",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Double Hung Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3666 (36\" × 66\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 431,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 66,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-double-hung",
+    "params": {
+      "win_w": 914,
+      "win_h": 1676,
+      "jamb_d": 114
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-cas-3648",
+    "sku": "MRV-ELV-CAS-3648",
+    "manufacturer": "Marvin",
+    "series": "Elevate Twin Casement",
+    "name": "Marvin Elevate Twin Casement 36\" × 48\" Twin Casement Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Casement Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 52 13",
+    "nominalCallout": "3648 (36\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 920,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 48,
+      "depthIn": 4.75
+    },
+    "recipeId": "window-casement-crank",
+    "params": {
+      "win_w": 914,
+      "win_h": 1219,
+      "frame_d": 120
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-cas-4848",
+    "sku": "MRV-ELV-CAS-4848",
+    "manufacturer": "Marvin",
+    "series": "Elevate Twin Casement",
+    "name": "Marvin Elevate Twin Casement 48\" × 48\" Twin Casement Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Casement Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 52 13",
+    "nominalCallout": "4848 (48\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1080,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 48,
+      "depthIn": 4.75
+    },
+    "recipeId": "window-casement-crank",
+    "params": {
+      "win_w": 1219,
+      "win_h": 1219,
+      "frame_d": 120
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-cas-4860",
+    "sku": "MRV-ELV-CAS-4860",
+    "manufacturer": "Marvin",
+    "series": "Elevate Twin Casement",
+    "name": "Marvin Elevate Twin Casement 48\" × 60\" Twin Casement Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Casement Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 52 13",
+    "nominalCallout": "4860 (48\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1240,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 60,
+      "depthIn": 4.75
+    },
+    "recipeId": "window-casement-crank",
+    "params": {
+      "win_w": 1219,
+      "win_h": 1524,
+      "frame_d": 120
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-cas-6060",
+    "sku": "MRV-ELV-CAS-6060",
+    "manufacturer": "Marvin",
+    "series": "Elevate Twin Casement",
+    "name": "Marvin Elevate Twin Casement 60\" × 60\" Twin Casement Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Casement Windows",
+    "retailChannel": "Pro Dealer / Special Order",
+    "csiDivision": "08 52 13",
+    "nominalCallout": "6060 (60\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1420,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 60,
+      "depthIn": 4.75
+    },
+    "recipeId": "window-casement-crank",
+    "params": {
+      "win_w": 1524,
+      "win_h": 1524,
+      "frame_d": 120
+    }
+  },
+  {
+    "slug": "sku-jw-v2500-cas-3648",
+    "sku": "JW-V2500-CAS-3648",
+    "manufacturer": "JELD-WEN",
+    "series": "V-2500 Vinyl Twin Casement",
+    "name": "JELD-WEN V-2500 Vinyl Twin Casement 36\" × 48\" Twin Casement Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Casement Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 52 13",
+    "nominalCallout": "3648 (36\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 489,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 48,
+      "depthIn": 4.75
+    },
+    "recipeId": "window-casement-crank",
+    "params": {
+      "win_w": 914,
+      "win_h": 1219,
+      "frame_d": 120
+    }
+  },
+  {
+    "slug": "sku-jw-v2500-cas-4848",
+    "sku": "JW-V2500-CAS-4848",
+    "manufacturer": "JELD-WEN",
+    "series": "V-2500 Vinyl Twin Casement",
+    "name": "JELD-WEN V-2500 Vinyl Twin Casement 48\" × 48\" Twin Casement Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Casement Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 52 13",
+    "nominalCallout": "4848 (48\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 569,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 48,
+      "depthIn": 4.75
+    },
+    "recipeId": "window-casement-crank",
+    "params": {
+      "win_w": 1219,
+      "win_h": 1219,
+      "frame_d": 120
+    }
+  },
+  {
+    "slug": "sku-jw-v2500-cas-6048",
+    "sku": "JW-V2500-CAS-6048",
+    "manufacturer": "JELD-WEN",
+    "series": "V-2500 Vinyl Twin Casement",
+    "name": "JELD-WEN V-2500 Vinyl Twin Casement 60\" × 48\" Twin Casement Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Casement Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 52 13",
+    "nominalCallout": "6048 (60\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 649,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 48,
+      "depthIn": 4.75
+    },
+    "recipeId": "window-casement-crank",
+    "params": {
+      "win_w": 1524,
+      "win_h": 1219,
+      "frame_d": 120
+    }
+  },
+  {
+    "slug": "sku-pel-250-cas-3660",
+    "sku": "PEL-250-CAS-3660",
+    "manufacturer": "Pella",
+    "series": "250 Series Twin Casement",
+    "name": "Pella 250 Series Twin Casement 36\" × 60\" Twin Casement Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Casement Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 52 13",
+    "nominalCallout": "3660 (36\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 689,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 60,
+      "depthIn": 4.75
+    },
+    "recipeId": "window-casement-crank",
+    "params": {
+      "win_w": 914,
+      "win_h": 1524,
+      "frame_d": 120
+    }
+  },
+  {
+    "slug": "sku-pel-250-cas-6060",
+    "sku": "PEL-250-CAS-6060",
+    "manufacturer": "Pella",
+    "series": "250 Series Twin Casement",
+    "name": "Pella 250 Series Twin Casement 60\" × 60\" Twin Casement Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Casement Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 52 13",
+    "nominalCallout": "6060 (60\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 898,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 60,
+      "depthIn": 4.75
+    },
+    "recipeId": "window-casement-crank",
+    "params": {
+      "win_w": 1524,
+      "win_h": 1524,
+      "frame_d": 120
+    }
+  },
+  {
+    "slug": "sku-and-400-c27260",
+    "sku": "AND-400-C27260",
+    "manufacturer": "Andersen",
+    "series": "400 Series Twin Casement",
+    "name": "Andersen 400 Series Twin Casement 72\" × 60\" Twin Casement Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Casement Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 52 13",
+    "nominalCallout": "7260 (72\" × 60\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1298,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 60,
+      "depthIn": 4.75
+    },
+    "recipeId": "window-casement-crank",
+    "params": {
+      "win_w": 1829,
+      "win_h": 1524,
+      "frame_d": 120
+    }
+  },
+  {
+    "slug": "sku-pg-1500-hs-3624",
+    "sku": "PG-1500-HS-3624",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Slider",
+    "name": "Ply Gem 1500 Series Vinyl Slider 36\" × 24\" Horizontal Gliding Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Sliding Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3624 (36\" × 24\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 189,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 24,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-horizontal-slider",
+    "params": {
+      "win_w": 914,
+      "win_h": 610,
+      "frame_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-hs-4836",
+    "sku": "PG-1500-HS-4836",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Slider",
+    "name": "Ply Gem 1500 Series Vinyl Slider 48\" × 36\" Horizontal Gliding Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Sliding Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "4836 (48\" × 36\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 249,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 36,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-horizontal-slider",
+    "params": {
+      "win_w": 1219,
+      "win_h": 914,
+      "frame_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-hs-6036",
+    "sku": "PG-1500-HS-6036",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Slider",
+    "name": "Ply Gem 1500 Series Vinyl Slider 60\" × 36\" Horizontal Gliding Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Sliding Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "6036 (60\" × 36\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 289,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 36,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-horizontal-slider",
+    "params": {
+      "win_w": 1524,
+      "win_h": 914,
+      "frame_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-hs-6048",
+    "sku": "PG-1500-HS-6048",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Slider",
+    "name": "Ply Gem 1500 Series Vinyl Slider 60\" × 48\" Horizontal Gliding Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Sliding Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "6048 (60\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 339,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-horizontal-slider",
+    "params": {
+      "win_w": 1524,
+      "win_h": 1219,
+      "frame_d": 114
+    }
+  },
+  {
+    "slug": "sku-pg-1500-hs-7248",
+    "sku": "PG-1500-HS-7248",
+    "manufacturer": "Ply Gem",
+    "series": "1500 Series Vinyl Slider",
+    "name": "Ply Gem 1500 Series Vinyl Slider 72\" × 48\" Horizontal Gliding Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Sliding Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "7248 (72\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 389,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-horizontal-slider",
+    "params": {
+      "win_w": 1829,
+      "win_h": 1219,
+      "frame_d": 114
+    }
+  },
+  {
+    "slug": "sku-and-400-gl-4836",
+    "sku": "AND-400-GL-4836",
+    "manufacturer": "Andersen",
+    "series": "400 Series Gliding Window",
+    "name": "Andersen 400 Series Gliding Window 48\" × 36\" Horizontal Gliding Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Sliding Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "4836 (48\" × 36\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 619,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 36,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-horizontal-slider",
+    "params": {
+      "win_w": 1219,
+      "win_h": 914,
+      "frame_d": 114
+    }
+  },
+  {
+    "slug": "sku-and-400-gl-6048",
+    "sku": "AND-400-GL-6048",
+    "manufacturer": "Andersen",
+    "series": "400 Series Gliding Window",
+    "name": "Andersen 400 Series Gliding Window 60\" × 48\" Horizontal Gliding Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Sliding Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "6048 (60\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 798,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-horizontal-slider",
+    "params": {
+      "win_w": 1524,
+      "win_h": 1219,
+      "frame_d": 114
+    }
+  },
+  {
+    "slug": "sku-and-400-gl-7248",
+    "sku": "AND-400-GL-7248",
+    "manufacturer": "Andersen",
+    "series": "400 Series Gliding Window",
+    "name": "Andersen 400 Series Gliding Window 72\" × 48\" Horizontal Gliding Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Sliding Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "7248 (72\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 898,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-horizontal-slider",
+    "params": {
+      "win_w": 1829,
+      "win_h": 1219,
+      "frame_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-hs-3636",
+    "sku": "PEL-250-HS-3636",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Slider",
+    "name": "Pella 250 Series Vinyl Slider 36\" × 36\" Horizontal Gliding Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Sliding Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "3636 (36\" × 36\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 269,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 36,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-horizontal-slider",
+    "params": {
+      "win_w": 914,
+      "win_h": 914,
+      "frame_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-hs-7248",
+    "sku": "PEL-250-HS-7248",
+    "manufacturer": "Pella",
+    "series": "250 Series Vinyl Slider",
+    "name": "Pella 250 Series Vinyl Slider 72\" × 48\" Horizontal Gliding Window",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Sliding Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "7248 (72\" × 48\")",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 449,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 48,
+      "depthIn": 4.5
+    },
+    "recipeId": "window-horizontal-slider",
+    "params": {
+      "win_w": 1829,
+      "win_h": 1219,
+      "frame_d": 114
+    }
+  },
+  {
+    "slug": "sku-pel-250-pt-4860",
+    "sku": "PEL-250-PT-4860",
+    "manufacturer": "Pella",
+    "series": "250 Series Picture + Transom",
+    "name": "Pella 250 Series Picture + Transom 48\" × 60\" Picture Window w/ 12\" Transom",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Picture Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "4860 + 12\" Transom",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 549,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 60,
+      "depthIn": 5
+    },
+    "recipeId": "window-picture-fixed",
+    "params": {
+      "win_w": 1219,
+      "win_h": 1524,
+      "transom_h": 305,
+      "frame_d": 127
+    }
+  },
+  {
+    "slug": "sku-pel-250-pt-6060",
+    "sku": "PEL-250-PT-6060",
+    "manufacturer": "Pella",
+    "series": "250 Series Picture + Transom",
+    "name": "Pella 250 Series Picture + Transom 60\" × 60\" Picture Window w/ 14\" Transom",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Picture Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "6060 + 14\" Transom",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 649,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 60,
+      "depthIn": 5
+    },
+    "recipeId": "window-picture-fixed",
+    "params": {
+      "win_w": 1524,
+      "win_h": 1524,
+      "transom_h": 356,
+      "frame_d": 127
+    }
+  },
+  {
+    "slug": "sku-pel-250-pt-7260",
+    "sku": "PEL-250-PT-7260",
+    "manufacturer": "Pella",
+    "series": "250 Series Picture + Transom",
+    "name": "Pella 250 Series Picture + Transom 72\" × 60\" Picture Window w/ 14\" Transom",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Picture Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "7260 + 14\" Transom",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 749,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 60,
+      "depthIn": 5
+    },
+    "recipeId": "window-picture-fixed",
+    "params": {
+      "win_w": 1829,
+      "win_h": 1524,
+      "transom_h": 356,
+      "frame_d": 127
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-pt-6072",
+    "sku": "MRV-ELV-PT-6072",
+    "manufacturer": "Marvin",
+    "series": "Elevate Picture + 3-Lite Transom",
+    "name": "Marvin Elevate Picture + 3-Lite Transom 60\" × 72\" Picture Window w/ 16\" Transom",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Picture Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "6072 + 16\" Transom",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1340,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 72,
+      "depthIn": 5
+    },
+    "recipeId": "window-picture-fixed",
+    "params": {
+      "win_w": 1524,
+      "win_h": 1829,
+      "transom_h": 406,
+      "frame_d": 127
+    }
+  },
+  {
+    "slug": "sku-mrv-elv-pt-7272",
+    "sku": "MRV-ELV-PT-7272",
+    "manufacturer": "Marvin",
+    "series": "Elevate Picture + 3-Lite Transom",
+    "name": "Marvin Elevate Picture + 3-Lite Transom 72\" × 72\" Picture Window w/ 16\" Transom",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Picture Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "7272 + 16\" Transom",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1520,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 72,
+      "depthIn": 5
+    },
+    "recipeId": "window-picture-fixed",
+    "params": {
+      "win_w": 1829,
+      "win_h": 1829,
+      "transom_h": 406,
+      "frame_d": 127
+    }
+  },
+  {
+    "slug": "sku-jw-v2500-pt-4848",
+    "sku": "JW-V2500-PT-4848",
+    "manufacturer": "JELD-WEN",
+    "series": "V-2500 Vinyl Picture + Transom",
+    "name": "JELD-WEN V-2500 Vinyl Picture + Transom 48\" × 48\" Picture Window w/ 12\" Transom",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Windows > Picture Windows",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 53 13",
+    "nominalCallout": "4848 + 12\" Transom",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 429,
+    "dimensionsImperial": {
+      "widthIn": 48,
+      "heightIn": 48,
+      "depthIn": 5
+    },
+    "recipeId": "window-picture-fixed",
+    "params": {
+      "win_w": 1219,
+      "win_h": 1219,
+      "transom_h": 305,
+      "frame_d": 127
+    }
+  },
+  {
+    "slug": "sku-stv-6p-2480",
+    "sku": "STV-6P-2480",
+    "manufacturer": "Steves & Sons",
+    "series": "Element 6-Panel Hollow-Core Prehung",
+    "name": "Steves & Sons 24\" × 80\" Element 6-Panel Hollow-Core Prehung Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "24\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 138,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-interior-6panel",
+    "params": {
+      "door_w": 610,
+      "door_h": 2032,
+      "jamb_d": 116
+    }
+  },
+  {
+    "slug": "sku-stv-6p-2880",
+    "sku": "STV-6P-2880",
+    "manufacturer": "Steves & Sons",
+    "series": "Element 6-Panel Hollow-Core Prehung",
+    "name": "Steves & Sons 28\" × 80\" Element 6-Panel Hollow-Core Prehung Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "28\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 150,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-interior-6panel",
+    "params": {
+      "door_w": 711,
+      "door_h": 2032,
+      "jamb_d": 116
+    }
+  },
+  {
+    "slug": "sku-stv-6p-3080",
+    "sku": "STV-6P-3080",
+    "manufacturer": "Steves & Sons",
+    "series": "Element 6-Panel Hollow-Core Prehung",
+    "name": "Steves & Sons 30\" × 80\" Element 6-Panel Hollow-Core Prehung Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "30\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 156,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-interior-6panel",
+    "params": {
+      "door_w": 762,
+      "door_h": 2032,
+      "jamb_d": 116
+    }
+  },
+  {
+    "slug": "sku-stv-6p-3280",
+    "sku": "STV-6P-3280",
+    "manufacturer": "Steves & Sons",
+    "series": "Element 6-Panel Hollow-Core Prehung",
+    "name": "Steves & Sons 32\" × 80\" Element 6-Panel Hollow-Core Prehung Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "32\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 162,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-interior-6panel",
+    "params": {
+      "door_w": 813,
+      "door_h": 2032,
+      "jamb_d": 116
+    }
+  },
+  {
+    "slug": "sku-stv-6p-3680",
+    "sku": "STV-6P-3680",
+    "manufacturer": "Steves & Sons",
+    "series": "Element 6-Panel Hollow-Core Prehung",
+    "name": "Steves & Sons 36\" × 80\" Element 6-Panel Hollow-Core Prehung Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "36\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 174,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-interior-6panel",
+    "params": {
+      "door_w": 914,
+      "door_h": 2032,
+      "jamb_d": 116
+    }
+  },
+  {
+    "slug": "sku-stv-6p-3096",
+    "sku": "STV-6P-3096",
+    "manufacturer": "Steves & Sons",
+    "series": "Element 6-Panel Hollow-Core Prehung",
+    "name": "Steves & Sons 30\" × 96\" Element 6-Panel Hollow-Core Prehung Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "30\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 251,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-interior-6panel",
+    "params": {
+      "door_w": 762,
+      "door_h": 2438,
+      "jamb_d": 116
+    }
+  },
+  {
+    "slug": "sku-stv-6p-3296",
+    "sku": "STV-6P-3296",
+    "manufacturer": "Steves & Sons",
+    "series": "Element 6-Panel Hollow-Core Prehung",
+    "name": "Steves & Sons 32\" × 96\" Element 6-Panel Hollow-Core Prehung Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "32\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 257,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-interior-6panel",
+    "params": {
+      "door_w": 813,
+      "door_h": 2438,
+      "jamb_d": 116
+    }
+  },
+  {
+    "slug": "sku-stv-6p-3696",
+    "sku": "STV-6P-3696",
+    "manufacturer": "Steves & Sons",
+    "series": "Element 6-Panel Hollow-Core Prehung",
+    "name": "Steves & Sons 36\" × 96\" Element 6-Panel Hollow-Core Prehung Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "36\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 269,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-interior-6panel",
+    "params": {
+      "door_w": 914,
+      "door_h": 2438,
+      "jamb_d": 116
+    }
+  },
+  {
+    "slug": "sku-jw-rk5-2480",
+    "sku": "JW-RK5-2480",
+    "manufacturer": "JELD-WEN",
+    "series": "Rockport 5-Panel Solid-Core Shaker",
+    "name": "JELD-WEN 24\" × 80\" Rockport 5-Panel Solid-Core Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "24\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 279,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 610,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 5
+    }
+  },
+  {
+    "slug": "sku-jw-rk5-2880",
+    "sku": "JW-RK5-2880",
+    "manufacturer": "JELD-WEN",
+    "series": "Rockport 5-Panel Solid-Core Shaker",
+    "name": "JELD-WEN 28\" × 80\" Rockport 5-Panel Solid-Core Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "28\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 291,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 711,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 5
+    }
+  },
+  {
+    "slug": "sku-jw-rk5-3080",
+    "sku": "JW-RK5-3080",
+    "manufacturer": "JELD-WEN",
+    "series": "Rockport 5-Panel Solid-Core Shaker",
+    "name": "JELD-WEN 30\" × 80\" Rockport 5-Panel Solid-Core Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "30\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 297,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 762,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 5
+    }
+  },
+  {
+    "slug": "sku-jw-rk5-3280",
+    "sku": "JW-RK5-3280",
+    "manufacturer": "JELD-WEN",
+    "series": "Rockport 5-Panel Solid-Core Shaker",
+    "name": "JELD-WEN 32\" × 80\" Rockport 5-Panel Solid-Core Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "32\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 303,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 813,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 5
+    }
+  },
+  {
+    "slug": "sku-jw-rk5-3680",
+    "sku": "JW-RK5-3680",
+    "manufacturer": "JELD-WEN",
+    "series": "Rockport 5-Panel Solid-Core Shaker",
+    "name": "JELD-WEN 36\" × 80\" Rockport 5-Panel Solid-Core Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "36\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 315,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 914,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 5
+    }
+  },
+  {
+    "slug": "sku-jw-rk5-3096",
+    "sku": "JW-RK5-3096",
+    "manufacturer": "JELD-WEN",
+    "series": "Rockport 5-Panel Solid-Core Shaker",
+    "name": "JELD-WEN 30\" × 96\" Rockport 5-Panel Solid-Core Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "30\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 392,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 762,
+      "door_h": 2438,
+      "jamb_d": 116,
+      "panels": 5
+    }
+  },
+  {
+    "slug": "sku-jw-rk5-3296",
+    "sku": "JW-RK5-3296",
+    "manufacturer": "JELD-WEN",
+    "series": "Rockport 5-Panel Solid-Core Shaker",
+    "name": "JELD-WEN 32\" × 96\" Rockport 5-Panel Solid-Core Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "32\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 398,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 813,
+      "door_h": 2438,
+      "jamb_d": 116,
+      "panels": 5
+    }
+  },
+  {
+    "slug": "sku-jw-rk5-3696",
+    "sku": "JW-RK5-3696",
+    "manufacturer": "JELD-WEN",
+    "series": "Rockport 5-Panel Solid-Core Shaker",
+    "name": "JELD-WEN 36\" × 96\" Rockport 5-Panel Solid-Core Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "36\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 410,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 914,
+      "door_h": 2438,
+      "jamb_d": 116,
+      "panels": 5
+    }
+  },
+  {
+    "slug": "sku-mas-shk2-2480",
+    "sku": "MAS-SHK2-2480",
+    "manufacturer": "Masonite",
+    "series": "Riverside 2-Panel Modern Shaker",
+    "name": "Masonite 24\" × 80\" Riverside 2-Panel Modern Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "24\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 239,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 610,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 2
+    }
+  },
+  {
+    "slug": "sku-mas-shk2-2880",
+    "sku": "MAS-SHK2-2880",
+    "manufacturer": "Masonite",
+    "series": "Riverside 2-Panel Modern Shaker",
+    "name": "Masonite 28\" × 80\" Riverside 2-Panel Modern Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "28\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 251,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 711,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 2
+    }
+  },
+  {
+    "slug": "sku-mas-shk2-3080",
+    "sku": "MAS-SHK2-3080",
+    "manufacturer": "Masonite",
+    "series": "Riverside 2-Panel Modern Shaker",
+    "name": "Masonite 30\" × 80\" Riverside 2-Panel Modern Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "30\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 257,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 762,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 2
+    }
+  },
+  {
+    "slug": "sku-mas-shk2-3280",
+    "sku": "MAS-SHK2-3280",
+    "manufacturer": "Masonite",
+    "series": "Riverside 2-Panel Modern Shaker",
+    "name": "Masonite 32\" × 80\" Riverside 2-Panel Modern Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "32\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 263,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 813,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 2
+    }
+  },
+  {
+    "slug": "sku-mas-shk2-3680",
+    "sku": "MAS-SHK2-3680",
+    "manufacturer": "Masonite",
+    "series": "Riverside 2-Panel Modern Shaker",
+    "name": "Masonite 36\" × 80\" Riverside 2-Panel Modern Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "36\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 275,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 914,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 2
+    }
+  },
+  {
+    "slug": "sku-mas-shk2-3096",
+    "sku": "MAS-SHK2-3096",
+    "manufacturer": "Masonite",
+    "series": "Riverside 2-Panel Modern Shaker",
+    "name": "Masonite 30\" × 96\" Riverside 2-Panel Modern Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "30\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 352,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 762,
+      "door_h": 2438,
+      "jamb_d": 116,
+      "panels": 2
+    }
+  },
+  {
+    "slug": "sku-mas-shk2-3296",
+    "sku": "MAS-SHK2-3296",
+    "manufacturer": "Masonite",
+    "series": "Riverside 2-Panel Modern Shaker",
+    "name": "Masonite 32\" × 96\" Riverside 2-Panel Modern Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "32\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 358,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 813,
+      "door_h": 2438,
+      "jamb_d": 116,
+      "panels": 2
+    }
+  },
+  {
+    "slug": "sku-mas-shk2-3696",
+    "sku": "MAS-SHK2-3696",
+    "manufacturer": "Masonite",
+    "series": "Riverside 2-Panel Modern Shaker",
+    "name": "Masonite 36\" × 96\" Riverside 2-Panel Modern Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "36\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 370,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 914,
+      "door_h": 2438,
+      "jamb_d": 116,
+      "panels": 2
+    }
+  },
+  {
+    "slug": "sku-mas-shk3-2480",
+    "sku": "MAS-SHK3-2480",
+    "manufacturer": "Masonite",
+    "series": "Winslow 3-Panel Craftsman Shaker",
+    "name": "Masonite 24\" × 80\" Winslow 3-Panel Craftsman Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "24\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 259,
+    "dimensionsImperial": {
+      "widthIn": 24,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 610,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 3
+    }
+  },
+  {
+    "slug": "sku-mas-shk3-2880",
+    "sku": "MAS-SHK3-2880",
+    "manufacturer": "Masonite",
+    "series": "Winslow 3-Panel Craftsman Shaker",
+    "name": "Masonite 28\" × 80\" Winslow 3-Panel Craftsman Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "28\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 271,
+    "dimensionsImperial": {
+      "widthIn": 28,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 711,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 3
+    }
+  },
+  {
+    "slug": "sku-mas-shk3-3080",
+    "sku": "MAS-SHK3-3080",
+    "manufacturer": "Masonite",
+    "series": "Winslow 3-Panel Craftsman Shaker",
+    "name": "Masonite 30\" × 80\" Winslow 3-Panel Craftsman Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "30\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 277,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 762,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 3
+    }
+  },
+  {
+    "slug": "sku-mas-shk3-3280",
+    "sku": "MAS-SHK3-3280",
+    "manufacturer": "Masonite",
+    "series": "Winslow 3-Panel Craftsman Shaker",
+    "name": "Masonite 32\" × 80\" Winslow 3-Panel Craftsman Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "32\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 283,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 813,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 3
+    }
+  },
+  {
+    "slug": "sku-mas-shk3-3680",
+    "sku": "MAS-SHK3-3680",
+    "manufacturer": "Masonite",
+    "series": "Winslow 3-Panel Craftsman Shaker",
+    "name": "Masonite 36\" × 80\" Winslow 3-Panel Craftsman Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "36\" × 80\" (6-8 Std)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 295,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 80,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 914,
+      "door_h": 2032,
+      "jamb_d": 116,
+      "panels": 3
+    }
+  },
+  {
+    "slug": "sku-mas-shk3-3096",
+    "sku": "MAS-SHK3-3096",
+    "manufacturer": "Masonite",
+    "series": "Winslow 3-Panel Craftsman Shaker",
+    "name": "Masonite 30\" × 96\" Winslow 3-Panel Craftsman Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "30\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 372,
+    "dimensionsImperial": {
+      "widthIn": 30,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 762,
+      "door_h": 2438,
+      "jamb_d": 116,
+      "panels": 3
+    }
+  },
+  {
+    "slug": "sku-mas-shk3-3296",
+    "sku": "MAS-SHK3-3296",
+    "manufacturer": "Masonite",
+    "series": "Winslow 3-Panel Craftsman Shaker",
+    "name": "Masonite 32\" × 96\" Winslow 3-Panel Craftsman Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "32\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 378,
+    "dimensionsImperial": {
+      "widthIn": 32,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 813,
+      "door_h": 2438,
+      "jamb_d": 116,
+      "panels": 3
+    }
+  },
+  {
+    "slug": "sku-mas-shk3-3696",
+    "sku": "MAS-SHK3-3696",
+    "manufacturer": "Masonite",
+    "series": "Winslow 3-Panel Craftsman Shaker",
+    "name": "Masonite 36\" × 96\" Winslow 3-Panel Craftsman Shaker Interior Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Interior Doors > Prehung Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 14 16",
+    "nominalCallout": "36\" × 96\" (8-0 Tall)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 390,
+    "dimensionsImperial": {
+      "widthIn": 36,
+      "heightIn": 96,
+      "depthIn": 4.56
+    },
+    "recipeId": "door-shaker-2panel",
+    "params": {
+      "door_w": 914,
+      "door_h": 2438,
+      "jamb_d": 116,
+      "panels": 3
+    }
+  },
+  {
+    "slug": "sku-clo-gd40-0808",
+    "sku": "CLO-GD40-0808",
+    "manufacturer": "Clopay",
+    "series": "Gallery R-12.9 Steel",
+    "name": "Clopay 8' × 8' Gallery R-12.9 Steel Sectional Carriage Garage Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Garage Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 36 13",
+    "nominalCallout": "8'-0\" × 8'-0\" (5-Section)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1398,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 96,
+      "depthIn": 4.7
+    },
+    "recipeId": "door-garage-sectional",
+    "params": {
+      "door_w": 2438,
+      "door_h": 2438,
+      "sections": 5
+    }
+  },
+  {
+    "slug": "sku-clo-gd40-1007",
+    "sku": "CLO-GD40-1007",
+    "manufacturer": "Clopay",
+    "series": "Gallery R-12.9 Steel",
+    "name": "Clopay 10' × 7' Gallery R-12.9 Steel Sectional Carriage Garage Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Garage Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 36 13",
+    "nominalCallout": "10'-0\" × 7'-0\" (4-Section)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1448,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 84,
+      "depthIn": 4.7
+    },
+    "recipeId": "door-garage-sectional",
+    "params": {
+      "door_w": 3048,
+      "door_h": 2134,
+      "sections": 4
+    }
+  },
+  {
+    "slug": "sku-clo-gd40-1008",
+    "sku": "CLO-GD40-1008",
+    "manufacturer": "Clopay",
+    "series": "Gallery R-12.9 Steel",
+    "name": "Clopay 10' × 8' Gallery R-12.9 Steel Sectional Carriage Garage Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Garage Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 36 13",
+    "nominalCallout": "10'-0\" × 8'-0\" (5-Section)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1598,
+    "dimensionsImperial": {
+      "widthIn": 120,
+      "heightIn": 96,
+      "depthIn": 4.7
+    },
+    "recipeId": "door-garage-sectional",
+    "params": {
+      "door_w": 3048,
+      "door_h": 2438,
+      "sections": 5
+    }
+  },
+  {
+    "slug": "sku-clo-gd40-1207",
+    "sku": "CLO-GD40-1207",
+    "manufacturer": "Clopay",
+    "series": "Gallery R-12.9 Steel",
+    "name": "Clopay 12' × 7' Gallery R-12.9 Steel Sectional Carriage Garage Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Garage Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 36 13",
+    "nominalCallout": "12'-0\" × 7'-0\" (4-Section)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1698,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 84,
+      "depthIn": 4.7
+    },
+    "recipeId": "door-garage-sectional",
+    "params": {
+      "door_w": 3658,
+      "door_h": 2134,
+      "sections": 4
+    }
+  },
+  {
+    "slug": "sku-clo-gd40-1807",
+    "sku": "CLO-GD40-1807",
+    "manufacturer": "Clopay",
+    "series": "Gallery R-12.9 Oversized 2-Car",
+    "name": "Clopay 18' × 7' Gallery R-12.9 Oversized 2-Car Sectional Carriage Garage Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Garage Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 36 13",
+    "nominalCallout": "18'-0\" × 7'-0\" (4-Section)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 2398,
+    "dimensionsImperial": {
+      "widthIn": 216,
+      "heightIn": 84,
+      "depthIn": 4.7
+    },
+    "recipeId": "door-garage-sectional",
+    "params": {
+      "door_w": 5486,
+      "door_h": 2134,
+      "sections": 4
+    }
+  },
+  {
+    "slug": "sku-clo-gd40-1808",
+    "sku": "CLO-GD40-1808",
+    "manufacturer": "Clopay",
+    "series": "Gallery R-12.9 Oversized 2-Car",
+    "name": "Clopay 18' × 8' Gallery R-12.9 Oversized 2-Car Sectional Carriage Garage Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Garage Doors",
+    "retailChannel": "Home Depot Special Order",
+    "csiDivision": "08 36 13",
+    "nominalCallout": "18'-0\" × 8'-0\" (5-Section)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 2698,
+    "dimensionsImperial": {
+      "widthIn": 216,
+      "heightIn": 96,
+      "depthIn": 4.7
+    },
+    "recipeId": "door-garage-sectional",
+    "params": {
+      "door_w": 5486,
+      "door_h": 2438,
+      "sections": 5
+    }
+  },
+  {
+    "slug": "sku-amr-her3000-0807",
+    "sku": "AMR-HER3000-0807",
+    "manufacturer": "Amarr",
+    "series": "Heritage 3000 Insulated Steel",
+    "name": "Amarr 8' × 7' Heritage 3000 Insulated Steel Sectional Carriage Garage Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Garage Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 36 13",
+    "nominalCallout": "8'-0\" × 7'-0\" (4-Section)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1148,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 84,
+      "depthIn": 4.7
+    },
+    "recipeId": "door-garage-sectional",
+    "params": {
+      "door_w": 2438,
+      "door_h": 2134,
+      "sections": 4
+    }
+  },
+  {
+    "slug": "sku-amr-her3000-0907",
+    "sku": "AMR-HER3000-0907",
+    "manufacturer": "Amarr",
+    "series": "Heritage 3000 Insulated Steel",
+    "name": "Amarr 9' × 7' Heritage 3000 Insulated Steel Sectional Carriage Garage Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Garage Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 36 13",
+    "nominalCallout": "9'-0\" × 7'-0\" (4-Section)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1248,
+    "dimensionsImperial": {
+      "widthIn": 108,
+      "heightIn": 84,
+      "depthIn": 4.7
+    },
+    "recipeId": "door-garage-sectional",
+    "params": {
+      "door_w": 2743,
+      "door_h": 2134,
+      "sections": 4
+    }
+  },
+  {
+    "slug": "sku-amr-her3000-1607",
+    "sku": "AMR-HER3000-1607",
+    "manufacturer": "Amarr",
+    "series": "Heritage 3000 Double-Car Steel",
+    "name": "Amarr 16' × 7' Heritage 3000 Double-Car Steel Sectional Carriage Garage Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Garage Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 36 13",
+    "nominalCallout": "16'-0\" × 7'-0\" (4-Section)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1898,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 84,
+      "depthIn": 4.7
+    },
+    "recipeId": "door-garage-sectional",
+    "params": {
+      "door_w": 4877,
+      "door_h": 2134,
+      "sections": 4
+    }
+  },
+  {
+    "slug": "sku-amr-her3000-1608",
+    "sku": "AMR-HER3000-1608",
+    "manufacturer": "Amarr",
+    "series": "Heritage 3000 Tall Double-Car",
+    "name": "Amarr 16' × 8' Heritage 3000 Tall Double-Car Sectional Carriage Garage Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Garage Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 36 13",
+    "nominalCallout": "16'-0\" × 8'-0\" (5-Section)",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 2198,
+    "dimensionsImperial": {
+      "widthIn": 192,
+      "heightIn": 96,
+      "depthIn": 4.7
+    },
+    "recipeId": "door-garage-sectional",
+    "params": {
+      "door_w": 4877,
+      "door_h": 2438,
+      "sections": 5
+    }
+  },
+  {
+    "slug": "sku-jw-v2500-pat-6080",
+    "sku": "JW-V2500-PAT-6080",
+    "manufacturer": "JELD-WEN",
+    "series": "V-2500 Vinyl Sliding Patio",
+    "name": "JELD-WEN 60\" × 80\" V-2500 Vinyl Sliding Patio Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Exterior Doors > Patio Doors > Sliding Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 32 13",
+    "nominalCallout": "5'-0\" × 6'-8\" Sliding Patio",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 798,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 80,
+      "depthIn": 5.75
+    },
+    "recipeId": "door-sliding-patio",
+    "params": {
+      "total_w": 1524,
+      "door_h": 2032,
+      "frame_d": 146
+    }
+  },
+  {
+    "slug": "sku-jw-v2500-pat-7280",
+    "sku": "JW-V2500-PAT-7280",
+    "manufacturer": "JELD-WEN",
+    "series": "V-2500 Vinyl Sliding Patio",
+    "name": "JELD-WEN 72\" × 80\" V-2500 Vinyl Sliding Patio Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Exterior Doors > Patio Doors > Sliding Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 32 13",
+    "nominalCallout": "6'-0\" × 6'-8\" Sliding Patio",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 898,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 80,
+      "depthIn": 5.75
+    },
+    "recipeId": "door-sliding-patio",
+    "params": {
+      "total_w": 1829,
+      "door_h": 2032,
+      "frame_d": 146
+    }
+  },
+  {
+    "slug": "sku-jw-v2500-pat-9680",
+    "sku": "JW-V2500-PAT-9680",
+    "manufacturer": "JELD-WEN",
+    "series": "V-2500 Wide 8-Ft Vinyl Patio",
+    "name": "JELD-WEN 96\" × 80\" V-2500 Wide 8-Ft Vinyl Patio Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Exterior Doors > Patio Doors > Sliding Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 32 13",
+    "nominalCallout": "8'-0\" × 6'-8\" Sliding Patio",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1248,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 80,
+      "depthIn": 5.75
+    },
+    "recipeId": "door-sliding-patio",
+    "params": {
+      "total_w": 2438,
+      "door_h": 2032,
+      "frame_d": 146
+    }
+  },
+  {
+    "slug": "sku-and-fwg-14480",
+    "sku": "AND-FWG-14480",
+    "manufacturer": "Andersen",
+    "series": "400 Series 12-Ft Multi-Slide Patio",
+    "name": "Andersen 144\" × 80\" 400 Series 12-Ft Multi-Slide Patio Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Exterior Doors > Patio Doors > Sliding Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 32 13",
+    "nominalCallout": "12'-0\" × 6'-8\" Sliding Patio",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 3890,
+    "dimensionsImperial": {
+      "widthIn": 144,
+      "heightIn": 80,
+      "depthIn": 5.75
+    },
+    "recipeId": "door-sliding-patio",
+    "params": {
+      "total_w": 3658,
+      "door_h": 2032,
+      "frame_d": 146
+    }
+  },
+  {
+    "slug": "sku-and-fwg-9696",
+    "sku": "AND-FWG-9696",
+    "manufacturer": "Andersen",
+    "series": "400 Series 8-Ft × 8-Ft Tall Patio",
+    "name": "Andersen 96\" × 96\" 400 Series 8-Ft × 8-Ft Tall Patio Door",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Exterior Doors > Patio Doors > Sliding Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 32 13",
+    "nominalCallout": "8'-0\" × 8'-0\" Sliding Patio",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 2980,
+    "dimensionsImperial": {
+      "widthIn": 96,
+      "heightIn": 96,
+      "depthIn": 5.75
+    },
+    "recipeId": "door-sliding-patio",
+    "params": {
+      "total_w": 2438,
+      "door_h": 2438,
+      "frame_d": 146
+    }
+  },
+  {
+    "slug": "sku-mas-fr10-6080",
+    "sku": "MAS-FR10-6080",
+    "manufacturer": "Masonite",
+    "series": "Belleville 10-Lite French Patio",
+    "name": "Masonite 60\" × 80\" Belleville 10-Lite French Patio Double Doors",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Exterior Doors > Patio Doors > French Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 16 13",
+    "nominalCallout": "5'-0\" × 6'-8\" Double French",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1149,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 80,
+      "depthIn": 5.3
+    },
+    "recipeId": "door-french-double",
+    "params": {
+      "total_w": 1524,
+      "door_h": 2032,
+      "jamb_d": 135
+    }
+  },
+  {
+    "slug": "sku-mas-fr10-7280",
+    "sku": "MAS-FR10-7280",
+    "manufacturer": "Masonite",
+    "series": "Belleville 10-Lite French Patio",
+    "name": "Masonite 72\" × 80\" Belleville 10-Lite French Patio Double Doors",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Exterior Doors > Patio Doors > French Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 16 13",
+    "nominalCallout": "6'-0\" × 6'-8\" Double French",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1298,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 80,
+      "depthIn": 5.3
+    },
+    "recipeId": "door-french-double",
+    "params": {
+      "total_w": 1829,
+      "door_h": 2032,
+      "jamb_d": 135
+    }
+  },
+  {
+    "slug": "sku-tt-fr10-6080",
+    "sku": "TT-FR10-6080",
+    "manufacturer": "Therma-Tru",
+    "series": "Smooth-Star 10-Lite Fiberglass French",
+    "name": "Therma-Tru 60\" × 80\" Smooth-Star 10-Lite Fiberglass French Double Doors",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Exterior Doors > Patio Doors > French Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 16 13",
+    "nominalCallout": "5'-0\" × 6'-8\" Double French",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1498,
+    "dimensionsImperial": {
+      "widthIn": 60,
+      "heightIn": 80,
+      "depthIn": 5.3
+    },
+    "recipeId": "door-french-double",
+    "params": {
+      "total_w": 1524,
+      "door_h": 2032,
+      "jamb_d": 135
+    }
+  },
+  {
+    "slug": "sku-tt-fr10-7280",
+    "sku": "TT-FR10-7280",
+    "manufacturer": "Therma-Tru",
+    "series": "Smooth-Star 10-Lite Fiberglass French",
+    "name": "Therma-Tru 72\" × 80\" Smooth-Star 10-Lite Fiberglass French Double Doors",
+    "trade": "fenestration",
+    "retailCategory": "Doors & Windows > Exterior Doors > Patio Doors > French Doors",
+    "retailChannel": "Home Depot Stock",
+    "csiDivision": "08 16 13",
+    "nominalCallout": "6'-0\" × 6'-8\" Double French",
+    "unitOfMeasure": "ea",
+    "estUnitPriceUsd": 1698,
+    "dimensionsImperial": {
+      "widthIn": 72,
+      "heightIn": 80,
+      "depthIn": 5.3
+    },
+    "recipeId": "door-french-double",
+    "params": {
+      "total_w": 1829,
+      "door_h": 2032,
+      "jamb_d": 135
+    }
+  }
+]
