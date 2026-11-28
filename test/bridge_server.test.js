@@ -5,7 +5,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { startForgeBridgeServer } from '../src/bridge-server.js';
 
-test('HTTP Forge Bridge serves /health, /api/recipes (92 families), /skus/*.glb, and POST /api/forge with caching & traversal blocks', async () => {
+test('HTTP Forge Bridge serves /health, /api/recipes (101 families), /skus/*.glb, and POST /api/forge with caching & traversal blocks', async () => {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sc-bridge-test-'));
   const skusDir = path.join(tmpDir, 'skus');
   const customDir = path.join(tmpDir, 'custom');
@@ -57,7 +57,7 @@ test('HTTP Forge Bridge serves /health, /api/recipes (92 families), /skus/*.glb,
     assert.equal(hRes.status, 200);
     const hJson = await hRes.json();
     assert.equal(hJson.ok, true);
-    assert.equal(hJson.data.recipesCount, 92);
+    assert.equal(hJson.data.recipesCount, 101);
 
     // 2. /api/recipes
     const rRes = await fetch(`${url}/api/recipes?trade=fenestration`);

@@ -3,12 +3,14 @@
  * @description Immutable registry of all 9-trade parametric CAD recipes (90 families, 98 default variants).
  */
 
+import { CABINETRY_EXTRA_RECIPES } from './cabinetry-extra.js';
 import { ELECTRICAL_RECIPES } from './electrical.js';
 import { FENESTRATION_EXTRA_RECIPES } from './fenestration-extra.js';
 import { FENESTRATION_RECIPES } from './fenestration.js';
 import { FIXTURES_RECIPES } from './fixtures.js';
 import { HVAC_RECIPES } from './hvac.js';
 import { INSULATION_RECIPES } from './insulation.js';
+import { LIGHTING_EXTRA_RECIPES } from './lighting-extra.js';
 import { LIGHTING_RECIPES } from './lighting.js';
 import { OUTDOOR_RECIPES } from './outdoor.js';
 import { PLUMBING_RECIPES } from './plumbing.js';
@@ -29,8 +31,10 @@ export const RECIPES = Object.freeze([
   ...FENESTRATION_RECIPES,
   ...FENESTRATION_EXTRA_RECIPES,
   ...FIXTURES_RECIPES,
+  ...CABINETRY_EXTRA_RECIPES,
   ...OUTDOOR_RECIPES,
   ...LIGHTING_RECIPES,
+  ...LIGHTING_EXTRA_RECIPES,
 ]);
 
 const BY_ID = new Map(RECIPES.map((r) => [r.id, r]));

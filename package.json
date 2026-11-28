@@ -1,7 +1,7 @@
 {
   "name": "@kruschdev/solidcraft-glb-forge",
   "version": "0.2.0",
-  "description": "Parametric B-rep CAD-to-GLB asset forge (92 families across 9 building trades), multi-supplier Real-World Manufacturer SKU registry (606+ SKUs), Three.js GLTFLoader verifier, live HTTP Forge Bridge, studio contact-sheet renderer, and stdio MCP server powered by SolidCraft CLI.",
+  "description": "Parametric B-rep CAD-to-GLB asset forge (101 families across 9 building trades), multi-supplier Real-World Manufacturer SKU registry (678+ SKUs), Three.js GLTFLoader verifier, live HTTP Forge Bridge, studio contact-sheet renderer, and stdio MCP server powered by SolidCraft CLI.",
   "author": "Kevin Ruschman <kruschdev@users.noreply.github.com>",
   "license": "MIT",
   "repository": {

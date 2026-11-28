@@ -311,9 +311,9 @@ const cli = defineCli({
         const customDir = values['custom-dir'] ? path.resolve(values['custom-dir']) : DEFAULT_CUSTOM_OUT_DIR;
         const { url } = await startForgeBridgeServer({ host, port, skusDir, customDir });
         io.stdout(`SolidCraft GLB Forge Bridge listening on ${url}`);
-        io.stdout(`  Pre-built 606 SKUs : ${url}/skus/`);
+        io.stdout(`  Pre-built 678 SKUs : ${url}/skus/`);
         io.stdout(`  Custom forged GLBs : ${url}/custom/`);
-        io.stdout(`  Parametric recipes : ${url}/api/recipes (90 families)`);
+        io.stdout(`  Parametric recipes : ${url}/api/recipes (101 families)`);
         io.stdout(`  On-demand forge    : POST ${url}/api/forge`);
       },
     },

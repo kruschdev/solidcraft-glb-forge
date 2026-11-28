@@ -5,16 +5,16 @@ import { getRecipe, listRecipes, RECIPES, resolveRecipeBatches } from '../src/re
 import { rewriteExportPaths } from '../src/runner.js';
 import { assertSafeSlug, pbrLook, validateRecipeParams } from '../src/schema.js';
 
-test('recipe registry covers all 9 trades (92 families, 100 variants)', () => {
+test('recipe registry covers all 9 trades (101 families, 109 variants)', () => {
   const recipes = listRecipes();
-  assert.equal(recipes.length, 92);
+  assert.equal(recipes.length, 101);
   const trades = new Set(recipes.map((r) => r.trade));
   assert.deepEqual(
     [...trades].sort(),
     ['electrical', 'fenestration', 'fixtures', 'hvac', 'lighting', 'outdoor', 'plumbing', 'structural', 'surfaces'],
   );
   const totalVariants = recipes.reduce((s, r) => s + r.variants.length, 0);
-  assert.equal(totalVariants, 100);
+  assert.equal(totalVariants, 109);
 });
 
 test('slug sanitization allows safe slugs and rejects traversal/uppercase', () => {
@@ -82,7 +82,7 @@ test('every registered recipe compiles cleanly and passes export-path rewriting'
   );
   assert.equal(resolveRecipeBatches({ trade: 'surfaces' }).length, 25);
   assert.equal(resolveRecipeBatches({ trade: 'fenestration' }).length, 24);
-  assert.equal(resolveRecipeBatches({ trade: 'fixtures' }).length, 12);
+  assert.equal(resolveRecipeBatches({ trade: 'fixtures' }).length, 16);
   assert.equal(resolveRecipeBatches({ trade: 'outdoor' }).length, 6);
-  assert.equal(resolveRecipeBatches({ trade: 'lighting' }).length, 6);
+  assert.equal(resolveRecipeBatches({ trade: 'lighting' }).length, 11);
 });
