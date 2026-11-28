@@ -12,7 +12,33 @@ test('BUG-01: offline SKU explorer HTML does not use innerHTML for dynamic SKU c
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sc-browser-xss-'));
   try {
     const outPath = path.join(tmpDir, 'browser.html');
-    const catalog = loadBuiltSkuCatalog();
+    let catalog;
+    try {
+      catalog = loadBuiltSkuCatalog();
+    } catch {
+      catalog = {
+        skus: [
+          {
+            sku: 'TST-XSS-01',
+            slug: 'tst-xss-01',
+            manufacturer: 'TestCo',
+            series: 'Pro',
+            name: 'Test <img src=x onerror=alert(1)> Door',
+            trade: 'fenestration',
+            retailCategory: 'Doors',
+            retailChannel: 'Pro Supply',
+            csiDivision: '08 36 13',
+            nominalCallout: '11x8',
+            unitOfMeasure: 'ea',
+            estUnitPriceUsd: 1999,
+            dimensionsMm: [3450, 2400, 212],
+            glbPath: 'tst-xss-01.glb',
+            sizeKb: 42.1,
+            triangles: 320,
+          },
+        ],
+      };
+    }
     const res = generateSkuBrowserHtml(catalog, outPath);
     assert.ok(fs.existsSync(res.browserPath));
     const html = fs.readFileSync(res.browserPath, 'utf8');
