@@ -34,7 +34,7 @@ export const cabinetTallPantryRecipe = Object.freeze({
     cab_d: { type: 'number', min: 560, max: 660, unit: 'mm' },
   },
   validate(p) {
-    if (p.cab_w < 450) return 'cab_w too narrow';
+    if (p.cab_w < 450) return 'cab_w must be >= 450 mm';
     return null;
   },
   expectedDimensionsMm(p) {
@@ -173,10 +173,12 @@ export const cabinetDrawerBaseRecipe = Object.freeze({
     cab_w: { type: 'number', min: 380, max: 960, unit: 'mm' },
     cab_h: { type: 'number', min: 850, max: 960, unit: 'mm' },
     cab_d: { type: 'number', min: 560, max: 660, unit: 'mm' },
-    drawer_count: { type: 'number', min: 3, max: 4, unit: 'none' },
+    drawer_count: { type: 'integer', min: 3, max: 4, unit: 'none' },
   },
   validate(p) {
-    if (p.drawer_count < 3 || p.drawer_count > 4) return 'drawer_count must be 3 or 4';
+    if (!Number.isInteger(p.drawer_count) || p.drawer_count < 3 || p.drawer_count > 4) {
+      return 'drawer_count must be an integer 3 or 4';
+    }
     return null;
   },
   expectedDimensionsMm(p) {
@@ -315,7 +317,7 @@ export const cabinetSinkBaseFarmhouseRecipe = Object.freeze({
     cab_d: { type: 'number', min: 560, max: 660, unit: 'mm' },
   },
   validate(p) {
-    if (p.cab_w < 750) return 'sink base must be >= 30" (762mm)';
+    if (p.cab_w < 760) return 'cab_w must be >= 760 mm';
     return null;
   },
   expectedDimensionsMm(p) {
@@ -367,14 +369,14 @@ export const cabinetSinkBaseFarmhouseRecipe = Object.freeze({
           name: 'CounterSurround',
         },
       },
-      // Upper porcelain apron-front panel / tilt-out tray front
+      // Upper porcelain apron-front panel / tilt-out tray front (seats flush against CounterSurround)
       {
         command: 'solid.box',
         params: {
           length: p.cab_w - 16,
           width: doorT + 8,
-          height: apronH,
-          center: [0, yFront - (doorT + 8) / 2, kickH + doorH + 10 + apronH / 2],
+          height: apronH + 2,
+          center: [0, yFront - (doorT + 8) / 2, kickH + doorH + 10 + (apronH + 2) / 2],
           operation: 'new_body',
           name: 'ApronSinkFront',
         },
@@ -461,7 +463,7 @@ export const cabinetKitchenIslandRecipe = Object.freeze({
     island_d: { type: 'number', min: 880, max: 1120, unit: 'mm' },
   },
   validate(p) {
-    if (p.island_w < 1450) return 'island_w must be >= 60" (1524mm)';
+    if (p.island_w < 1500) return 'island_w must be >= 1500 mm';
     return null;
   },
   expectedDimensionsMm(p) {
@@ -471,7 +473,7 @@ export const cabinetKitchenIslandRecipe = Object.freeze({
     const topT = 32;
     const kickH = 102;
     const bodyH = p.island_h - topT - kickH;
-    // Leave 300 mm seating overhang on rear (+Y), keep shaker bays flush on front (-Y)
+    // Leave 260 mm seating overhang on rear (+Y), keep shaker bays flush on front (-Y)
     const overhangY = 260;
     const boxD = p.island_d - overhangY - 32;
     const yBoxC = -overhangY / 2 + 16;

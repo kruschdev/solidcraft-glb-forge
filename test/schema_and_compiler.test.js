@@ -86,3 +86,89 @@ test('every registered recipe compiles cleanly and passes export-path rewriting'
   assert.equal(resolveRecipeBatches({ trade: 'outdoor' }).length, 6);
   assert.equal(resolveRecipeBatches({ trade: 'lighting' }).length, 11);
 });
+
+test('Carbon audit S1-S5: cabinetry-extra & lighting-extra geometry, integer params, and aligned bounds', () => {
+  // S1: lighting-track-bar includes SwivelYoke per head and aligns BodyN appearance indices
+  const track = getRecipe('lighting-track-bar');
+  const trackCmds = track.buildCommands({ bar_w: 1219, bar_h: 165, bar_d: 140, head_count: 4 });
+  const trackSolids = trackCmds.filter((c) => c.command.startsWith('solid.'));
+  const trackYokes = trackSolids.filter((c) => c.params.name?.startsWith('SwivelYoke_'));
+  assert.equal(trackYokes.length, 4);
+  const trackAssigned = trackCmds
+    .filter((c) => c.command === 'appearance.assign')
+    .flatMap((c) => c.params.bodies);
+  assert.equal(trackAssigned.length, trackSolids.length);
+  assert.equal(new Set(trackAssigned).size, trackSolids.length);
+
+  // S2: lighting-chandelier-linear staggers & emits BranchArm for fix_d = 185 (< 220)
+  const chand = getRecipe('lighting-chandelier-linear');
+  const chandCmds = chand.buildCommands({ fix_w: 914, fix_h: 660, fix_d: 185, light_count: 6 });
+  const chandSolids = chandCmds.filter((c) => c.command.startsWith('solid.'));
+  const branchArms = chandSolids.filter((c) => c.params.name?.startsWith('BranchArm_'));
+  assert.equal(branchArms.length, 6);
+  const chandAssigned = chandCmds
+    .filter((c) => c.command === 'appearance.assign')
+    .flatMap((c) => c.params.bodies);
+  assert.equal(chandAssigned.length, chandSolids.length);
+  assert.equal(new Set(chandAssigned).size, chandSolids.length);
+
+  // S3: flush-mount non-coplanar z=0, under-cabinet-bar 2mm rocker protrusion, sink-base flush apron
+  const flush = getRecipe('lighting-flush-mount');
+  const flushCmds = flush.buildCommands({ drum_d: 356, drum_h: 140 });
+  const finial = flushCmds.find((c) => c.params?.name === 'CenterFinial');
+  const diffuser = flushCmds.find((c) => c.params?.name === 'BottomDiffuser');
+  const drum = flushCmds.find((c) => c.params?.name === 'DrumShade');
+  assert.deepEqual(finial.params.base, [0, 0, 0]);
+  assert.equal(finial.params.height, 8);
+  assert.deepEqual(diffuser.params.base, [0, 0, 8]);
+  assert.equal(diffuser.params.height, 10);
+  assert.deepEqual(drum.params.base, [0, 0, 16]);
+  assert.equal(drum.params.height, 140 - 24 - 16);
+
+  const undercab = getRecipe('lighting-under-cabinet-bar');
+  const undercabCmds = undercab.buildCommands({ bar_w: 610, bar_h: 28, bar_d: 89 });
+  const housing = undercabCmds.find((c) => c.params?.name === 'AluminumHousing');
+  const rocker = undercabCmds.find((c) => c.params?.name === 'CctRockerSwitch');
+  assert.equal(housing.params.width, 87);
+  assert.equal(housing.params.center[1], 1);
+  assert.equal(rocker.params.width, 6);
+  assert.equal(rocker.params.center[1], -89 / 2 + 3);
+
+  const sinkBase = getRecipe('cabinet-sink-base-farmhouse');
+  const sinkCmds = sinkBase.buildCommands({ cab_w: 914, cab_h: 914, cab_d: 635 });
+  const apron = sinkCmds.find((c) => c.params?.name === 'ApronSinkFront');
+  const counter = sinkCmds.find((c) => c.params?.name === 'CounterSurround');
+  assert.equal(apron.params.center[2] + apron.params.height / 2, counter.params.center[2] - counter.params.height / 2);
+
+  // S4: integer enforcement in schema & validate()
+  const drawerBase = getRecipe('cabinet-drawer-base');
+  assert.throws(
+    () => validateRecipeParams(drawerBase, { cab_w: 762, cab_h: 914, cab_d: 635, drawer_count: 3.5 }),
+    /Invalid parameters/,
+  );
+  assert.ok(drawerBase.validate({ cab_w: 762, cab_h: 914, cab_d: 635, drawer_count: 3.5 }));
+  assert.throws(
+    () => validateRecipeParams(chand, { fix_w: 914, fix_h: 660, fix_d: 380, light_count: 5.5 }),
+    /Invalid parameters/,
+  );
+  assert.ok(chand.validate({ fix_w: 914, fix_h: 660, fix_d: 380, light_count: 5.5 }));
+  assert.throws(
+    () => validateRecipeParams(track, { bar_w: 1219, bar_h: 165, bar_d: 140, head_count: 4.2 }),
+    /Invalid parameters/,
+  );
+  assert.ok(track.validate({ bar_w: 1219, bar_h: 165, bar_d: 140, head_count: 4.2 }));
+
+  // S5: aligned validate() mins with parameterSchema.*.min
+  assert.ok(flush.validate({ drum_d: 249, drum_h: 140 }));
+  assert.equal(flush.validate({ drum_d: 250, drum_h: 140 }), null);
+  const sconce = getRecipe('lighting-wall-sconce');
+  assert.ok(sconce.validate({ sconce_w: 152, sconce_h: 239, sconce_d: 178 }));
+  assert.equal(sconce.validate({ sconce_w: 152, sconce_h: 240, sconce_d: 178 }), null);
+  assert.ok(undercab.validate({ bar_w: 279, bar_h: 28, bar_d: 89 }));
+  assert.equal(undercab.validate({ bar_w: 280, bar_h: 28, bar_d: 89 }), null);
+  assert.ok(sinkBase.validate({ cab_w: 759, cab_h: 914, cab_d: 635 }));
+  assert.equal(sinkBase.validate({ cab_w: 760, cab_h: 914, cab_d: 635 }), null);
+  const island = getRecipe('cabinet-kitchen-island');
+  assert.ok(island.validate({ island_w: 1499, island_h: 914, island_d: 965 }));
+  assert.equal(island.validate({ island_w: 1500, island_h: 914, island_d: 965 }), null);
+});

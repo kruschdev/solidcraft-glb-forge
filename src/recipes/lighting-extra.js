@@ -31,10 +31,12 @@ export const lightingChandelierLinearRecipe = Object.freeze({
     fix_w: { type: 'number', min: 600, max: 1350, unit: 'mm' },
     fix_h: { type: 'number', min: 450, max: 950, unit: 'mm' },
     fix_d: { type: 'number', min: 180, max: 760, unit: 'mm' },
-    light_count: { type: 'number', min: 4, max: 8, unit: 'none' },
+    light_count: { type: 'integer', min: 4, max: 8, unit: 'none' },
   },
   validate(p) {
-    if (p.light_count < 4 || p.light_count > 8) return 'light_count must be 4..8';
+    if (!Number.isInteger(p.light_count) || p.light_count < 4 || p.light_count > 8) {
+      return 'light_count must be an integer 4..8';
+    }
     return null;
   },
   expectedDimensionsMm(p) {
@@ -103,8 +105,8 @@ export const lightingChandelierLinearRecipe = Object.freeze({
     let idx = 5;
 
     const spanX = p.fix_w - shadeD;
-    const isStaggered = p.fix_d >= 220;
-    const armYOff = isStaggered ? (p.fix_d - shadeD) / 2 : 0;
+    const armYOff = Math.max(0, (p.fix_d - shadeD) / 2);
+    const isStaggered = armYOff > 0;
 
     for (let i = 0; i < count; i++) {
       const sx = count === 1 ? 0 : -spanX / 2 + (i * spanX) / (count - 1);
@@ -138,7 +140,7 @@ export const lightingChandelierLinearRecipe = Object.freeze({
       brassBodies.push(`Body${idx}`);
       glassBodies.push(`Body${idx + 1}`);
       idx += 2;
-      if (isStaggered && Math.abs(sy) > 10) {
+      if (isStaggered && Math.abs(sy) > 4) {
         cmds.push({
           command: 'solid.box',
           params: {
@@ -184,7 +186,7 @@ export const lightingFlushMountRecipe = Object.freeze({
     drum_h: { type: 'number', min: 85, max: 260, unit: 'mm' },
   },
   validate(p) {
-    if (p.drum_d < 240) return 'drum_d too small';
+    if (p.drum_d < 250) return 'drum_d must be >= 250 mm';
     return null;
   },
   expectedDimensionsMm(p) {
@@ -192,15 +194,15 @@ export const lightingFlushMountRecipe = Object.freeze({
   },
   buildCommands(p) {
     const panH = 24;
-    const shadeH = p.drum_h - panH - 12;
+    const shadeH = p.drum_h - panH - 16;
     return [
-      // Bottom diffuser lens resting at z = 0
+      // Bottom diffuser lens seated above finial at z = 8
       {
         command: 'solid.cylinder',
         params: {
           diameter: p.drum_d * 0.94,
-          height: 14,
-          base: [0, 0, 0],
+          height: 10,
+          base: [0, 0, 8],
           axis: 'Z',
           name: 'BottomDiffuser',
         },
@@ -211,7 +213,7 @@ export const lightingFlushMountRecipe = Object.freeze({
         params: {
           diameter: p.drum_d,
           height: shadeH,
-          base: [0, 0, 12],
+          base: [0, 0, 16],
           axis: 'Z',
           operation: 'new_body',
           name: 'DrumShade',
@@ -229,12 +231,12 @@ export const lightingFlushMountRecipe = Object.freeze({
           name: 'CeilingPan',
         },
       },
-      // Center finial accent
+      // Center finial accent resting cleanly at z = 0
       {
         command: 'solid.cylinder',
         params: {
           diameter: 28,
-          height: 12,
+          height: 8,
           base: [0, 0, 0],
           axis: 'Z',
           operation: 'new_body',
@@ -268,7 +270,7 @@ export const lightingWallSconceRecipe = Object.freeze({
     sconce_d: { type: 'number', min: 110, max: 240, unit: 'mm' },
   },
   validate(p) {
-    if (p.sconce_h < 220) return 'sconce_h too small';
+    if (p.sconce_h < 240) return 'sconce_h must be >= 240 mm';
     return null;
   },
   expectedDimensionsMm(p) {
@@ -354,10 +356,12 @@ export const lightingTrackBarRecipe = Object.freeze({
     bar_w: { type: 'number', min: 760, max: 1600, unit: 'mm' },
     bar_h: { type: 'number', min: 130, max: 220, unit: 'mm' },
     bar_d: { type: 'number', min: 110, max: 200, unit: 'mm' },
-    head_count: { type: 'number', min: 3, max: 6, unit: 'none' },
+    head_count: { type: 'integer', min: 3, max: 6, unit: 'none' },
   },
   validate(p) {
-    if (p.head_count < 3 || p.head_count > 6) return 'head_count must be 3..6';
+    if (!Number.isInteger(p.head_count) || p.head_count < 3 || p.head_count > 6) {
+      return 'head_count must be an integer 3..6';
+    }
     return null;
   },
   expectedDimensionsMm(p) {
@@ -414,6 +418,17 @@ export const lightingTrackBarRecipe = Object.freeze({
           },
         },
         {
+          command: 'solid.box',
+          params: {
+            length: 16,
+            width: Math.abs(yOff) + 16,
+            height: 14,
+            center: [hx, yOff / 2, p.bar_h - 24 - railH - 40],
+            operation: 'new_body',
+            name: `SwivelYoke_${idx + 1}`,
+          },
+        },
+        {
           command: 'solid.cylinder',
           params: {
             diameter: 68,
@@ -421,7 +436,7 @@ export const lightingTrackBarRecipe = Object.freeze({
             base: [hx, yOff, 10],
             axis: 'Z',
             operation: 'new_body',
-            name: `SpotHead_${idx + 1}`,
+            name: `SpotHead_${idx + 2}`,
           },
         },
         {
@@ -432,13 +447,13 @@ export const lightingTrackBarRecipe = Object.freeze({
             base: [hx, yOff, 0],
             axis: 'Z',
             operation: 'new_body',
-            name: `SpotLens_${idx + 2}`,
+            name: `SpotLens_${idx + 3}`,
           },
         },
       );
-      metalBodies.push(`Body${idx}`, `Body${idx + 1}`);
-      lensBodies.push(`Body${idx + 2}`);
-      idx += 3;
+      metalBodies.push(`Body${idx}`, `Body${idx + 1}`, `Body${idx + 2}`);
+      lensBodies.push(`Body${idx + 3}`);
+      idx += 4;
     }
 
     cmds.push(
@@ -470,7 +485,7 @@ export const lightingUnderCabinetBarRecipe = Object.freeze({
     bar_d: { type: 'number', min: 65, max: 110, unit: 'mm' },
   },
   validate(p) {
-    if (p.bar_w < 250) return 'bar_w too short';
+    if (p.bar_w < 280) return 'bar_w must be >= 280 mm';
     return null;
   },
   expectedDimensionsMm(p) {
@@ -489,19 +504,19 @@ export const lightingUnderCabinetBarRecipe = Object.freeze({
           name: 'FrostedLedLens',
         },
       },
-      // Extruded white aluminum housing with rear wiring compartment
+      // Extruded white aluminum housing with rear wiring compartment (recessed 2mm behind rocker front)
       {
         command: 'solid.box',
         params: {
           length: p.bar_w,
-          width: p.bar_d,
+          width: p.bar_d - 2,
           height: p.bar_h - 6,
-          center: [0, 0, 6 + (p.bar_h - 6) / 2],
+          center: [0, 1, 6 + (p.bar_h - 6) / 2],
           operation: 'new_body',
           name: 'AluminumHousing',
         },
       },
-      // Front edge rocker / CCT switch (flush in bezel so overall depth stays exact)
+      // Front edge rocker / CCT switch protruding 2mm forward of housing (exact bar_d depth, zero coplanar face)
       {
         command: 'solid.box',
         params: {

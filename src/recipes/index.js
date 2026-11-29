@@ -1,6 +1,6 @@
 /**
  * @module recipes
- * @description Immutable registry of all 9-trade parametric CAD recipes (90 families, 98 default variants).
+ * @description Immutable registry of all 9-trade parametric CAD recipes (101 families, 109 default variants).
  */
 
 import { CABINETRY_EXTRA_RECIPES } from './cabinetry-extra.js';
