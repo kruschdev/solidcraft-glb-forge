@@ -37,7 +37,13 @@ export const RECIPES = Object.freeze([
   ...LIGHTING_EXTRA_RECIPES,
 ]);
 
-const BY_ID = new Map(RECIPES.map((r) => [r.id, r]));
+const BY_ID = new Map();
+for (const r of RECIPES) {
+  if (BY_ID.has(r.id)) {
+    throw new Error(`Duplicate recipe id "${r.id}" in RECIPES registry`);
+  }
+  BY_ID.set(r.id, r);
+}
 
 /**
  * List all registered recipes (optionally filtered by trade).
@@ -78,6 +84,9 @@ export function getRecipe(id) {
 export function resolveRecipeBatches(filter = {}) {
   if (filter.recipeId) {
     const r = getRecipe(filter.recipeId);
+    if (filter.trade && r.trade !== filter.trade) {
+      throw new Error(`Recipe "${r.id}" belongs to trade "${r.trade}", not "${filter.trade}"`);
+    }
     return [{ recipe: r, variants: r.variants }];
   }
   const list = filter.trade ? RECIPES.filter((r) => r.trade === filter.trade) : RECIPES;

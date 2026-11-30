@@ -15,7 +15,25 @@ import { DEFAULT_OUT_DIR } from './catalog.js';
 const pkgRoot = fileURLToPath(new URL('..', import.meta.url));
 const threeDir = path.join(pkgRoot, 'node_modules', 'three');
 
-function buildStudioHtml(catalog) {
+function escapeHtml(val) {
+  return String(val ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function safeInlineJson(val) {
+  return JSON.stringify(val)
+    .replace(/</g, '\\u003c')
+    .replace(/>/g, '\\u003e')
+    .replace(/&/g, '\\u0026')
+    .replace(/\u2028/g, '\\u2028')
+    .replace(/\u2029/g, '\\u2029');
+}
+
+export function buildStudioHtml(catalog) {
   const cols = 4;
   return `<!doctype html>
 <html>
@@ -86,7 +104,7 @@ function buildStudioHtml(catalog) {
 <body>
   <header>
     <h1>SolidCraft GLB Forge — 9-Trade Parametric B-Rep &amp; Real-SKU Catalog</h1>
-    <div class="sub">${catalog.count} verified MIT .glb assets · ${catalog.generator}</div>
+    <div class="sub">${escapeHtml(catalog.count)} verified MIT .glb assets · ${escapeHtml(catalog.generator)}</div>
   </header>
   <div id="grid" class="grid"></div>
   <script type="module">
@@ -94,7 +112,7 @@ function buildStudioHtml(catalog) {
     import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
     import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
-    const items = ${JSON.stringify(catalog.items)};
+    const items = ${safeInlineJson(catalog.items || [])};
     const grid = document.getElementById('grid');
 
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
@@ -107,8 +125,9 @@ function buildStudioHtml(catalog) {
     renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
     const pmrem = new THREE.PMREMGenerator(renderer);
+    const envTarget = pmrem.fromScene(new RoomEnvironment(), 0.04);
     const scene = new THREE.Scene();
-    scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environment = envTarget.texture;
     scene.environmentIntensity = 0.85;
 
     const amb = new THREE.AmbientLight(0xffffff, 0.35);
@@ -135,7 +154,12 @@ function buildStudioHtml(catalog) {
     let rendered = 0;
 
     for (const item of items) {
-      const gltf = await loader.loadAsync('/cad/' + item.modelPath.replace(/^\\.\\//, ''));
+      const encodedRel = String(item.modelPath || '')
+        .replace(/^\\.\\//, '')
+        .split('/')
+        .map((seg) => encodeURIComponent(seg))
+        .join('/');
+      const gltf = await loader.loadAsync('/cad/' + encodedRel);
       const root = gltf.scene;
       root.traverse((o) => {
         if (o.isMesh) {
@@ -185,7 +209,15 @@ function buildStudioHtml(catalog) {
         if (o.isMesh) {
           o.geometry?.dispose?.();
           const mats = Array.isArray(o.material) ? o.material : [o.material];
-          for (const m of mats) m?.dispose?.();
+          for (const m of mats) {
+            if (!m) continue;
+            for (const val of Object.values(m)) {
+              if (val && typeof val === 'object' && val.isTexture) {
+                val.dispose?.();
+              }
+            }
+            m.dispose?.();
+          }
         }
       });
 
@@ -207,7 +239,7 @@ function buildStudioHtml(catalog) {
       tradeBadge.className = 'trade ' + safeTrade;
       tradeBadge.textContent = String(item.trade ?? '');
       const statsSpan = document.createElement('span');
-      const kb = (item.glbBytes / 1024).toFixed(1);
+      const kb = ((item.glbBytes || 0) / 1024).toFixed(1);
       statsSpan.textContent = kb + ' KB · ' + String(item.triangles ?? 0) + ' tris';
       row1.appendChild(tradeBadge);
       row1.appendChild(statsSpan);
@@ -233,6 +265,9 @@ function buildStudioHtml(catalog) {
       grid.appendChild(card);
     }
 
+    envTarget.dispose();
+    pmrem.dispose();
+    renderer.dispose();
     document.title = 'READY:' + rendered;
     await fetch('/done');
   </script>
@@ -252,7 +287,7 @@ function buildStudioHtml(catalog) {
  * }} [options]
  */
 export async function renderContactSheet(options = {}) {
-  const cadDir = options.outDir || DEFAULT_OUT_DIR;
+  const cadDir = path.resolve(options.outDir || DEFAULT_OUT_DIR);
   const catalogPath = path.join(cadDir, 'catalog.json');
   if (!fs.existsSync(catalogPath)) {
     throw new Error(`Missing ${catalogPath}; run build first.`);
@@ -262,15 +297,12 @@ export async function renderContactSheet(options = {}) {
   const thumbDir = path.join(cadDir, 'thumbnails');
   fs.mkdirSync(thumbDir, { recursive: true });
 
-  const sheetPath = options.sheetPath || path.join(path.dirname(cadDir), 'cad-contact-sheet.png');
+  const sheetPath = path.resolve(options.sheetPath || path.join(path.dirname(cadDir), 'cad-contact-sheet.png'));
+  fs.mkdirSync(path.dirname(sheetPath), { recursive: true });
   const html = buildStudioHtml(catalog);
 
   let savedCount = 0;
   let doneReceived = false;
-  let resolveDone = () => {};
-  const donePromise = new Promise((r) => {
-    resolveDone = r;
-  });
 
   const MAX_THUMB_BODY_BYTES = 10 * 1024 * 1024;
   const resolvedThreeDir = path.resolve(threeDir);
@@ -292,6 +324,29 @@ export async function renderContactSheet(options = {}) {
     return full;
   }
 
+  function pipeFileSafe(full, contentType, res) {
+    const stream = fs.createReadStream(full);
+    stream.once('open', () => {
+      if (!res.headersSent && !res.destroyed) {
+        res.writeHead(200, { 'content-type': contentType });
+        stream.pipe(res);
+      } else {
+        stream.destroy();
+      }
+    });
+    stream.on('error', () => {
+      if (!res.headersSent) {
+        res.writeHead(500);
+        res.end('Read error');
+      } else {
+        res.destroy();
+      }
+    });
+    res.on('close', () => {
+      if (!stream.destroyed) stream.destroy();
+    });
+  }
+
   const server = http.createServer((req, res) => {
     const url = new URL(req.url || '/', 'http://127.0.0.1');
     if (url.pathname === '/') {
@@ -308,8 +363,7 @@ export async function renderContactSheet(options = {}) {
         return;
       }
       if (fs.existsSync(full) && fs.statSync(full).isFile()) {
-        res.writeHead(200, { 'content-type': 'application/javascript; charset=utf-8' });
-        fs.createReadStream(full).pipe(res);
+        pipeFileSafe(full, 'application/javascript; charset=utf-8', res);
         return;
       }
     }
@@ -322,13 +376,20 @@ export async function renderContactSheet(options = {}) {
         return;
       }
       if (fs.existsSync(full) && fs.statSync(full).isFile()) {
-        res.writeHead(200, { 'content-type': 'model/gltf-binary' });
-        fs.createReadStream(full).pipe(res);
+        pipeFileSafe(full, 'model/gltf-binary', res);
         return;
       }
     }
     if (url.pathname.startsWith('/save-thumb/') && req.method === 'POST') {
-      const slug = url.pathname.slice('/save-thumb/'.length).replace(/[^a-z0-9-]/g, '');
+      let decodedSlug;
+      try {
+        decodedSlug = decodeURIComponent(url.pathname.slice('/save-thumb/'.length));
+      } catch {
+        res.writeHead(400);
+        res.end('Invalid thumbnail slug');
+        return;
+      }
+      const slug = decodedSlug.toLowerCase().replace(/[^a-z0-9-]/gi, '');
       if (!slug) {
         res.writeHead(400);
         res.end('Invalid thumbnail slug');
@@ -361,7 +422,6 @@ export async function renderContactSheet(options = {}) {
     }
     if (url.pathname === '/done') {
       doneReceived = true;
-      resolveDone();
       res.writeHead(200);
       res.end('ok');
       return;
@@ -373,11 +433,12 @@ export async function renderContactSheet(options = {}) {
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
   const { port } = server.address();
 
-  const rows = Math.ceil(catalog.items.length / 4);
+  const rows = Math.ceil((catalog.items || []).length / 4);
   const windowHeight = Math.max(820, 120 + rows * 315);
   const chromeBin = options.chromeBin || process.env.CHROME_BIN || '/usr/bin/google-chrome';
   const angleBackend = options.angleBackend || process.env.CHROME_ANGLE_BACKEND || 'gl-egl';
   const timeoutMs = options.timeoutMs ?? 90_000;
+  const virtualTimeBudget = Math.max(1_000, timeoutMs > 10_000 ? timeoutMs - 5_000 : Math.floor(timeoutMs * 0.8));
 
   let child = null;
   try {
@@ -389,7 +450,7 @@ export async function renderContactSheet(options = {}) {
       `--use-angle=${angleBackend}`,
       '--enable-webgl',
       '--ignore-gpu-blocklist',
-      '--virtual-time-budget=30000',
+      `--virtual-time-budget=${virtualTimeBudget}`,
       `--window-size=1680,${windowHeight}`,
       `--screenshot=${sheetPath}`,
       `http://127.0.0.1:${port}/`,
@@ -431,13 +492,9 @@ export async function renderContactSheet(options = {}) {
       });
     });
 
-    if (doneReceived) {
-      await donePromise;
-    }
-
-    if (!fs.existsSync(sheetPath) || savedCount !== catalog.items.length) {
+    if (!fs.existsSync(sheetPath) || savedCount !== (catalog.items || []).length) {
       throw new Error(
-        `Incomplete render: saved ${savedCount}/${catalog.items.length} thumbnails (done=${doneReceived}). ${stderrText.slice(0, 300)}`,
+        `Incomplete render: saved ${savedCount}/${(catalog.items || []).length} thumbnails (done=${doneReceived}). ${stderrText.slice(0, 300)}`,
       );
     }
 

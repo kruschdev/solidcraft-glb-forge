@@ -4,8 +4,14 @@
  * and PBR appearance helpers for `solidcraft-glb-forge` using `@krusch/toolkit/schema`.
  */
 
+import fs from 'node:fs';
 import { s, validateSchema } from '@krusch/toolkit/schema';
 
+export const PACKAGE_VERSION = JSON.parse(
+  fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8'),
+).version;
+
+export const DEFAULT_GLB_BUDGETS = Object.freeze({ maxKb: 100, maxTris: 4000 });
 export const SLUG_REGEX = /^[a-z0-9][a-z0-9-]{0,63}$/;
 export const HEX_COLOR_REGEX = /^#[0-9a-fA-F]{6}$/;
 export const VALID_TRADES = Object.freeze([
@@ -44,6 +50,7 @@ export const variantRequestSchema = s.object({
   name: s.optional(s.string({ minLength: 1, maxLength: 120 })),
   chordMm: s.optional(s.number({ min: 0.05, max: 10 })),
   exportStep: s.optional(s.boolean()),
+  exportSc: s.optional(s.boolean()),
   params: s.optional(s.record(s.number())),
 });
 
@@ -86,6 +93,8 @@ export function pbrLook(name, color, pbr = {}) {
   return res.data;
 }
 
+const PARAM_VALIDATOR_CACHE = new WeakMap();
+
 /**
  * Validate numeric parameters against a recipe's `parameterSchema` and optional cross-param `validate(params)` hook.
  *
@@ -94,19 +103,26 @@ export function pbrLook(name, color, pbr = {}) {
  * @returns {Record<string, number>}
  */
 export function validateRecipeParams(recipe, rawParams) {
+  if (!recipe || !recipe.parameterSchema || typeof recipe.parameterSchema !== 'object') {
+    throw new Error(`Recipe "${recipe?.id ?? 'unknown'}" is missing a valid parameterSchema`);
+  }
   if (!rawParams || typeof rawParams !== 'object' || Array.isArray(rawParams)) {
     throw new Error(`Recipe "${recipe.id}" requires a numeric params object`);
   }
 
-  const shape = {};
-  for (const [key, spec] of Object.entries(recipe.parameterSchema)) {
-    shape[key] = s.number({
-      min: spec.min,
-      max: spec.max,
-      integer: spec.type === 'integer',
-    });
+  let paramValidator = PARAM_VALIDATOR_CACHE.get(recipe.parameterSchema);
+  if (!paramValidator) {
+    const shape = {};
+    for (const [key, spec] of Object.entries(recipe.parameterSchema)) {
+      shape[key] = s.number({
+        min: spec.min,
+        max: spec.max,
+        integer: spec.type === 'integer',
+      });
+    }
+    paramValidator = s.object(shape, { allowUnknown: false });
+    PARAM_VALIDATOR_CACHE.set(recipe.parameterSchema, paramValidator);
   }
-  const paramValidator = s.object(shape, { allowUnknown: false });
   const res = validateSchema(paramValidator, rawParams);
   if (!res.ok) {
     const issues = res.error?.details?.issues ?? res.issues ?? [];

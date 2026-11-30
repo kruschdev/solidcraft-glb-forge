@@ -14,7 +14,7 @@ import {
 } from '@krusch/toolkit/mcp';
 import { buildCatalog, buildSingleVariant, DEFAULT_OUT_DIR } from './catalog.js';
 import { listRecipes } from './recipes/index.js';
-import { VALID_TRADES } from './schema.js';
+import { PACKAGE_VERSION, VALID_TRADES } from './schema.js';
 import { buildSkuCatalog, DEFAULT_SKU_OUT_DIR, listSkus, summarizeSkuCatalog } from './sku-registry.js';
 import { verifyGlbFile } from './verifier.js';
 
@@ -50,7 +50,11 @@ export const MCP_TOOLS = Object.freeze([
       required: ['recipeId'],
       properties: {
         recipeId: { type: 'string', description: 'Recipe ID from forge_list_recipes.' },
-        slug: { type: 'string', description: 'Output asset slug (^[a-z0-9][a-z0-9-]{0,63}$).' },
+        slug: {
+          type: 'string',
+          pattern: '^[a-z0-9][a-z0-9-]{0,63}$',
+          description: 'Output asset slug (^[a-z0-9][a-z0-9-]{0,63}$).',
+        },
         name: { type: 'string', description: 'Human-readable display name.' },
         params: {
           type: 'object',
@@ -83,8 +87,8 @@ export const MCP_TOOLS = Object.freeze([
       required: ['filePath'],
       properties: {
         filePath: { type: 'string', description: 'Absolute or project-relative path to .glb file.' },
-        maxKb: { type: 'number', description: 'Max file size budget in KB (default 100).' },
-        maxTris: { type: 'integer', description: 'Max triangle count budget (default 4000).' },
+        maxKb: { type: 'number', minimum: 1, description: 'Max file size budget in KB (default 100).' },
+        maxTris: { type: 'integer', minimum: 1, description: 'Max triangle count budget (default 4000).' },
         requireCenteredXZ: { type: 'boolean', description: 'Require horizontal X/Z centering (default true).' },
       },
       additionalProperties: false,
@@ -119,7 +123,7 @@ export const MCP_TOOLS = Object.freeze([
     name: 'forge_list_skus',
     title: 'Search Real-World Manufacturer & Home Depot SKUs',
     description:
-      'Search and list grounded real-world building product SKUs (Andersen, JELD-WEN, Pella, Masonite, Therma-Tru, Clopay, James Hardie, Owens Corning, GAF, Daltile, Bruce, Simpson Strong-Tie, Square D, Charlotte Pipe) with exact imperial-to-metric dimensions, CSI divisions, and mapped parametric CAD recipes.',
+      'Search and list grounded real-world building product SKUs (e.g., Andersen, JELD-WEN, Pella, Masonite, Therma-Tru, Clopay, James Hardie, Owens Corning, GAF, Daltile, Bruce, Simpson Strong-Tie, Square D, Charlotte Pipe) with exact imperial-to-metric dimensions, CSI divisions, and mapped parametric CAD recipes.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -268,19 +272,20 @@ export async function handleForgeMcpTool(name, args = {}) {
     }
 
     if (name === 'forge_list_skus') {
+      const skuFilter = {
+        trade: args.trade,
+        manufacturer: args.manufacturer,
+        search: args.search,
+      };
       if (args.summaryOnly) {
-        const summary = summarizeSkuCatalog();
+        const summary = summarizeSkuCatalog(skuFilter);
         return okMcpResult(
           name,
           `Real-world SKU catalog contains ${summary.totalSkus} SKUs across ${summary.manufacturersCount} manufacturers (${summary.pascalLinkedCount} linked 1:1 to pascal-plugin-surfaces).`,
           summary,
         );
       }
-      const skus = listSkus({
-        trade: args.trade,
-        manufacturer: args.manufacturer,
-        search: args.search,
-      });
+      const skus = listSkus(skuFilter);
       return okMcpResult(name, `Found ${skus.length} real-world SKU(s).`, { count: skus.length, skus });
     }
 
@@ -296,14 +301,17 @@ export async function handleForgeMcpTool(name, args = {}) {
         return errorMcpResult(
           name,
           'SKU_BUILD_FAILED',
-          `SKU "${args.sku}" verification failed: ${res.failures.map((f) => f.issues.join('; ')).join(' | ')}`,
+          `SKU "${args.sku}" verification failed: ${(res.failures || []).map((f) => (f.issues || []).join('; ')).join(' | ')}`,
           res,
         );
       }
-      const item = res.items[0];
+      const item = res.items?.[0];
+      if (!item) {
+        return errorMcpResult(name, 'SKU_NOT_FOUND', `SKU "${args.sku}" did not produce any buildable item`, res);
+      }
       return okMcpResult(
         name,
-        `Built & verified SKU ${item.sku} (${(item.glbBytes / 1024).toFixed(1)} KB, ${item.triangles} tris, ${item.dimensionsMm.join('x')} mm) in ${res.elapsedMs} ms.`,
+        `Built & verified SKU ${item.sku} (${((item.glbBytes || 0) / 1024).toFixed(1)} KB, ${item.triangles || 0} tris, ${(item.dimensionsMm || []).join('x')} mm) in ${res.elapsedMs} ms.`,
         item,
       );
     }
@@ -344,7 +352,7 @@ export async function handleForgeMcpTool(name, args = {}) {
  * @param {{ connect?: boolean }} [options]
  */
 export async function startForgeMcpServer(options = { connect: true }) {
-  return createMcpServer('solidcraft-glb-forge', '0.2.0', MCP_TOOLS, handleForgeMcpTool, {
+  return createMcpServer('solidcraft-glb-forge', PACKAGE_VERSION, MCP_TOOLS, handleForgeMcpTool, {
     connect: options.connect ?? true,
     validateArgs: true,
     strictTools: true,

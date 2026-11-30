@@ -5,17 +5,37 @@
  * -> runs Three.js `GLTFLoader` verification gate -> emits Pascal v1 `catalog.json`.
  */
 
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { compileRecipeBatch } from './compiler.js';
 import { getRecipe, resolveRecipeBatches } from './recipes/index.js';
 import { getSolidcraftVersion, runSolidcraftScript } from './runner.js';
-import { assertSafeSlug } from './schema.js';
+import { assertSafeSlug, PACKAGE_VERSION } from './schema.js';
 import { verifyGlbFile } from './verifier.js';
 
 const pkgRoot = fileURLToPath(new URL('..', import.meta.url));
 export const DEFAULT_OUT_DIR = path.join(pkgRoot, 'out', 'cad');
+const FORBIDDEN_PARAM_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
+
+function sanitizeParamOverrides(baseParams, rawOverrides) {
+  const merged = {};
+  if (baseParams && typeof baseParams === 'object') {
+    for (const [k, v] of Object.entries(baseParams)) {
+      if (!FORBIDDEN_PARAM_KEYS.has(k)) merged[k] = v;
+    }
+  }
+  if (rawOverrides === undefined || rawOverrides === null) return merged;
+  if (typeof rawOverrides !== 'object' || Array.isArray(rawOverrides)) {
+    throw new Error('params must be a plain object of numeric parameter overrides');
+  }
+  for (const [k, v] of Object.entries(rawOverrides)) {
+    if (FORBIDDEN_PARAM_KEYS.has(k)) continue;
+    merged[k] = v;
+  }
+  return merged;
+}
 
 /**
  * Build and verify a single parametric variant from any registered recipe.
@@ -35,11 +55,15 @@ export const DEFAULT_OUT_DIR = path.join(pkgRoot, 'out', 'cad');
  */
 export async function buildSingleVariant(options) {
   const recipe = getRecipe(options.recipeId);
-  const baseVariant = recipe.variants[0];
-  const mergedParams = { ...baseVariant.params, ...(options.params || {}) };
+  const baseVariant = recipe.variants?.[0];
+  if (!baseVariant) {
+    throw new Error(`Recipe "${recipe.id}" has no default variants`);
+  }
+  const mergedParams = sanitizeParamOverrides(baseVariant.params, options.params);
   const slug = assertSafeSlug(options.slug || `${recipe.id}-custom`);
   const name = options.name || `${baseVariant.name} (Custom)`;
   const outDir = options.outDir || DEFAULT_OUT_DIR;
+  fs.mkdirSync(outDir, { recursive: true });
 
   const { commands, resolvedVariants } = compileRecipeBatch(
     recipe,
@@ -144,8 +168,8 @@ export async function buildCatalog(options = {}) {
         glbBytes: verification.glbBytes,
         triangles: verification.triangles,
         chordMm: rv.chordMm,
-        modelPath: `./${rv.glbRel}`,
-        ...(rv.stepRel ? { stepPath: `./${rv.stepRel}` } : {}),
+        modelPath: `./${rv.glbRel.replaceAll('\\', '/')}`,
+        ...(rv.stepRel ? { stepPath: `./${rv.stepRel.replaceAll('\\', '/')}` } : {}),
         thumbnailPath: `./thumbnails/${rv.slug}.png`,
         verified: verification.ok,
       };
@@ -164,15 +188,26 @@ export async function buildCatalog(options = {}) {
   const catalog = {
     version: 1,
     license: 'MIT',
-    generator: `solidcraft-glb-forge/0.2.0 (${versionInfo.version}, mode=${versionInfo.mode})`,
+    generator: `solidcraft-glb-forge/${PACKAGE_VERSION} (${versionInfo.version}, mode=${versionInfo.mode})`,
     count: items.length,
     items,
   };
 
   const catalogPath = path.join(outDir, 'catalog.json');
-  fs.writeFileSync(catalogPath, `${JSON.stringify(catalog, null, 2)}\n`);
+  const tmpCatalogPath = `${catalogPath}.${crypto.randomUUID()}.tmp`;
+  try {
+    fs.writeFileSync(tmpCatalogPath, `${JSON.stringify(catalog, null, 2)}\n`);
+    fs.renameSync(tmpCatalogPath, catalogPath);
+  } catch (err) {
+    try {
+      if (fs.existsSync(tmpCatalogPath)) fs.unlinkSync(tmpCatalogPath);
+    } catch {
+      // best-effort cleanup
+    }
+    throw err;
+  }
 
-  const totalKb = Number((items.reduce((s, it) => s + it.glbBytes, 0) / 1024).toFixed(1));
+  const totalKb = Number((items.reduce((s, it) => s + (it.glbBytes || 0), 0) / 1024).toFixed(1));
   return {
     ok: failures.length === 0,
     elapsedMs: Date.now() - tStart,

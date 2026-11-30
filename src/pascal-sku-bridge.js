@@ -64,18 +64,16 @@ export function loadBuiltSkuCatalog(outDir = DEFAULT_SKU_OUT_DIR) {
  * }} [filter]
  */
 export function searchCatalogSkus(catalog, filter = {}) {
-  let list = catalog.items;
+  let list = filter.pascalSkuId
+    ? catalog.byPascalSkuId.get(String(filter.pascalSkuId).toLowerCase()) || []
+    : catalog.items;
 
   if (filter.verifiedOnly !== false) {
     list = list.filter((it) => it.verified === true);
   }
-  if (filter.pascalSkuId) {
-    const hits = catalog.byPascalSkuId.get(String(filter.pascalSkuId).toLowerCase()) || [];
-    list = hits.filter((it) => (filter.verifiedOnly !== false ? it.verified === true : true));
-  }
   if (filter.trade) {
-    const t = String(filter.trade).toLowerCase();
-    list = list.filter((it) => it.trade === t);
+    const t = String(filter.trade).trim().toLowerCase();
+    list = list.filter((it) => String(it.trade || '').toLowerCase() === t);
   }
   if (filter.manufacturer) {
     const m = String(filter.manufacturer).toLowerCase();
@@ -109,14 +107,18 @@ export function searchCatalogSkus(catalog, filter = {}) {
         it.csiDivision,
         it.pascalSkuId || '',
       ]
+        .filter(Boolean)
         .join(' ')
         .toLowerCase();
       return tokens.every((tok) => hay.includes(tok));
     });
   }
 
-  const limit = typeof filter.limit === 'number' && filter.limit > 0 ? filter.limit : list.length;
-  return list.slice(0, limit);
+  if (typeof filter.limit === 'number' && Number.isFinite(filter.limit)) {
+    if (filter.limit <= 0) return [];
+    return list.slice(0, Math.floor(filter.limit));
+  }
+  return [...list];
 }
 
 /**
@@ -124,21 +126,30 @@ export function searchCatalogSkus(catalog, filter = {}) {
  * @param {ReturnType<typeof loadBuiltSkuCatalog>} catalog
  */
 export function getCatalogFacets(catalog) {
-  const byTrade = {};
-  const byManufacturer = {};
-  const byDepartment = {};
+  const byTrade = Object.create(null);
+  const byManufacturer = Object.create(null);
+  const byDepartment = Object.create(null);
   let totalBytes = 0;
   let verifiedCount = 0;
   let pascalLinkedCount = 0;
 
   for (const it of catalog.items) {
-    byTrade[it.trade] = (byTrade[it.trade] || 0) + 1;
+    if (it.trade) {
+      byTrade[it.trade] = (byTrade[it.trade] || 0) + 1;
+    }
     if (it.manufacturer) {
       byManufacturer[it.manufacturer] = (byManufacturer[it.manufacturer] || 0) + 1;
     }
     if (it.retailCategory) {
-      const top = it.retailCategory.split('>').slice(0, 2).join('>').trim();
-      byDepartment[top] = (byDepartment[top] || 0) + 1;
+      const top = it.retailCategory
+        .split('>')
+        .slice(0, 2)
+        .map((s) => s.trim())
+        .filter(Boolean)
+        .join(' > ');
+      if (top) {
+        byDepartment[top] = (byDepartment[top] || 0) + 1;
+      }
     }
     totalBytes += Number(it.glbBytes || 0);
     if (it.verified) verifiedCount += 1;
@@ -151,10 +162,24 @@ export function getCatalogFacets(catalog) {
     manufacturersCount: Object.keys(byManufacturer).length,
     pascalLinkedCount,
     totalKb: Number((totalBytes / 1024).toFixed(1)),
-    byTrade,
-    byManufacturer,
-    byDepartment,
+    byTrade: { ...byTrade },
+    byManufacturer: { ...byManufacturer },
+    byDepartment: { ...byDepartment },
   };
+}
+
+function resolveContainedAssetPath(baseDir, rawRel, label) {
+  if (typeof rawRel !== 'string' || !rawRel.trim() || rawRel.includes('\0') || rawRel.includes('\\')) {
+    throw new Error(`Unsafe ${label} path "${String(rawRel)}" in catalog manifest`);
+  }
+  const resolvedBase = path.resolve(baseDir);
+  const cleaned = rawRel.replace(/^\.\//, '');
+  const full = path.resolve(resolvedBase, cleaned);
+  const rel = path.relative(resolvedBase, full);
+  if (!rel || rel.startsWith('..') || path.isAbsolute(rel)) {
+    throw new Error(`Catalog ${label} path "${rawRel}" escapes outDir "${resolvedBase}"`);
+  }
+  return full;
 }
 
 /**
@@ -168,9 +193,9 @@ export function resolveSkuAsset(catalog, skuOrSlug) {
   if (!item) {
     throw new Error(`SKU "${skuOrSlug}" not found in built catalog at ${catalog.catalogPath}`);
   }
-  const glbPath = path.resolve(catalog.outDir, String(item.modelPath).replace(/^\.\//, ''));
+  const glbPath = resolveContainedAssetPath(catalog.outDir, item.modelPath, 'modelPath');
   const stepPath = item.stepPath
-    ? path.resolve(catalog.outDir, String(item.stepPath).replace(/^\.\//, ''))
+    ? resolveContainedAssetPath(catalog.outDir, item.stepPath, 'stepPath')
     : null;
   const [wMm, hMm, dMm] = item.dimensionsMm || [0, 0, 0];
   return {
@@ -191,7 +216,12 @@ export function resolveSkuAsset(catalog, skuOrSlug) {
  * @param {unknown} obj
  */
 function safeJsonForHtml(obj) {
-  return JSON.stringify(obj).replace(/</g, '\\u003c').replace(/>/g, '\\u003e').replace(/&/g, '\\u0026');
+  return JSON.stringify(obj)
+    .replace(/</g, '\\u003c')
+    .replace(/>/g, '\\u003e')
+    .replace(/&/g, '\\u0026')
+    .replace(/\u2028/g, '\\u2028')
+    .replace(/\u2029/g, '\\u2029');
 }
 
 /**
@@ -218,8 +248,8 @@ export function generateSkuBrowserHtml(catalog, outFile) {
     unitOfMeasure: it.unitOfMeasure,
     estUnitPriceUsd: it.estUnitPriceUsd,
     dimensionsMm: it.dimensionsMm,
-    kb: Number((it.glbBytes / 1024).toFixed(1)),
-    triangles: it.triangles,
+    kb: Number(((it.glbBytes || 0) / 1024).toFixed(1)),
+    triangles: it.triangles || 0,
     modelPath: it.modelPath,
   }));
 
@@ -274,8 +304,8 @@ const gridEl = document.getElementById('grid');
 const shownEl = document.getElementById('shown');
 let activeTrade = '';
 
-const trades = [...new Set(ITEMS.map(i => i.trade))].sort();
-const mfrs = [...new Set(ITEMS.map(i => i.manufacturer))].sort();
+const trades = [...new Set(ITEMS.map(i => i.trade).filter(Boolean))].sort();
+const mfrs = [...new Set(ITEMS.map(i => i.manufacturer).filter(Boolean))].sort();
 for (const m of mfrs) {
   const opt = document.createElement('option');
   opt.value = m;
@@ -284,7 +314,7 @@ for (const m of mfrs) {
 }
 
 function renderPills() {
-  pillsEl.innerHTML = '';
+  pillsEl.replaceChildren();
   for (const t of ['', ...trades]) {
     const btn = document.createElement('button');
     btn.className = 'pill' + (activeTrade === t ? ' active' : '');
@@ -302,15 +332,18 @@ function renderGrid() {
     if (activeTrade && it.trade !== activeTrade) return false;
     if (mfr && it.manufacturer !== mfr) return false;
     if (tokens.length > 0) {
-      const hay = (it.sku + ' ' + it.name + ' ' + it.manufacturer + ' ' + it.series + ' ' + it.nominalCallout + ' ' + it.retailCategory + ' ' + it.csiDivision + ' ' + it.pascalSkuId).toLowerCase();
+      const hay = [it.sku, it.slug, it.name, it.manufacturer, it.series, it.nominalCallout, it.retailCategory, it.csiDivision, it.pascalSkuId].filter(Boolean).join(' ').toLowerCase();
       if (!tokens.every(tok => hay.includes(tok))) return false;
     }
     return true;
   });
-  shownEl.textContent = filtered.length + ' / ' + ITEMS.length + ' SKUs shown';
-  gridEl.innerHTML = '';
+  const MAX_CARDS = 300;
+  shownEl.textContent = filtered.length > MAX_CARDS
+    ? ('Showing first ' + MAX_CARDS + ' of ' + filtered.length + ' matching SKUs (' + ITEMS.length + ' total — refine search)')
+    : (filtered.length + ' / ' + ITEMS.length + ' SKUs shown');
+  gridEl.replaceChildren();
   const frag = document.createDocumentFragment();
-  for (const it of filtered.slice(0, 300)) {
+  for (const it of filtered.slice(0, MAX_CARDS)) {
     const card = document.createElement('div');
     card.className = 'card';
 

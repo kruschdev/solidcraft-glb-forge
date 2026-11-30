@@ -5,7 +5,7 @@
  * `parameters.change` sweeps for subsequent variants when a family supports reuse.
  */
 
-import { assertSafeSlug, validateRecipeParams } from './schema.js';
+import { assertSafeSlug, DEFAULT_GLB_BUDGETS, validateRecipeParams } from './schema.js';
 
 /**
  * Compile one recipe and 1..N variants into a SolidCraft command list.
@@ -13,12 +13,12 @@ import { assertSafeSlug, validateRecipeParams } from './schema.js';
  * Recipes can operate in two modes:
  * - `mode: "parametric"` (default): builds geometry once using SolidCraft user parameters,
  *   then mutates parameters via `parameters.change` for variants 2..N in the same session.
- * - `mode: "rebuild"`: starts a clean `document.new` for each variant (used when topology count
+ * - `mode: "rebuild"`: starts a clean `file.new` for each variant (used when topology count
  *   changes structurally, e.g., different course/plank counts or layout variants).
  *
  * @param {object} recipe
  * @param {Array<{ slug: string, name: string, params: Record<string, number>, chordMm?: number }>} variants
- * @param {{ exportStep?: boolean, chordMmOverride?: number }} [options]
+ * @param {{ exportStep?: boolean, exportSc?: boolean, chordMmOverride?: number }} [options]
  * @returns {{ commands: Array<object>, resolvedVariants: Array<object> }}
  */
 export function compileRecipeBatch(recipe, variants, options = {}) {
@@ -30,10 +30,15 @@ export function compileRecipeBatch(recipe, variants, options = {}) {
   const exportSc = Boolean(options.exportSc);
   const commands = [];
   const resolvedVariants = [];
+  const seenSlugs = new Set();
   const isParametric = recipe.mode !== 'rebuild';
 
   variants.forEach((variant, idx) => {
     const slug = assertSafeSlug(variant.slug);
+    if (seenSlugs.has(slug)) {
+      throw new Error(`Duplicate variant slug "${slug}" in batch for recipe "${recipe.id}"`);
+    }
+    seenSlugs.add(slug);
     const params = validateRecipeParams(recipe, variant.params);
     const chord = options.chordMmOverride ?? variant.chordMm ?? recipe.defaultChordMm ?? 0.5;
     if (typeof chord !== 'number' || !Number.isFinite(chord) || chord < 0.05 || chord > 10) {
@@ -115,7 +120,7 @@ export function compileRecipeBatch(recipe, variants, options = {}) {
       glbRel,
       stepRel,
       scRel,
-      budgets: recipe.budgets || { maxKb: 80, maxTris: 3000 },
+      budgets: recipe.budgets || DEFAULT_GLB_BUDGETS,
       expectedDimensionsMm:
         typeof recipe.expectedDimensionsMm === 'function'
           ? recipe.expectedDimensionsMm(params)
