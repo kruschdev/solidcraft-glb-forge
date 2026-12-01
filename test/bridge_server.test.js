@@ -5,7 +5,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { startForgeBridgeServer } from '../src/bridge-server.js';
 
-test('HTTP Forge Bridge serves /health, /api/recipes (101 families), /skus/*.glb, and POST /api/forge with caching & traversal blocks', async () => {
+test('HTTP Forge Bridge serves /health, /api/recipes (118 families), /skus/*.glb, and POST /api/forge with caching & traversal blocks', async () => {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sc-bridge-test-'));
   const skusDir = path.join(tmpDir, 'skus');
   const customDir = path.join(tmpDir, 'custom');
@@ -57,14 +57,14 @@ test('HTTP Forge Bridge serves /health, /api/recipes (101 families), /skus/*.glb
     assert.equal(hRes.status, 200);
     const hJson = await hRes.json();
     assert.equal(hJson.ok, true);
-    assert.equal(hJson.data.recipesCount, 101);
+    assert.equal(hJson.data.recipesCount, 118);
 
     // 2. /api/recipes
     const rRes = await fetch(`${url}/api/recipes?trade=fenestration`);
     assert.equal(rRes.status, 200);
     const rJson = await rRes.json();
     assert.equal(rJson.ok, true);
-    assert.equal(rJson.data.count, 24);
+    assert.equal(rJson.data.count, 26);
     assert.ok(rJson.data.recipes.some((r) => r.id === 'window-double-hung'));
 
     // 3. /skus/*.glb serving + traversal & non-glb blocking

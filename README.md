@@ -2,7 +2,7 @@
 
 I built `solidcraft-glb-forge` to compile declarative parametric B-rep CAD recipes and real-world manufacturer SKU tables into verified, web-ready binary glTF 2.0 (`.glb`) assets, optional ISO 10303-21 (`.step`) fabrication files, Pascal-compatible `catalog.json` manifests, an offline searchable HTML SKU Explorer, and studio-lit WebGL contact sheets.
 
-It spans **9 architectural and MEP trades** (Plumbing, Electrical, HVAC, Structural, Surfaces & Insulation, Fenestration Windows & Doors, Kitchen/Bath Fixtures & Appliances, Lumber & Outdoor Structures, and Lighting & EV Charging) across **101 parametric B-rep families** (`85` manufactured product templates + `16` site-built assemblies, `109` starter variants) and **678 real-world manufacturer & Home Depot SKUs** across `115` brands. It runs `solidcraft-cli v0.51.1` either locally (`SOLIDCRAFT_CLI`) or over batched parallel SSH (`SOLIDCRAFT_SSH_HOST` + `SOLIDCRAFT_REMOTE_BIN`) so you can keep heavy CAD binaries off lightweight laptops or OS drives.
+It spans **9 architectural and MEP trades** (Plumbing, Electrical, HVAC, Structural, Surfaces & Insulation, Fenestration Windows & Doors, Kitchen/Bath Fixtures & Appliances, Lumber & Outdoor Structures, and Lighting & EV Charging) across **118 parametric B-rep families** (`102` manufactured product templates + `16` site-built assemblies, `126` starter variants) and **733 real-world manufacturer & Home Depot SKUs** across `133` brands. It runs `solidcraft-cli v0.51.1` either locally (`SOLIDCRAFT_CLI`) or over batched parallel SSH (`SOLIDCRAFT_SSH_HOST` + `SOLIDCRAFT_REMOTE_BIN`) so you can keep heavy CAD binaries off lightweight laptops or OS drives.
 
 ## Quick Start
 
@@ -10,11 +10,11 @@ It spans **9 architectural and MEP trades** (Plumbing, Electrical, HVAC, Structu
 # 1. Provision pinned solidcraft-cli v0.51.1 (local ~/.local/bin by default, or remote via SOLIDCRAFT_SSH_HOST)
 npm run provision
 
-# 2. List all 9-trade parametric recipes (101 families) or real-world SKUs (678 SKUs)
+# 2. List all 9-trade parametric recipes (118 families) or real-world SKUs (733 SKUs)
 npm run list
 npm run skus
 
-# 3. High-speed batched parallel build of all 678 real-world SKUs
+# 3. High-speed batched parallel build of all 733 real-world SKUs
 npm run build:skus
 
 # 4. Generate offline searchable HTML SKU Explorer (out/skus/browser.html)
@@ -32,11 +32,11 @@ npm run render
 # 8. Start live CORS-enabled HTTP Forge Bridge for Pascal Editor (http://127.0.0.1:4895)
 npm run serve
 
-# 9. Run all 23 unit, Three.js GLTFLoader, HTTP Bridge, SKU registry, Pascal bridge & MCP tests
+# 9. Run all 35 unit, Three.js GLTFLoader, HTTP Bridge, SKU registry, Pascal bridge, QM toolkit & MCP tests
 npm test
 ```
 
-## Real-World SKU Catalog (`data/skus/`, 678+ Verified SKUs)
+## Real-World SKU Catalog (`data/skus/`, 733+ Verified SKUs)
 
 - **Fenestration (`207` SKUs across `24` B-rep families)**: `109` real windows + `98` real doors (Andersen 400, JELD-WEN V-2500, Pella 250, Marvin Elevate, Ply Gem, Milgard, TAFCO, Masonite, Therma-Tru, Steves & Sons, Clopay, Amarr, EightDoors, Johnson Hardware, Steelcraft), including a complete 3-part garage door system: insulated carriage garage doors with interior galvanized jamb tracks, reinforcement struts, torsion shaft & dual springs (`door-garage-sectional`), belt-drive smart garage door openers with T-rail, J-arm, emergency release, dual LEDs & overhead tracks (`door-garage-opener`), and UL 325 side photoelectric safety reversing sensors mounted 6" AFF on both jambs (`door-garage-safety-sensors`).
 - **Lighting Showcase, Ceiling Fans & EV Chargers (`126` SKUs)**: `108` architectural lighting fixtures (recessed wafers, linear & branched chandeliers, island pendants, flush/semi-flush drums, indoor wall sconces, bath vanity bars, directional LED track kits, hardwired under-cabinet bars, ceiling fans, exterior lanterns) + `18` EVSE chargers across Kichler, Progress Lighting, Quoizel, Halo, Commercial Electric, Lithonia, Juno, WAC Lighting, GE Enbrighten, Hampton Bay, Home Decorators Collection, Hunter, Minka-Aire, Hinkley, Tesla, ChargePoint, Wallbox, Emporia, Grizzl-E, Leviton, Autel, Flo, Square D, Siemens, and Blink.

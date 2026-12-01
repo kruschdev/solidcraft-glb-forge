@@ -11,8 +11,28 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
+import {
+  createSecretValueMasker,
+  extractSecretEnv,
+  MaskedExecutionError,
+} from '@krusch/toolkit/security';
+import {
+  extractLoadSample,
+  formatSandboxLoadAlert,
+  shellQuoteSingle,
+  wrapCommandWithLoadProbe,
+} from '@krusch/toolkit/grounded-harness';
 
 const execFileAsync = promisify(execFile);
+
+function resolveRunnerMasker(opts = {}) {
+  if (typeof opts?.masker === 'function') return opts.masker;
+  const secrets =
+    opts?.secretEnv && typeof opts.secretEnv === 'object'
+      ? opts.secretEnv
+      : extractSecretEnv(process.env);
+  return createSecretValueMasker(secrets);
+}
 
 export const DEFAULT_LOCAL_BIN = process.env.SOLIDCRAFT_CLI || 'solidcraft-cli';
 export const DEFAULT_SSH_HOST = process.env.SOLIDCRAFT_SSH_HOST || '';
@@ -65,18 +85,23 @@ function resolveExecutionTarget(opts = {}) {
  */
 export async function getSolidcraftVersion(opts = {}) {
   const { sshHost, localBin, remoteBin } = resolveExecutionTarget(opts);
-  if (localBin) {
-    const { stdout } = await execFileAsync(localBin, ['--version'], { timeout: 15_000 });
-    return { mode: 'local', version: stdout.trim(), binary: localBin };
+  const mask = resolveRunnerMasker(opts);
+  try {
+    if (localBin) {
+      const { stdout } = await execFileAsync(localBin, ['--version'], { timeout: 15_000 });
+      return { mode: 'local', version: mask(stdout.trim()), binary: localBin };
+    }
+    const safeHost = assertSafeSshHost(sshHost);
+    const safeBin = assertSafeRemoteBin(remoteBin);
+    const { stdout } = await execFileAsync(
+      'ssh',
+      ['-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10', '--', safeHost, safeBin, '--version'],
+      { timeout: 15_000 },
+    );
+    return { mode: 'ssh', version: mask(stdout.trim()), binary: `${safeHost}:${safeBin}` };
+  } catch (err) {
+    throw new MaskedExecutionError(err, mask);
   }
-  const safeHost = assertSafeSshHost(sshHost);
-  const safeBin = assertSafeRemoteBin(remoteBin);
-  const { stdout } = await execFileAsync(
-    'ssh',
-    ['-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10', '--', safeHost, safeBin, '--version'],
-    { timeout: 15_000 },
-  );
-  return { mode: 'ssh', version: stdout.trim(), binary: `${safeHost}:${safeBin}` };
 }
 
 /**
@@ -140,6 +165,9 @@ export function rewriteExportPaths(commands, workDir, opts = {}) {
 export async function runSolidcraftScript(options) {
   const { commands, outDir, timeoutMs = 120_000 } = options;
   const { sshHost, localBin, remoteBin } = resolveExecutionTarget(options);
+  const mask = resolveRunnerMasker(options);
+  const probeLoad =
+    options.probeLoad === true || process.env.SOLIDCRAFT_LOAD_PROBE === 'true';
 
   fs.mkdirSync(outDir, { recursive: true });
   const t0 = Date.now();
@@ -154,10 +182,34 @@ export async function runSolidcraftScript(options) {
       const recipeFile = path.join(workDir, 'recipe.json');
       fs.writeFileSync(recipeFile, JSON.stringify(rewritten));
 
-      const { stdout } = await execFileAsync(localBin, ['run', recipeFile], {
-        timeout: timeoutMs,
-        maxBuffer: 16 * 1024 * 1024,
-      });
+      let rawStdout = '';
+      if (probeLoad) {
+        const innerCmd = `${shellQuoteSingle(localBin)} run ${shellQuoteSingle(recipeFile)}`;
+        const probedCmd = wrapCommandWithLoadProbe(innerCmd, options.loadProbeOptions);
+        const execOut = await execFileAsync('/bin/sh', ['-c', probedCmd], {
+          timeout: timeoutMs,
+          maxBuffer: 16 * 1024 * 1024,
+        });
+        rawStdout = execOut.stdout;
+      } else {
+        const execOut = await execFileAsync(localBin, ['run', recipeFile], {
+          timeout: timeoutMs,
+          maxBuffer: 16 * 1024 * 1024,
+        });
+        rawStdout = execOut.stdout;
+      }
+
+      let cleanStdout = rawStdout;
+      let loadSample = null;
+      let commandMs = null;
+      let loadAlert = null;
+      if (probeLoad) {
+        const extracted = extractLoadSample(rawStdout, options.loadProbeOptions);
+        cleanStdout = extracted.stdout;
+        loadSample = extracted.sample ?? null;
+        commandMs = extracted.commandMs ?? null;
+        loadAlert = loadSample ? formatSandboxLoadAlert(loadSample, options.loadAlertOptions) : null;
+      }
 
       const copied = [];
       for (const rel of expectedRelPaths) {
@@ -171,7 +223,15 @@ export async function runSolidcraftScript(options) {
         copied.push(dst);
       }
 
-      return { mode: 'local', elapsedMs: Date.now() - t0, files: copied, stdout };
+      return {
+        mode: 'local',
+        elapsedMs: Date.now() - t0,
+        files: copied,
+        stdout: mask(cleanStdout),
+        ...(probeLoad ? { loadSample, commandMs, loadAlert } : {}),
+      };
+    } catch (err) {
+      throw new MaskedExecutionError(err, mask);
     } finally {
       fs.rmSync(workDir, { recursive: true, force: true });
     }
@@ -188,7 +248,12 @@ export async function runSolidcraftScript(options) {
   const subdirs = [...new Set(expectedRelPaths.map((r) => path.posix.dirname(r)).filter((d) => d !== '.'))];
   const mkdirLines = subdirs.map((d) => `mkdir -p "${remoteOut}/${d}"`).join('\n');
 
-  const tarBuffer = await new Promise((resolve, reject) => {
+  const remoteExecCmd = `"${safeRemoteBin}" run "${remoteWork}/recipe.json" > "${remoteWork}/run.log" 2>&1 || { cat "${remoteWork}/run.log" >&2; exit 1; }`;
+  const remoteRunLine = probeLoad
+    ? `{ ${wrapCommandWithLoadProbe(remoteExecCmd, options.loadProbeOptions)}; } >&2`
+    : remoteExecCmd;
+
+  const { tarBuffer, stderrText } = await new Promise((resolve, reject) => {
     const child = spawn(
       'ssh',
       ['-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10', '--', safeSshHost, 'bash', '-s'],
@@ -210,7 +275,7 @@ export async function runSolidcraftScript(options) {
       } catch {
         // already exited
       }
-      reject(err);
+      reject(new MaskedExecutionError(err, mask));
     };
 
     const timer = setTimeout(() => {
@@ -237,12 +302,13 @@ export async function runSolidcraftScript(options) {
       clearTimeout(timer);
       if (settled) return;
       settled = true;
+      const collectedStderr = Buffer.concat(errChunks).toString('utf8');
       if (code !== 0) {
-        const stderr = Buffer.concat(errChunks).toString('utf8').trim();
-        reject(new Error(`Remote solidcraft-cli exited ${code}: ${stderr || 'unknown error'}`));
+        const scrubbedStderr = mask(collectedStderr.trim());
+        reject(new Error(`Remote solidcraft-cli exited ${code}: ${scrubbedStderr || 'unknown error'}`));
         return;
       }
-      resolve(Buffer.concat(chunks));
+      resolve({ tarBuffer: Buffer.concat(chunks), stderrText: collectedStderr });
     });
 
     const sentinel = `SC_RECIPE_EOF_${jobId}`;
@@ -256,7 +322,7 @@ export async function runSolidcraftScript(options) {
       `cat <<'${sentinel}' > "${remoteWork}/recipe.json"`,
       JSON.stringify(rewritten),
       sentinel,
-      `"${safeRemoteBin}" run "${remoteWork}/recipe.json" > "${remoteWork}/run.log" 2>&1 || { cat "${remoteWork}/run.log" >&2; exit 1; }`,
+      remoteRunLine,
       'tar -C "${OUT}" -czf - .',
     ]
       .filter((line) => Boolean(line))
@@ -264,6 +330,16 @@ export async function runSolidcraftScript(options) {
 
     child.stdin.end(combined);
   });
+
+  let sshLoadSample = null;
+  let sshCommandMs = null;
+  let sshLoadAlert = null;
+  if (probeLoad && stderrText) {
+    const extracted = extractLoadSample(stderrText, options.loadProbeOptions);
+    sshLoadSample = extracted.sample ?? null;
+    sshCommandMs = extracted.commandMs ?? null;
+    sshLoadAlert = sshLoadSample ? formatSandboxLoadAlert(sshLoadSample, options.loadAlertOptions) : null;
+  }
 
   // Extract returned tar.gz safely into a temp directory and copy only expected regular files into outDir
   const stageDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sc-forge-extract-'));
@@ -331,7 +407,15 @@ export async function runSolidcraftScript(options) {
       materialized.push(dst);
     }
 
-    return { mode: 'ssh', elapsedMs: Date.now() - t0, files: materialized, stdout: '' };
+    return {
+      mode: 'ssh',
+      elapsedMs: Date.now() - t0,
+      files: materialized,
+      stdout: '',
+      ...(probeLoad ? { loadSample: sshLoadSample, commandMs: sshCommandMs, loadAlert: sshLoadAlert } : {}),
+    };
+  } catch (err) {
+    throw new MaskedExecutionError(err, mask);
   } finally {
     fs.rmSync(stageDir, { recursive: true, force: true });
   }

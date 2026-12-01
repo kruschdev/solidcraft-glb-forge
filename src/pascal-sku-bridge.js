@@ -245,6 +245,7 @@ export function generateSkuBrowserHtml(catalog, outFile) {
     csiDivision: it.csiDivision,
     nominalCallout: it.nominalCallout,
     pascalSkuId: it.pascalSkuId || '',
+    specUrl: it.specUrl || '',
     unitOfMeasure: it.unitOfMeasure,
     estUnitPriceUsd: it.estUnitPriceUsd,
     dimensionsMm: it.dimensionsMm,
@@ -280,6 +281,9 @@ export function generateSkuBrowserHtml(catalog, outFile) {
   .meta { font-size: 11.5px; color: #94a3b8; display: flex; flex-wrap: wrap; gap: 6px; }
   .badge { padding: 2px 6px; border-radius: 4px; background: #1e293b; color: #cbd5e1; font-size: 10.5px; }
   .badge.pascal { background: rgba(168,85,247,0.2); color: #d8b4fe; }
+  .card.highlight { border-color: #38bdf8; box-shadow: 0 0 0 2px rgba(56,189,248,0.35); }
+  .spec-link { font-size: 11.5px; color: #38bdf8; text-decoration: none; margin-top: 2px; display: inline-block; }
+  .spec-link:hover { text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -386,13 +390,39 @@ function renderGrid() {
     card.appendChild(nameEl);
     card.appendChild(meta1);
     card.appendChild(meta2);
+    if (it.specUrl && /^https?:\\/\\//i.test(String(it.specUrl))) {
+      const a = document.createElement('a');
+      a.className = 'spec-link';
+      a.href = String(it.specUrl);
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.textContent = 'Manufacturer / Retailer Spec Sheet ↗';
+      card.appendChild(a);
+    }
+    if (targetSkuLower && String(it.sku ?? '').toLowerCase() === targetSkuLower) {
+      card.classList.add('highlight');
+    }
     frag.appendChild(card);
   }
   gridEl.appendChild(frag);
 }
 
-qEl.addEventListener('input', renderGrid);
+let targetSkuLower = '';
+function syncHashQuery() {
+  const rawHash = decodeURIComponent((location.hash || '').replace(/^#/, '')).trim();
+  const params = new URLSearchParams(location.search || '');
+  const fromHash = rawHash.startsWith('sku=') ? rawHash.slice(4).trim() : rawHash;
+  const skuParam = (params.get('sku') || fromHash || '').trim();
+  if (skuParam) {
+    targetSkuLower = skuParam.toLowerCase();
+    qEl.value = skuParam;
+  }
+}
+
+qEl.addEventListener('input', () => { targetSkuLower = ''; renderGrid(); });
 mfrEl.addEventListener('change', renderGrid);
+window.addEventListener('hashchange', () => { syncHashQuery(); renderGrid(); });
+syncHashQuery();
 renderPills();
 renderGrid();
 </script>

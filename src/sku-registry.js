@@ -1078,6 +1078,7 @@ export async function buildSkuCatalog(options = {}) {
             csiDivision: skuRec.csiDivision,
             nominalCallout: skuRec.nominalCallout,
             ...(skuRec.pascalSkuId ? { pascalSkuId: skuRec.pascalSkuId } : {}),
+            ...(skuRec.specUrl ? { specUrl: skuRec.specUrl } : {}),
             unitOfMeasure: skuRec.unitOfMeasure,
             estUnitPriceUsd: skuRec.estUnitPriceUsd,
             ...(skuRec.dimensionsImperial ? { dimensionsImperial: skuRec.dimensionsImperial } : {}),
@@ -1171,16 +1172,36 @@ export async function buildSkuCatalog(options = {}) {
     failures.push(...cr.chunkFailures);
   }
 
+  const catalogPath = path.join(outDir, 'catalog.json');
+  let mergedItems = items;
+  if (options.mergeExisting && fs.existsSync(catalogPath)) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+      if (Array.isArray(prev?.items)) {
+        const freshKeys = new Set(items.map((it) => String(it.sku || '').toLowerCase()));
+        const freshSlugs = new Set(items.map((it) => String(it.slug || '').toLowerCase()));
+        const kept = prev.items.filter(
+          (old) =>
+            old &&
+            !freshKeys.has(String(old.sku || '').toLowerCase()) &&
+            !freshSlugs.has(String(old.slug || '').toLowerCase()),
+        );
+        mergedItems = [...kept, ...items];
+      }
+    } catch {
+      // Fall back to fresh items if previous catalog is unreadable
+    }
+  }
+
   const catalog = {
     version: 1,
     catalogType: 'real-world-skus',
     license: 'MIT',
     generator: `solidcraft-glb-forge/${PACKAGE_VERSION} (${versionInfo.version}, mode=${versionInfo.mode})`,
-    count: items.length,
-    items,
+    count: mergedItems.length,
+    items: mergedItems,
   };
 
-  const catalogPath = path.join(outDir, 'catalog.json');
   const tmpCatalogPath = `${catalogPath}.${crypto.randomUUID()}.tmp`;
   try {
     fs.writeFileSync(tmpCatalogPath, `${JSON.stringify(catalog, null, 2)}\n`);

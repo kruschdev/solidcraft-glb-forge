@@ -18,11 +18,20 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   attachGracefulShutdown,
+  createCompositeReadinessCheck,
   createExpressBricks,
   errorEnvelope,
   okEnvelope,
   readBoundedJsonBody,
 } from '@krusch/toolkit/http';
+import {
+  createSecretValueMasker,
+  extractSecretEnv,
+} from '@krusch/toolkit/security';
+import {
+  evaluatePerfBudgetGate,
+  lintAgentScriptPreflight,
+} from '@krusch/toolkit/grounded-harness';
 import { buildSingleVariant, DEFAULT_OUT_DIR } from './catalog.js';
 import { getRecipe, listRecipes } from './recipes/index.js';
 import { assertSafeSlug, PACKAGE_VERSION, validateRecipeParams } from './schema.js';
@@ -223,15 +232,51 @@ export function createForgeBridgeServer(options = {}) {
     return next;
   }
 
+  const mask = createSecretValueMasker(
+    options.secretEnv && typeof options.secretEnv === 'object'
+      ? options.secretEnv
+      : extractSecretEnv(process.env),
+  );
+  const readinessCheck = createCompositeReadinessCheck(
+    [
+      {
+        name: 'recipes',
+        required: true,
+        check: () => {
+          const count = listRecipes().length;
+          return { ok: count > 0, count };
+        },
+      },
+      {
+        name: 'customDir',
+        required: true,
+        check: () => {
+          fs.accessSync(customDir, fs.constants.R_OK | fs.constants.W_OK);
+          return { ok: true, writable: true };
+        },
+      },
+      {
+        name: 'skusDir',
+        required: false,
+        check: () => ({ ok: fs.existsSync(skusDir) }),
+      },
+    ],
+    { tool: `${SERVICE_NAME}_readiness` },
+  );
+
   const bricks = createExpressBricks({
     serviceName: SERVICE_NAME,
     version: SERVICE_VERSION,
     corsOrigins: options.corsOrigins || ['*'],
-    healthCheck: () => ({
-      recipesCount: listRecipes().length,
-      customForgedCount: Object.keys(customIndex).length,
-      skusDirExists: fs.existsSync(skusDir),
-    }),
+    healthCheck: async () => {
+      const readiness = await readinessCheck();
+      return {
+        ...readiness.data,
+        recipesCount: listRecipes().length,
+        customForgedCount: Object.keys(customIndex).length,
+        skusDirExists: fs.existsSync(skusDir),
+      };
+    },
   });
 
   function serveGlbFile(req, res, baseDir, rawRel) {
@@ -810,11 +855,88 @@ export function createForgeBridgeServer(options = {}) {
           const safeMsg =
             status >= 500
               ? 'Forge failed due to an internal error'
-              : err instanceof Error
-                ? err.message
-                : String(err);
+              : mask(err instanceof Error ? err.message : String(err));
           sendJson(res, status, errorEnvelope(code, safeMsg, null, SERVICE_NAME));
         }
+        return;
+      }
+
+      if (method === 'POST' && pathname === '/api/perf/forge-budget') {
+        const body = await readBoundedJsonBody(req, res, {
+          maxBytes: MAX_FORGE_BODY_BYTES,
+          tool: SERVICE_NAME,
+        });
+        if (body === null) return;
+        if (
+          typeof body !== 'object' ||
+          Array.isArray(body) ||
+          !body.budgets ||
+          typeof body.budgets !== 'object' ||
+          Array.isArray(body.budgets) ||
+          !body.budgets.metrics ||
+          typeof body.budgets.metrics !== 'object'
+        ) {
+          sendJson(
+            res,
+            400,
+            errorEnvelope('VALIDATION_ERROR', 'budgets.metrics object is required', null, SERVICE_NAME),
+          );
+          return;
+        }
+        try {
+          const report = evaluatePerfBudgetGate({
+            useDefaultTolerances: true,
+            ...body,
+          });
+          sendJson(
+            res,
+            200,
+            okEnvelope(
+              SERVICE_NAME,
+              report.ok
+                ? `Forge performance & structural budget gate passed (${report.mode})`
+                : `Forge budget gate flagged ${report.failures.length} blocking violation(s)`,
+              report,
+            ),
+          );
+        } catch (err) {
+          sendJson(
+            res,
+            400,
+            errorEnvelope(
+              'VALIDATION_ERROR',
+              mask(err instanceof Error ? err.message : String(err)),
+              null,
+              SERVICE_NAME,
+            ),
+          );
+        }
+        return;
+      }
+
+      if (method === 'POST' && pathname === '/api/script/preflight') {
+        const body = await readBoundedJsonBody(req, res, {
+          maxBytes: MAX_FORGE_BODY_BYTES,
+          tool: SERVICE_NAME,
+        });
+        if (body === null) return;
+        if (typeof body !== 'object' || Array.isArray(body) || typeof body.source !== 'string') {
+          sendJson(
+            res,
+            400,
+            errorEnvelope('VALIDATION_ERROR', 'source string is required', null, SERVICE_NAME),
+          );
+          return;
+        }
+        const safeOpts = {};
+        if (Array.isArray(body.allowedImports) && body.allowedImports.every((v) => typeof v === 'string')) {
+          safeOpts.allowedImports = body.allowedImports;
+        }
+        if (Array.isArray(body.validCommands) && body.validCommands.every((v) => typeof v === 'string')) {
+          safeOpts.validCommands = body.validCommands;
+        }
+        const report = lintAgentScriptPreflight(body.source, safeOpts);
+        sendJson(res, 200, okEnvelope(SERVICE_NAME, report.summary, report));
         return;
       }
 

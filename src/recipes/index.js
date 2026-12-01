@@ -13,6 +13,7 @@ import { INSULATION_RECIPES } from './insulation.js';
 import { LIGHTING_EXTRA_RECIPES } from './lighting-extra.js';
 import { LIGHTING_RECIPES } from './lighting.js';
 import { OUTDOOR_RECIPES } from './outdoor.js';
+import { PASSIVE_HOUSE_RECIPES } from './passive-house.js';
 import { PLUMBING_RECIPES } from './plumbing.js';
 import { STRUCTURAL_RECIPES } from './structural.js';
 import { SURFACES_EXTRA_RECIPES } from './surfaces-extra.js';
@@ -35,6 +36,7 @@ export const RECIPES = Object.freeze([
   ...OUTDOOR_RECIPES,
   ...LIGHTING_RECIPES,
   ...LIGHTING_EXTRA_RECIPES,
+  ...PASSIVE_HOUSE_RECIPES,
 ]);
 
 const BY_ID = new Map();
